@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-syncthing.png" alt="Syncthing" loading="lazy"></span>
     <div>
       <h1>Syncthing</h1>
-      <div class="tagline">网盘资源 · 文件共享与同步</div>
+      <div class="tagline">网盘资源 · 文件共享与同步 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://syncthing.net" target="_blank" rel="noopener nofollow">访问 Syncthing &#8599;</a>
 
   <div class="desc">在自己的设备之间持续同步文件，中间没有云、没有账号，正是你想避开第三方服务器时要的东西。取舍在配置和拓扑：设备要你自己连，两端都得在线才能同步，出问题没有服务商兜底。想完全拥有自己的同步，它极好；指望云那样随处随时可用，就不合适。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">网盘资源 · 文件共享与同步</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-luks.png" alt="LUKS" loading="lazy"></span>
     <div>
       <h1>LUKS</h1>
-      <div class="tagline">安全与开源 · 文件加密</div>
+      <div class="tagline">安全与开源 · 文件加密 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://gitlab.com/cryptsetup/cryptsetup" target="_blank" rel="noopener nofollow">访问 LUKS &#8599;</a>
 
   <div class="desc">LUKS 是 Linux 上事实上的磁盘加密标准，各大发行版都附带，Tomb 和多数图形安装器这类上层工具都拿它当地基。密钥槽的设计让你能给单个加密卷加最多八个独立口令或密钥文件，对备份密钥和多用户环境很有用。它是底层积木而不是终端用户应用，所以配置要在命令行或发行版安装器里做。想完全掌控 Linux 分区加密就直接用 LUKS；想要有人引导，就用 Tomb 这类包装或发行版安装器。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 文件加密</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

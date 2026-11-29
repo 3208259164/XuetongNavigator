@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-radicale.png" alt="Radicale" loading="lazy"></span>
     <div>
       <h1>Radicale</h1>
-      <div class="tagline">在线工具 · 日历</div>
+      <div class="tagline">在线工具 · 日历 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://radicale.org" target="_blank" rel="noopener nofollow">访问 Radicale &#8599;</a>
 
   <div class="desc">想把日历和联系人从谷歌、苹果的服务器上拿开，又要尽量少的复杂度，Radicale 是最直接的路径。配置极简，文件格式可迁移，GPLv3 代码库从 2008 年维护到现在。短板是自建 CalDAV 服务器有运维开销：服务器、TLS，最好还有备份，才够可靠到替代托管服务。自建带来的隐私是真实且有意义的，但它不是端到端加密。安卓配 DAVx5、桌面配一个 CalDAV 客户端，就能替代 Google 日历，而不在任何第三方服务器上留下你的日程副本。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · 日历</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

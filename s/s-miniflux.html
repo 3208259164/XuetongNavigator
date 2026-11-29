@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-miniflux.png" alt="Miniflux" loading="lazy"></span>
     <div>
       <h1>Miniflux</h1>
-      <div class="tagline">在线工具 · RSS 阅读器</div>
+      <div class="tagline">在线工具 · RSS 阅读器 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://miniflux.app" target="_blank" rel="noopener nofollow">访问 Miniflux &#8599;</a>
 
   <div class="desc">Miniflux 刻意有主张：没有分类、没有星标、没有杂物。想要一个快、少维护、完全由你掌控的阅读器，它接近理想。Go 单文件加 Postgres 的栈好维护，兼容 Fever 与 Google Reader API，意味着能配上你已经在用的任何手机应用。诚实的短板是自建在这里是真要求，不是可勾选选项。有托管方案，但这个工具的全部吸引力在于数据归你。习惯 VPS 的开发者会如鱼得水。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · RSS 阅读器</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

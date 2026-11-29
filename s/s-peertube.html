@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-peertube.png" alt="PeerTube" loading="lazy"></span>
     <div>
       <h1>PeerTube</h1>
-      <div class="tagline">影视 · 流媒体</div>
+      <div class="tagline">影视 · 流媒体 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://joinpeertube.org" target="_blank" rel="noopener nofollow">访问 PeerTube &#8599;</a>
 
   <div class="desc">对中心化视频的联邦式、可自建答案，点对点播放分摊带宽，让小实例也能扛住一个热门视频。这份联邦也是短板：没有统一的搜尽一切的前门，发现是分散在各实例之间的，内容也参差。想拥有自己视频托管空间的创作者和社群，它是最强选择；只想逛一个庞大的统一库，则不太方便。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">影视 · 流媒体</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-mcaptcha.png" alt="mCaptcha" loading="lazy"></span>
     <div>
       <h1>mCaptcha</h1>
-      <div class="tagline">安全与开源 · 隐私实务</div>
+      <div class="tagline">安全与开源 · 隐私实务 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://mcaptcha.org" target="_blank" rel="noopener nofollow">访问 mCaptcha &#8599;</a>
 
   <div class="desc">mCaptcha 走的也是尊重隐私的路子，但明确瞄准洪水防护：不用访客的 IP 地址做限流，不建任何画像，所有校验都在你控制的基础设施上。已经自建、也熟悉命令行的站长，它轻量的 Rust 后端很合适。短板有两处。生态比大名字小，你要靠项目自己的文档；没有托管档，部署和维护都归你。自己管整套栈、想要零访客追踪的垃圾控制，选它。需要别人托管、贴进去就能用的组件，就跳过。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 隐私实务</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

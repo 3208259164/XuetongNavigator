@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-etherpad.png" alt="Etherpad" loading="lazy"></span>
     <div>
       <h1>Etherpad</h1>
-      <div class="tagline">在线工具 · 效率工具</div>
+      <div class="tagline">在线工具 · 效率工具 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://etherpad.org" target="_blank" rel="noopener nofollow">访问 Etherpad &#8599;</a>
 
   <div class="desc">长期运行、部署广泛的协作编辑器，快速开一个共享文档很好用，背后有庞大的插件生态。标签上写得很直白：文档不加密，所以谁运营服务器谁就能读到全部内容，信任完全取决于托管方。临时团队笔记和头脑风暴可以自建实例；别把敏感内容放进公共实例。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · 效率工具</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

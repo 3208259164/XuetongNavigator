@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-osmand.png" alt="OsmAnd" loading="lazy"></span>
     <div>
       <h1>OsmAnd</h1>
-      <div class="tagline">在线工具 · 地图</div>
+      <div class="tagline">在线工具 · 地图 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://osmand.net" target="_blank" rel="noopener nofollow">访问 OsmAnd &#8599;</a>
 
   <div class="desc">OsmAnd 是高阶用户的离线地图：下载整个区域，没有数据连接也能导航，叠加的细节和设置远多于那些更友好的应用，全程没有谷歌盯着路线。这份深度也是成本，界面繁杂，学习曲线真实，免费版限制地图下载量。想要认真的离线导航和自定义、也愿意爬坡，选它；随意的用户会更喜欢简单些的。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · 地图</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

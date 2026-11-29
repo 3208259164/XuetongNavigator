@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-lokinet.png" alt="Lokinet" loading="lazy"></span>
     <div>
       <h1>Lokinet</h1>
-      <div class="tagline">安全与开源 · 匿名网络</div>
+      <div class="tagline">安全与开源 · 匿名网络 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://lokinet.org" target="_blank" rel="noopener nofollow">访问 Lokinet &#8599;</a>
 
   <div class="desc">一个跑在 Oxen 服务节点上的洋葱路由网络，也就是 Session 背后的同一套基础设施，这既是它的差异点也是风险：网络比 Tor 小、受的审视更少，中继基数薄得多。这意味着实践中匿名集的保证更弱，无论设计多巧妙。对混合网络替代方案感兴趣，值得关注和试验。凡是安全真正依赖结果的地方，Tor 的成熟度和规模仍然胜出。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 匿名网络</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

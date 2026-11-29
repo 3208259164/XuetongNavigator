@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-codeberg.png" alt="Codeberg" loading="lazy"></span>
     <div>
       <h1>Codeberg</h1>
-      <div class="tagline">系统与镜像 · 网络与托管</div>
+      <div class="tagline">系统与镜像 · 网络与托管 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://codeberg.org" target="_blank" rel="noopener nofollow">访问 Codeberg &#8599;</a>
 
   <div class="desc">Codeberg 是离开 GitHub 又不必自己当系统管理员最省事的方式，因为它把一整套 Forgejo 平台作为托管服务交给你，不用你操心维护。没有广告也没有追踪，这直接来自它的非营利结构：由使用者资助，所以没有理由开采你的代码。诚实的短板是范围。Codeberg 明确面向开源和公开项目，不是大型专有或商业部署的家，你依靠的是共享的社区资源而不是付费的服务保证。你发布开源作品、想要一个有原则又尊重它的托管方，选 Codeberg；代码闭源或需求重，就自己跑一套 Forgejo。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">系统与镜像 · 网络与托管</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 被拦截或需登录</span></div>
   </div>
 
   <div class="ops">

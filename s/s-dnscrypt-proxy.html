@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-dnscrypt-proxy.png" alt="dnscrypt-proxy" loading="lazy"></span>
     <div>
       <h1>dnscrypt-proxy</h1>
-      <div class="tagline">安全与开源 · 加密 DNS</div>
+      <div class="tagline">安全与开源 · 加密 DNS · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://github.com/DNSCrypt/dnscrypt-proxy#readme" target="_blank" rel="noopener nofollow">访问 dnscrypt-proxy &#8599;</a>
 
   <div class="desc">加密 DNS 的爱好者之选，支持 DNSCrypt v2、DoH，以及匿名化 DNSCrypt，能把问谁和问什么分开。这份灵活也是门槛：它是配置文件驱动的工具，普通用户会觉得比在手机上拨个开关麻烦得多。想精确指定 DNS 走向和中继的人用它很好；只想默认开个加密的人，太过头了。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 加密 DNS</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

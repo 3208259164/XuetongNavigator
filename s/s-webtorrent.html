@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-webtorrent.png" alt="WebTorrent" loading="lazy"></span>
     <div>
       <h1>WebTorrent</h1>
-      <div class="tagline">资源搜索 · 种子下载</div>
+      <div class="tagline">资源搜索 · 种子下载 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://webtorrent.io" target="_blank" rel="noopener nofollow">访问 WebTorrent &#8599;</a>
 
   <div class="desc">它与名单里其余的不同，而且这点要紧：WebTorrent 讲 WebRTC，能在浏览器里串流种子，确实新奇，但也意味着该功能只能和同样支持 WebTorrent 的对等端组网，这限制了它作为通用下载器的用处。浏览器内或串流播放就是目标时选它，只是想抓文件则不是。普通的种子下载，qBittorrent 这类传统客户端能连上多得多的对等端。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">资源搜索 · 种子下载</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

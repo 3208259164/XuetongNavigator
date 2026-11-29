@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-mastodon.png" alt="Mastodon" loading="lazy"></span>
     <div>
       <h1>Mastodon</h1>
-      <div class="tagline">社区资讯 · 社交网络</div>
+      <div class="tagline">社区资讯 · 社交网络 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://joinmastodon.org" target="_blank" rel="noopener nofollow">访问 Mastodon &#8599;</a>
 
   <div class="desc">加入联邦宇宙人口最多、打磨最好的入口，也是离开 Twitter 又仍希望有人可聊的现实答案。学习曲线是真实的：选服务器、理解联邦机制、接受审核与触达因实例而异，都要适应。想要真正的微博客社区、不要算法替你决定信息流，选 Mastodon；指望它像旧应用那样装了就一模一样好用，就别。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">社区资讯 · 社交网络</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

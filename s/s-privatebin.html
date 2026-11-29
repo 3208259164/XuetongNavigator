@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-privatebin.png" alt="PrivateBin" loading="lazy"></span>
     <div>
       <h1>PrivateBin</h1>
-      <div class="tagline">编程开发 · 开发工具</div>
+      <div class="tagline">编程开发 · 开发工具 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://privatebin.info" target="_blank" rel="noopener nofollow">访问 PrivateBin &#8599;</a>
 
   <div class="desc">零知识设计是真的：解密密钥放在网址的片段里，浏览器从不把它发给服务器，所以即使服务器运营者完全配合，也读不到你的粘贴内容。支持阅后即焚、过期计时，还能加口令做第二层。自建的 PHP 后端部署简单直接。值得注意：服务器仍会记录任何网址的访问时间和 IP，只是不含内容。不信任第三方服务又要分享敏感文本，PrivateBin 是基准。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">编程开发 · 开发工具</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

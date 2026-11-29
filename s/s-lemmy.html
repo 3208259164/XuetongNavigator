@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-lemmy.png" alt="Lemmy" loading="lazy"></span>
     <div>
       <h1>Lemmy</h1>
-      <div class="tagline">社区资讯 · 社交网络</div>
+      <div class="tagline">社区资讯 · 社交网络 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://join-lemmy.org/instances" target="_blank" rel="noopener nofollow">访问 Lemmy &#8599;</a>
 
   <div class="desc">联邦宇宙里最活跃的 Reddit 式一角，也是想要串式社区、又不愿由一家公司拥有平台或开采你活动数据的现实落点。短板是规模与碎片：社区更小，散落在各实例上，你选的服务器决定你看到什么，因为有些实例会屏蔽另一些。想要自治的论坛、也愿意帮你缺的社区添砖，选 Lemmy；第一天就要 Reddit 那样的广度，就别。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">社区资讯 · 社交网络</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

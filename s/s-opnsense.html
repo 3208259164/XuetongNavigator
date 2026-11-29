@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-opnsense.png" alt="OPNsense" loading="lazy"></span>
     <div>
       <h1>OPNsense</h1>
-      <div class="tagline">系统与镜像 · 网络与托管</div>
+      <div class="tagline">系统与镜像 · 网络与托管 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://opnsense.org" target="_blank" rel="noopener nofollow">访问 OPNsense &#8599;</a>
 
   <div class="desc">OPNsense 从 pfSense 分叉后走了干净重来的路线：每周的安全更新而不是打包更新、正规的 MVC 架构、全栈的 REST API，让它在今天对多数用户是维护更积极的选项。功能覆盖从家用边缘路由到多 WAN 企业级带硬件故障切换的部署。诚实的短板是硬件要求：OPNsense 跑在专用 x86 硬件或虚拟机上，不是消费级路由器，所以入门成本比刷固件高。愿意专门拿一台机器给它，OPNsense 是免费能拿到的最能打的网络安全平台之一。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">系统与镜像 · 网络与托管</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

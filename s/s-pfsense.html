@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-pfsense.png" alt="pfSense" loading="lazy"></span>
     <div>
       <h1>pfSense</h1>
-      <div class="tagline">系统与镜像 · 网络与托管</div>
+      <div class="tagline">系统与镜像 · 网络与托管 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://www.pfsense.org" target="_blank" rel="noopener nofollow">访问 pfSense &#8599;</a>
 
   <div class="desc">基于 FreeBSD 的严肃防火墙与路由平台，给真正在搭网络边界的人，而不是快速给路由器换个固件。能力带着分量：通常跑在专用硬件或虚拟机上，配置的深度也默认你懂网络。想在家或小办公室要企业级防火墙控制、也愿意花时间学，选 pfSense。只想给现有消费级路由器换个更好的固件，OpenWrt 更对路。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">系统与镜像 · 网络与托管</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

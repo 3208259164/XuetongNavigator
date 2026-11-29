@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-calyxos.png" alt="CalyxOS" loading="lazy"></span>
     <div>
       <h1>CalyxOS</h1>
-      <div class="tagline">系统与镜像 · 手机系统</div>
+      <div class="tagline">系统与镜像 · 手机系统 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://calyxos.org" target="_blank" rel="noopener nofollow">访问 CalyxOS &#8599;</a>
 
   <div class="desc">它位于 LineageOS 与 GrapheneOS 之间：开箱的隐私工具和 microG 比前者多，设备容忍度和便利性比后者的纯粹立场多。代价是把 microG 塞进来让依赖谷歌的应用可用，确实是攻击面和信任上的妥协，GrapheneOS 刻意拒绝这么做。想要一台能用、不必每天和应用打架的去谷歌化 Pixel，选它。想要最硬的基线，GrapheneOS 更严格。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">系统与镜像 · 手机系统</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

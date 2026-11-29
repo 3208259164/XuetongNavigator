@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-cryptee.png" alt="Cryptee" loading="lazy"></span>
     <div>
       <h1>Cryptee</h1>
-      <div class="tagline">在线工具 · 笔记与知识库</div>
+      <div class="tagline">在线工具 · 笔记与知识库 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://crypt.ee" target="_blank" rel="noopener nofollow">访问 Cryptee &#8599;</a>
 
   <div class="desc">总部在爱沙尼亚，加密在客户端完成，所以 Cryptee 确实读不到你的文档，它还能管照片，多数同类做不到。限制也实在：免费档只有 100MB，项目小、没有公开代码可查，所以你更是在信任一个半封闭的服务，而不是审计过的开源项目。想在同一个地方同时要加密文档和私密照片存储、也愿意过了免费额度就付费，它合适。笔记量大又要开源代码的，看 Standard Notes。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · 笔记与知识库</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

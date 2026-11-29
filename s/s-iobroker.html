@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-iobroker.png" alt="ioBroker" loading="lazy"></span>
     <div>
       <h1>ioBroker</h1>
-      <div class="tagline">软件应用 · 智能家居</div>
+      <div class="tagline">软件应用 · 智能家居 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://www.iobroker.net" target="_blank" rel="noopener nofollow">访问 ioBroker &#8599;</a>
 
   <div class="desc">ioBroker 的适配器生态是它最强的论据之一：有些平台只能靠通用 MQTT 桥接，ioBroker 往往已有原生适配器，处理某个设备家族的怪癖。JavaScript 与 Node.js 的基础也让写自定义适配器对熟悉这套栈的开发者很顺。诚实的短板是管理界面和初始搭建不如 Home Assistant 现在的体验精致，分布式适配器架构意味着更多要维护更新的部件。想用 JavaScript 写自定义逻辑、或需要覆盖 Home Assistant 处理得不好的设备协议，它是最佳选择；刚接触家居自动化的人，有更友好的起点。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">软件应用 · 智能家居</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

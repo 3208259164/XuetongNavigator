@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-dnscloak.png" alt="DNSCloak" loading="lazy"></span>
     <div>
       <h1>DNSCloak</h1>
-      <div class="tagline">安全与开源 · 加密 DNS</div>
+      <div class="tagline">安全与开源 · 加密 DNS · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://github.com/s-s/dnscloak#readme" target="_blank" rel="noopener nofollow">访问 DNSCloak &#8599;</a>
 
   <div class="desc">对 iPhone 或 iPad 来说，它通过设备端的 VPN 描述文件把 dnscrypt-proxy 的加密 DNS 带到 iOS，填上了一个真实的空缺。直白的问题是年代：几年没有更新，实际上已被放弃，而一个被放弃的网络工具跑在变化很快的平台上就是负担。改用仍在维护的 iOS 选项；这个只留着当历史背景看。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 加密 DNS</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

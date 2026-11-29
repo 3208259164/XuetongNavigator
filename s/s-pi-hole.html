@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-pi-hole.png" alt="Pi-hole" loading="lazy"></span>
     <div>
       <h1>Pi-hole</h1>
-      <div class="tagline">安全与开源 · 隐私实务</div>
+      <div class="tagline">安全与开源 · 隐私实务 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://pi-hole.net" target="_blank" rel="noopener nofollow">访问 Pi-hole &#8599;</a>
 
   <div class="desc">自己动手的答案，在一个维度上胜过所有托管 DNS 拦截器：查询从不离开你的网络，因为服务器你自己跑。代价是维护归你，树莓派、容器或闲置机器上都行，配错一个 Pi-hole 能把事情弄坏，直到你修好。想要完全控制、没有第三方看见你的 DNS，也不介意自己当管理员，选它。不想跑基础设施的人，用 NextDNS 这类托管服务。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 隐私实务</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

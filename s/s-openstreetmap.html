@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-openstreetmap.png" alt="OpenStreetMap" loading="lazy"></span>
     <div>
       <h1>OpenStreetMap</h1>
-      <div class="tagline">在线工具 · 地图</div>
+      <div class="tagline">在线工具 · 地图 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://www.openstreetmap.org" target="_blank" rel="noopener nofollow">访问 OpenStreetMap &#8599;</a>
 
   <div class="desc">OpenStreetMap 是整个这一类的地基：免费、开放许可的世界地图，与谷歌地图不同，它没有商业动机去记录你在看哪里。作为网站它更像数据源和参考地图，而不是逐向导航应用，所以多数人实际是通过建在它之上的应用来用。支持它、拿它当地基层；日常导航用 OsmAnd 或 Organic Maps。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">在线工具 · 地图</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

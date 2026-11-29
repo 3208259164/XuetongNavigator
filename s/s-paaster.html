@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-paaster.png" alt="paaster" loading="lazy"></span>
     <div>
       <h1>paaster</h1>
-      <div class="tagline">编程开发 · 开发工具</div>
+      <div class="tagline">编程开发 · 开发工具 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://paaster.io" target="_blank" rel="noopener nofollow">访问 paaster &#8599;</a>
 
   <div class="desc">paaster 走与 PrivateBin 相同的零知识路线，但建立在更新的原语上：libsodium 的 XChaCha20-Poly1305 secretstream 加 Argon2id 密钥派生，与 VERNAM 同一套栈。加密不是一个可以开启的模式，而是唯一的模式。粘贴历史、阅后删除、二维码分享都内置，项目还刻意避免动态加载第三方脚本。它比 PrivateBin 更小更年轻，公共实例也少，自建是最可靠的路径。想要粘贴内容用上当下最强的浏览器端加密，它是个扎实选择。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">编程开发 · 开发工具</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

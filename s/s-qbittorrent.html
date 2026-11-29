@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-qbittorrent.png" alt="qBittorrent" loading="lazy"></span>
     <div>
       <h1>qBittorrent</h1>
-      <div class="tagline">资源搜索 · 种子下载</div>
+      <div class="tagline">资源搜索 · 种子下载 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://www.qbittorrent.org" target="_blank" rel="noopener nofollow">访问 qBittorrent &#8599;</a>
 
   <div class="desc">多数人的默认推荐，因为它给你一个干净、无广告、uTorrent 风格的客户端，而没有原版后来沾上的捆绑垃圾。开源、跨平台，内置搜索，需要时还有网页界面。提醒其实不在应用本身：光有种子客户端对隐私毫无帮助，不配 VPN，你的真实 IP 就暴露给每一个对等端。没有特别理由要更轻或更专门的客户端，就从这个开始。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">资源搜索 · 种子下载</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">

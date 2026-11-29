@@ -35,6 +35,8 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row+.info-row{border-top:1px solid var(--line)}
 .info-row .k{width:64px;flex:none;color:var(--faint);font-size:12.5px}
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
+.cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
+ background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -87,10 +89,11 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <span class="ic"><img src="../icons/s-lineageos.png" alt="LineageOS" loading="lazy"></span>
     <div>
       <h1>LineageOS</h1>
-      <div class="tagline">系统与镜像 · 手机系统</div>
+      <div class="tagline">系统与镜像 · 手机系统 · <span class="cred">开源项目</span></div>
     </div>
   </div>
 
+  
   <a class="cta" href="https://www.lineageos.org" target="_blank" rel="noopener nofollow">访问 LineageOS &#8599;</a>
 
   <div class="desc">任何第三方 ROM 里最广的设备支持，也是它诚实的卖点：手机太旧或太冷门、GrapheneOS 不支持，往往只有这条路能让它继续打补丁、去谷歌化。但要看清广度换来的是深度不足。加固程度因维护者而异，验证启动在少数设备之外很不稳定，所以它更适合理解为延长寿命和去臃肿，而不是最高安全。让老手机复活很好，威胁模型严肃时就是错的选择。</div>
@@ -102,6 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">系统与镜像 · 手机系统</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
   </div>
 
   <div class="ops">
