@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Send - 网盘资源 | 学通资源导航</title>
 <meta name="description" content="Mozilla 那款备受喜爱的 Firefox Send 由社区接手的延续，在志愿者托管的实例上提供加密、会过期的文件链接。这里的诚实在于信任与可靠性：你依赖所选实例的运营者，社区可用率不如有资金的服务有保证。信任自己的实例或自建，做快速加密的一次性传输很好；关键任务的分享不是它。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Send - 网盘资源 | 学通资源导航">
+<meta property="og:description" content="Mozilla 那款备受喜爱的 Firefox Send 由社区接手的延续，在志愿者托管的实例上提供加密、会过期的文件链接。这里的诚实在于信任与可靠性：你依赖所选实例的运营者，社区可用率不如有资金的服务有保证。信任自己的实例或自建，做快速加密的一次性传输很好；关键任务的分享不是它。">
+<meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/s/s-send.html">
+<meta property="og:site_name" content="学通资源导航">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://3208259164.github.io/XuetongNavigator/s/s-send.html">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
@@ -37,6 +47,25 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .info-row .v{flex:1;color:var(--text);word-break:break-all}
 .cred{display:inline-block;font-size:11px;padding:1px 8px;border-radius:999px;margin-left:6px;
  background:color-mix(in srgb,var(--brand) 12%,transparent);color:var(--brand);vertical-align:1px}
+.tgs{display:flex;flex-wrap:wrap;gap:6px}
+.tg{display:inline-block;font-size:11.5px;line-height:1.55;padding:2px 9px;border-radius:999px;
+ text-decoration:none;border:1px solid transparent;white-space:nowrap;transition:filter .15s}
+.tg:hover{filter:brightness(.95)}
+.tg:active{transform:scale(.97)}
+.tg-free{background:#e5f6ea;color:#17713e;border-color:#bfe7cc}
+.tg-oss{background:#e7efff;color:#20489f;border-color:#c2d5fb}
+.tg-ai{background:#f0eaff;color:#5230a8;border-color:#d9ccf8}
+.tg-warn{background:#fff3e0;color:#8a5200;border-color:#f6dcb4}
+.tg-danger{background:#ffebeb;color:#b32424;border-color:#f6c9c9}
+.tg-neutral{background:var(--panel-2);color:var(--sub);border-color:var(--line)}
+.tg-pan{background:#e3f4f7;color:#14606d;border-color:#bde4ea}
+.tg-none{background:transparent;color:var(--faint);border-style:dashed}
+html[data-theme="dark"] .tg-free{background:#12301e;color:#6fd497;border-color:#1c4630}
+html[data-theme="dark"] .tg-oss{background:#14213d;color:#8fb0f2;border-color:#243a5e}
+html[data-theme="dark"] .tg-ai{background:#241a3d;color:#b79bf0;border-color:#3a2b5e}
+html[data-theme="dark"] .tg-warn{background:#33260f;color:#e5b262;border-color:#4a3719}
+html[data-theme="dark"] .tg-danger{background:#331717;color:#f08a8a;border-color:#4d2323}
+html[data-theme="dark"] .tg-pan{background:#0f2b30;color:#6fc7d4;border-color:#1c434a}
 .ops{display:flex;gap:9px;margin-bottom:24px}
 .ops button,.ops a{
   flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
@@ -72,14 +101,6 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
  font-size:11.5px;color:var(--faint);text-align:center;line-height:1.8}
 @media(min-width:700px){ .rel{grid-template-columns:1fr 1fr 1fr} }
 </style>
-<meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-home.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/s/s-send.html">
-<meta property="og:site_name" content="学通资源导航">
-<meta property="og:locale" content="zh_CN">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="og:type" content="article">
 </head>
 <body>
 <div class="wrap">
@@ -103,7 +124,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
   <div class="info">
     <div class="info-row"><span class="k">域名</span><span class="v">github.com</span></div>
     <div class="info-row"><span class="k">分类</span><span class="v">网盘资源 · 文件共享与同步</span></div>
-    <div class="info-row"><span class="k">属性</span><span class="v">—</span></div>
+    <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><span class="tg tg-none">未标注</span></span></span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
     <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="s-send">读取中</span></div>
   </div>
