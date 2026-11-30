@@ -1,0 +1,90 @@
+/* 学通资源导航 Service Worker
+   策略：
+   - HTML 请求：网络优先，失败回退缓存，再失败回退 offline.html
+   - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
+   改版时只需改 VERSION，激活阶段会清掉旧缓存。
+*/
+var VERSION = '20261130f';
+var CACHE = 'xuetong-' + VERSION + '-shell';
+var RUNTIME = 'xuetong-' + VERSION + '-runtime';
+var MAX_RUNTIME = 60;
+
+var SHELL = [
+  './',
+  'index.html',
+  'offline.html',
+  'assets/style.css',
+  'assets/app.js',
+  'manifest.webmanifest',
+  'icons/app-192.png',
+  'icons/app-512.png'
+];
+
+self.addEventListener('install', function (e) {
+  e.waitUntil(
+    caches.open(CACHE).then(function (c) {
+      return Promise.all(SHELL.map(function (u) {
+        return c.add(new Request(u, { cache: 'reload' })).catch(function () {});
+      }));
+    }).then(function () { return self.skipWaiting(); })
+  );
+});
+
+self.addEventListener('activate', function (e) {
+  e.waitUntil(
+    caches.keys().then(function (keys) {
+      return Promise.all(keys.map(function (k) {
+        if (k.indexOf('xuetong-') === 0 && k.indexOf(VERSION) < 0) return caches.delete(k);
+      }));
+    }).then(function () { return self.clients.claim(); })
+  );
+});
+
+function isHTML(req) {
+  return req.mode === 'navigate' || (req.headers.get('accept') || '').indexOf('text/html') > -1;
+}
+
+function trimRuntime() {
+  caches.open(RUNTIME).then(function (c) {
+    c.keys().then(function (keys) {
+      if (keys.length <= MAX_RUNTIME) return;
+      var drop = keys.slice(0, keys.length - MAX_RUNTIME);
+      drop.forEach(function (k) { c.delete(k); });
+    });
+  });
+}
+
+self.addEventListener('fetch', function (e) {
+  var req = e.request;
+  if (req.method !== 'GET') return;
+  var url = new URL(req.url);
+  if (url.origin !== location.origin) return;   // 第三方请求不接管
+
+  if (isHTML(req)) {
+    e.respondWith(
+      fetch(req).then(function (res) {
+        var copy = res.clone();
+        caches.open(RUNTIME).then(function (c) { c.put(req, copy); trimRuntime(); });
+        return res;
+      }).catch(function () {
+        return caches.match(req).then(function (hit) {
+          return hit || caches.match('offline.html') || caches.match('./offline.html');
+        });
+      })
+    );
+    return;
+  }
+
+  e.respondWith(
+    caches.match(req).then(function (hit) {
+      var net = fetch(req).then(function (res) {
+        if (res && res.status === 200) {
+          var copy = res.clone();
+          caches.open(RUNTIME).then(function (c) { c.put(req, copy); trimRuntime(); });
+        }
+        return res;
+      }).catch(function () { return hit; });
+      return hit || net;
+    })
+  );
+});
