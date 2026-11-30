@@ -33,6 +33,9 @@ jobs:
           LIMIT: ${{ github.event.inputs.limit }}
         run: python tools/linkcheck.py
 
+      - name: 数据质量审计
+        run: python tools/audit_quality.py --strict
+
       - name: 保存报告
         uses: actions/upload-artifact@v4
         with:
