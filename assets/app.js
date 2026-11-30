@@ -329,7 +329,7 @@
     observeMore();
   }
 
-  var COMMON_TAGS = ['免费', '中文', '开源', '需代理', '需登录', '需付费'];
+  var COMMON_TAGS = ['免费', '开源', '中文', 'AI', '需登录', '需付费', '需代理', '网盘资源'];
 
   function renderTagBar() {
     var bar = $('#tagBar');
@@ -352,7 +352,7 @@
 
   function emptyHTML(q) {
     var html = '<div class="empty" style="grid-column:1/-1">';
-    html += '<strong>' + (q ? '没有找到与「' + esc(q) + '」相关的站点' : '这里还没有内容') + '</strong>';
+    html += '<strong>' + (q ? '没有找到与 ' + esc(q) + ' 相关的站点' : '这里还没有内容') + '</strong>';
     html += '<p class="empty-sub">换个词试试，或者从下面的分类继续找</p>';
 
     // 相关分类：词命中分类名/子类名，否则给条目最多的分类
@@ -569,7 +569,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261130f';
+  var DATA_VER = '20261130g';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -697,6 +697,11 @@
       fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); })
     ]).then(function (res) {
       DATA = res[0].links || [];
+      DATA.forEach(function (it) {
+        var ts = it.tags || [];
+        (it.risk || []).forEach(function (r) { if (ts.indexOf(r) < 0) ts.push(r); });
+        it.tags = ts;
+      });
       CATS = res[1].cats || [];
       $('#upd').textContent = res[0].updated || '—';
       buildIndex();
@@ -705,6 +710,10 @@
       else if (init && init.cat && CATS.some(function (c) { return c.name === init.cat; })) {
         state.cat = init.cat; state.view = 'all';
       }
+      try {
+        var tgParam = new URLSearchParams(location.search).get('tag');
+        if (tgParam) { state.tags = [tgParam]; state.cat = 'all'; state.view = 'all'; }
+      } catch (e) {}
       renderCats();
       render(true);
     }).catch(function (err) {
