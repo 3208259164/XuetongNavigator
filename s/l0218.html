@@ -105,7 +105,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
     <div class="info-row"><span class="k">分类</span><span class="v">音乐音频 · 音乐</span></div>
     <div class="info-row"><span class="k">属性</span><span class="v">中文</span></div>
     <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
-    <div class="info-row"><span class="k">巡检</span><span class="v">2026-11-29 正常</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="l0218">读取中</span></div>
   </div>
 
   <div class="ops">
@@ -164,6 +164,23 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
       else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();
         try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
     });
+  }
+  var hv=document.querySelector('[data-hid]');
+  if(hv){
+    var dd=new Date();
+    var kk=''+dd.getFullYear()+('0'+(dd.getMonth()+1)).slice(-2)+('0'+dd.getDate()).slice(-2);
+    var T={ok:'正常',blocked:'被拦截或需登录',env:'未连通（可能需代理）',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
+    fetch('../data/health-lite.json?d='+kk).then(function(r){return r.json()}).then(function(m){
+      var v=(m.r||{})[hv.getAttribute('data-hid')];
+      hv.textContent = v ? ((m.at||'')+' '+(T[v]||v)) : '暂无记录';
+      if(v==='dead'){
+        var box=document.createElement('div');
+        box.className='note';
+        box.innerHTML='<span class="ni">&#9888;</span><span>最近一次巡检未通过，该站点可能已失效，可先看下方同类站点。</span>';
+        var cta=document.querySelector('.cta');
+        if(cta&&cta.parentNode) cta.parentNode.insertBefore(box,cta);
+      }
+    }).catch(function(){hv.textContent='暂无记录'});
   }
   var c=document.getElementById('copyBtn');
   if(c){

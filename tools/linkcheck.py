@@ -94,6 +94,12 @@ def main():
     }
     json.dump(report, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
+    # 同时输出轻量版，供详情页前端动态读取巡检状态（无需每天重生成页面）
+    lite = {'at': (report.get('checked_at') or '')[:10],
+            'r': {x['id']: x['result'] for x in report.get('items', []) if x.get('result')}}
+    json.dump(lite, open(os.path.join(ROOT, 'data', 'health-lite.json'), 'w', encoding='utf-8'),
+              ensure_ascii=False, separators=(',', ':'))
+
     print('\n分布:', dict(c))
     print(f'确认失效 {len(dead)} 条')
     for r in dead[:30]:
