@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9">
+<title>网络环境自检 | 学通资源导航</title>
+<meta name="description" content="检测当前出口 IP、归属地、多域名出口一致性、WebRTC 泄露与浏览器指纹，全部在本地完成。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="网络环境自检 | 学通资源导航">
+<meta property="og:description" content="检测当前出口 IP、归属地、多域名出口一致性、WebRTC 泄露与浏览器指纹，全部在本地完成。">
+<meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/check.html">
+<meta property="og:site_name" content="学通资源导航">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3Cpath d='M16 7l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8v-6z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.bhead{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;
+ background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.bhead a{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--sub);text-decoration:none;font-size:15px}
+.bhead a:hover{background:var(--panel-2)}
+.bhead h1{font-size:15px;font-weight:600}
+.wrap{max-width:720px;margin:0 auto;padding:16px 18px 70px}
+.hero{font-size:12.5px;color:var(--sub);line-height:1.8;background:var(--panel);border:1px solid var(--line);
+ border-radius:12px;padding:13px 15px;margin-bottom:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 15px;margin-bottom:12px}
+.card h2{font-size:14px;font-weight:650;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.card h2 .st{font-size:11px;font-weight:400;padding:1px 8px;border-radius:999px;background:var(--panel-2);color:var(--faint)}
+.row{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:flex-start}
+.row:last-child{border-bottom:0}
+.row .k{width:92px;flex:none;color:var(--faint)}
+.row .v{flex:1;color:var(--text);word-break:break-all;line-height:1.6}
+.row .v.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
+.ok{color:#1a8a4a}
+.bad{color:#c0392b}
+.mid{color:#b8860b}
+.acts{display:flex;gap:9px;margin:16px 0 8px;flex-wrap:wrap}
+.acts button{flex:1;min-width:130px;padding:11px;border-radius:11px;font-size:13px;cursor:pointer;font-family:inherit;
+ background:var(--brand);color:#fff;border:1px solid var(--brand)}
+.acts button.ghost{background:var(--panel);color:var(--sub);border-color:var(--line)}
+.foot{margin-top:22px;font-size:12px;color:var(--faint);line-height:1.8}
+.foot a{color:var(--brand);text-decoration:none}
+</style>
+</head>
+<body>
+<header class="bhead">
+  <a href="index.html">&#8592;</a>
+  <h1>网络环境自检</h1>
+</header>
+<div class="wrap">
+  <div class="hero">页面在本地读取你浏览器的公开信息，并向几个公共查 IP 服务发起请求。除此之外不上传任何数据、不做统计。报告里的 IP 可一键打码后再复制。</div>
+
+  <div class="card">
+    <h2>网络身份 <span class="st" id="netSt">检测中</span></h2>
+    <div class="row"><span class="k">出口 IP</span><span class="v mono" id="ip">—</span></div>
+    <div class="row"><span class="k">归属地</span><span class="v" id="geo">—</span></div>
+    <div class="row"><span class="k">网络提供方</span><span class="v" id="isp">—</span></div>
+    <div class="row"><span class="k">IP 时区</span><span class="v" id="iptz">—</span></div>
+  </div>
+
+  <div class="card">
+    <h2>多域名出口一致性 <span class="st" id="splitSt">检测中</span></h2>
+    <div id="splits"></div>
+    <div class="row"><span class="k">判断</span><span class="v" id="splitVerdict">—</span></div>
+  </div>
+
+  <div class="card">
+    <h2>WebRTC 泄露 <span class="st" id="rtcSt">检测中</span></h2>
+    <div class="row"><span class="k">本地地址</span><span class="v mono" id="rtcLocal">—</span></div>
+    <div class="row"><span class="k">公网地址</span><span class="v mono" id="rtcPub">—</span></div>
+  </div>
+
+  <div class="card">
+    <h2>浏览器特征 <span class="st">本地读取</span></h2>
+    <div class="row"><span class="k">标识</span><span class="v" id="ua">—</span></div>
+    <div class="row"><span class="k">屏幕</span><span class="v" id="scr">—</span></div>
+    <div class="row"><span class="k">时区</span><span class="v" id="tz">—</span></div>
+    <div class="row"><span class="k">语言</span><span class="v" id="lang">—</span></div>
+    <div class="row"><span class="k">Canvas 指纹</span><span class="v mono" id="cv">—</span></div>
+    <div class="row"><span class="k">图形渲染器</span><span class="v" id="gl">—</span></div>
+  </div>
+
+  <div class="card">
+    <h2>一致性判断 <span class="st" id="conSt">—</span></h2>
+    <div class="row"><span class="k">时区</span><span class="v" id="cTz">—</span></div>
+    <div class="row"><span class="k">语言与地区</span><span class="v" id="cLang">—</span></div>
+  </div>
+
+  <div class="acts">
+    <button type="button" id="copyReport">复制诊断报告（IP 打码）</button>
+    <button type="button" class="ghost" id="rerun">重新检测</button>
+  </div>
+
+  <div class="foot">
+    <p>本页只做公开信息读取，不涉及账号与隐私内容。检测结果受浏览器、网络与第三方服务状态影响，仅供参考。</p>
+    <p><a href="security.html">隐私与安全专题</a> · <a href="index.html">返回首页</a> · <a href="about.html">反馈</a></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var store={};
+  function set(el,txt,cls){var e=$(el); if(!e) return; e.textContent=txt; if(cls) e.className='v '+(cls);}
+
+  /* 主题 */
+  try{var t=localStorage.getItem('nav_theme_v1'); if(t) document.documentElement.setAttribute('data-theme',t);}catch(e){}
+
+  /* 浏览器特征 */
+  set('ua', navigator.userAgent, 'mono');
+  set('scr', (screen.width||0)+'×'+(screen.height||0)+' · 像素比 '+(window.devicePixelRatio||1)+' · 色深 '+(screen.colorDepth||'?'));
+  set('tz', (Intl.DateTimeFormat().resolvedOptions().timeZone||'未知')+' · 偏移 '+(-new Date().getTimezoneOffset()/60));
+  set('lang', navigator.language + (navigator.languages? ' · '+navigator.languages.join(','):''));
+  store.tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';
+  store.lang=navigator.language||'';
+
+  function hash(s){var h=5381,i; for(i=0;i<s.length;i++){h=((h<<5)+h+s.charCodeAt(i))|0;} return (h>>>0).toString(16);}
+
+  try{
+    var c=document.createElement('canvas'); c.width=200; c.height=40;
+    var g=c.getContext('2d');
+    if(g){g.textBaseline='top';g.font='16px Arial';g.fillStyle='#f60';g.fillRect(0,0,100,20);
+      g.fillStyle='#069';g.fillText('环境自检 fingerprint',2,2);
+      g.strokeStyle='rgba(102,204,0,0.7)';g.arc(150,20,18,0,Math.PI*1.5);g.stroke();
+      var d=c.toDataURL();
+      store.canvas=hash(d);
+      set('cv', store.canvas+'（'+d.length+' 字节）','mono');
+    } else set('cv','不可用');
+  }catch(e){ set('cv','不可用'); }
+
+  try{
+    var gl=document.createElement('canvas').getContext('webgl')||document.createElement('canvas').getContext('experimental-webgl');
+    if(gl){
+      var dbg=gl.getExtension('WEBGL_debug_renderer_info');
+      var r=dbg? gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL): gl.getParameter(gl.RENDERER);
+      store.gl=r||'';
+      set('gl', r||'未知');
+    } else set('gl','不可用');
+  }catch(e){ set('gl','不可用'); }
+
+  /* 多域名查 IP */
+  var APIS=[
+    {n:'ipify',      u:'https://api.ipify.org?format=json',              pick:function(d){return {ip:d.ip}}},
+    {n:'ipwho.is',   u:'https://ipwho.is/',                              pick:function(d){return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '), isp:d.connection&&d.connection.isp, tz:(d.timezone&&d.timezone.id)||''}}},
+    {n:'ip.sb',      u:'https://api.ip.sb/geoip',                        pick:function(d){return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '), isp:d.isp||d.organization, tz:d.timezone||''}}},
+    {n:'ipapi.co',   u:'https://ipapi.co/json/',                         pick:function(d){return {ip:d.ip, geo:[d.country_name,d.region,d.city].filter(Boolean).join(' '), isp:d.org, tz:d.timezone||''}}}
+  ];
+
+  function get(url){
+    return fetch(url,{cache:'no-store'}).then(function(r){return r.json()});
+  }
+
+  function runSplit(){
+    var box=$('splits'); box.innerHTML='';
+    var rows=[], done=0;
+    APIS.forEach(function(a){
+      var row=document.createElement('div'); row.className='row';
+      row.innerHTML='<span class="k">'+a.n+'</span><span class="v mono">检测中…</span>';
+      box.appendChild(row);
+      var v=row.querySelector('.v');
+      get(a.u).then(function(d){
+        var o=a.pick(d)||{};
+        v.textContent=o.ip||'无返回';
+        rows.push(o.ip||'');
+        if(a.n==='ipwho.is'&&o.ip){ fillIdentity(o); }
+      }).catch(function(){
+        v.textContent='请求失败';
+        rows.push('');
+      }).then(function(){
+        done++;
+        if(done===APIS.length) verdict(rows);
+      });
+    });
+  }
+
+  function fillIdentity(o){
+    set('ip', o.ip, 'mono'); store.ip=o.ip;
+    set('geo', o.geo||'未知');
+    set('isp', o.isp||'未知');
+    set('iptz', o.tz||'未知'); store.iptz=o.tz||'';
+    set('netSt','完成','ok');
+    // 时区一致性
+    if(o.tz && store.tz){
+      var same=o.tz===store.tz;
+      set('cTz', same? 'IP 时区与系统时区一致（'+store.tz+'）':'IP 时区 '+o.tz+' 与系统时区 '+store.tz+' 不一致', same?'ok':'mid');
+    }
+    // 语言与地区
+    if(o.geo && store.lang){
+      var cn=/中国|China/.test(o.geo);
+      var zh=/^zh/.test(store.lang);
+      var same2=cn===zh;
+      set('cLang', same2? '语言与 IP 地区相符':'语言（'+store.lang+'）与 IP 地区（'+o.geo+'）不一致', same2?'ok':'mid');
+    }
+    var anyBad=$('cTz').className.indexOf('mid')>-1||$('cLang').className.indexOf('mid')>-1;
+    set('conSt', anyBad? '存在不一致':'一致', anyBad?'mid':'ok');
+  }
+
+  function verdict(ips){
+    var uniq=[]; ips.forEach(function(x){if(x&&uniq.indexOf(x)<0) uniq.push(x)});
+    var filled=ips.filter(Boolean).length;
+    if(!filled){ set('splitVerdict','全部请求失败，无法判断','mid'); set('splitSt','失败','mid'); return; }
+    if(uniq.length<=1){ set('splitVerdict','所有域名看到同一个出口 IP（'+uniq[0]+'），未发现分流','ok'); set('splitSt','一致','ok'); }
+    else { set('splitVerdict','不同域名看到不同出口 IP（'+uniq.join(' / ')+'），可能存在分流或代理规则','mid'); set('splitSt','不一致','mid'); }
+  }
+
+  function runRTC(){
+    var local=[], pub=[];
+    var PC=window.RTCPeerConnection||window.webkitRTCPeerConnection;
+    if(!PC){ set('rtcSt','不支持','mid'); set('rtcLocal','当前浏览器不支持 WebRTC 检测'); set('rtcPub','—'); return; }
+    try{
+      var pc=new PC({iceServers:[{urls:'stun:stun.l.google.com:19302'}]});
+      pc.createDataChannel('x');
+      var timer=setTimeout(finish, 6000);
+      pc.onicecandidate=function(e){
+        if(!e.candidate){ finish(); return; }
+        var m=/([0-9]{1,3}(\.[0-9]{1,3}){3}|[a-f0-9]{1,4}(:[a-f0-9]{0,4}){2,7})/i.exec(e.candidate.candidate);
+        if(m){
+          var ip=m[1];
+          if(/^(10\.|192\.168\.|172\.(1[6-9]|2\d|3[01])\.|169\.254\.|fe80:|::1)/i.test(ip)){ if(local.indexOf(ip)<0) local.push(ip); }
+          else { if(pub.indexOf(ip)<0) pub.push(ip); }
+        }
+      };
+      pc.createOffer().then(function(o){return pc.setLocalDescription(o)}).catch(function(){});
+      function finish(){
+        clearTimeout(timer);
+        try{pc.close()}catch(e){}
+        set('rtcLocal', local.length? local.join(', '):'未获取到（通常说明已被阻止或没有局域网地址暴露）', local.length?'mid':'ok');
+        set('rtcPub', pub.length? pub.join(', '):'未暴露', pub.length?'mid':'ok');
+        set('rtcSt', local.length||pub.length? '有信息':'无泄露', local.length||pub.length?'mid':'ok');
+        store.rtc={local:local,pub:pub};
+      }
+    }catch(e){ set('rtcSt','检测失败','mid'); }
+  }
+
+  function mask(s){ return (s||'').replace(/\d+$/,'***').replace(/^(\d+\.\d+)\.\d+\.\d+$/,'$1.*.*'); }
+
+  $('copyReport').addEventListener('click', function(){
+    var lines=['网络环境自检 '+new Date().toLocaleString(),''];
+    lines.push('出口 IP：'+mask(store.ip));
+    lines.push('归属地：'+$('geo').textContent);
+    lines.push('网络提供方：'+$('isp').textContent);
+    lines.push('IP 时区：'+$('iptz').textContent);
+    lines.push('');
+    lines.push('多域名出口：'+$('splitVerdict').textContent);
+    lines.push('WebRTC 本地：'+mask(($('rtcLocal').textContent||'')));
+    lines.push('WebRTC 公网：'+mask(($('rtcPub').textContent||'')));
+    lines.push('');
+    lines.push('UA：'+navigator.userAgent);
+    lines.push('屏幕：'+$('scr').textContent);
+    lines.push('系统时区：'+$('tz').textContent);
+    lines.push('语言：'+$('lang').textContent);
+    lines.push('Canvas：'+$('cv').textContent);
+    lines.push('图形渲染器：'+$('gl').textContent);
+    lines.push('');
+    lines.push('时区一致性：'+$('cTz').textContent);
+    lines.push('语言一致性：'+$('cLang').textContent);
+    var txt=lines.join('\n');
+    // 统一打码：报告里出现的所有 IPv4 只保留前两段
+    txt=txt.replace(/\b(\d{1,3}\.\d{1,3})\.\d{1,3}\.\d{1,3}\b/g, '$1.*.*');
+    var btn=this, old=btn.textContent;
+    var done=function(){btn.textContent='已复制';setTimeout(function(){btn.textContent=old},1500)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,done)}
+    else{var ta=document.createElement('textarea');ta.value=txt;document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
+  });
+
+  $('rerun').addEventListener('click', function(){ location.reload(); });
+
+  runSplit();
+  runRTC();
+})();
+</script>
+</body>
+</html>
