@@ -14,7 +14,7 @@ var SHELL = [
   'index.html',
   'offline.html',
   'assets/style.css',
-  'assets/app.js',
+  'assets/app.js?v=' + VERSION,
   'manifest.webmanifest',
   'icons/app-192.png',
   'icons/app-512.png'
