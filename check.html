@@ -28,13 +28,14 @@
 .wrap{max-width:720px;margin:0 auto;padding:16px 18px 70px}
 .hero{font-size:12.5px;color:var(--sub);line-height:1.8;background:var(--panel);border:1px solid var(--line);
  border-radius:12px;padding:13px 15px;margin-bottom:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 15px;margin-bottom:12px}
-.card h2{font-size:14px;font-weight:650;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.card h2 .st{font-size:11px;font-weight:400;padding:1px 8px;border-radius:999px;background:var(--panel-2);color:var(--faint)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:14px 15px;margin-bottom:12px}
+.panel h2{font-size:14px;font-weight:650;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.panel h2 .st{font-size:11px;font-weight:400;padding:1px 8px;border-radius:999px;background:var(--panel-2);color:var(--faint)}
 .row{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:flex-start}
 .row:last-child{border-bottom:0}
-.row .k{width:92px;flex:none;color:var(--faint)}
-.row .v{flex:1;color:var(--text);word-break:break-all;line-height:1.6}
+.row .k{flex:0 0 76px;color:var(--faint)}
+@media(max-width:380px){.row{gap:8px}.row .k{flex:0 0 62px}.row .v{font-size:12.5px}}
+.row .v{flex:1;min-width:0;color:var(--text);overflow-wrap:anywhere;line-height:1.6}
 .row .v.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px}
 .ok{color:#1a8a4a}
 .bad{color:#c0392b}
@@ -55,7 +56,7 @@
 <div class="wrap">
   <div class="hero">页面在本地读取你浏览器的公开信息，并向几个公共查 IP 服务发起请求。除此之外不上传任何数据、不做统计。报告里的 IP 可一键打码后再复制。</div>
 
-  <div class="card">
+  <div class="panel">
     <h2>网络身份 <span class="st" id="netSt">检测中</span></h2>
     <div class="row"><span class="k">出口 IP</span><span class="v mono" id="ip">—</span></div>
     <div class="row"><span class="k">归属地</span><span class="v" id="geo">—</span></div>
@@ -63,19 +64,19 @@
     <div class="row"><span class="k">IP 时区</span><span class="v" id="iptz">—</span></div>
   </div>
 
-  <div class="card">
+  <div class="panel">
     <h2>多域名出口一致性 <span class="st" id="splitSt">检测中</span></h2>
     <div id="splits"></div>
     <div class="row"><span class="k">判断</span><span class="v" id="splitVerdict">—</span></div>
   </div>
 
-  <div class="card">
+  <div class="panel">
     <h2>WebRTC 泄露 <span class="st" id="rtcSt">检测中</span></h2>
     <div class="row"><span class="k">本地地址</span><span class="v mono" id="rtcLocal">—</span></div>
     <div class="row"><span class="k">公网地址</span><span class="v mono" id="rtcPub">—</span></div>
   </div>
 
-  <div class="card">
+  <div class="panel">
     <h2>浏览器特征 <span class="st">本地读取</span></h2>
     <div class="row"><span class="k">标识</span><span class="v" id="ua">—</span></div>
     <div class="row"><span class="k">屏幕</span><span class="v" id="scr">—</span></div>
@@ -85,7 +86,7 @@
     <div class="row"><span class="k">图形渲染器</span><span class="v" id="gl">—</span></div>
   </div>
 
-  <div class="card">
+  <div class="panel">
     <h2>一致性判断 <span class="st" id="conSt">—</span></h2>
     <div class="row"><span class="k">时区</span><span class="v" id="cTz">—</span></div>
     <div class="row"><span class="k">语言与地区</span><span class="v" id="cLang">—</span></div>
