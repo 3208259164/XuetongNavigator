@@ -171,9 +171,14 @@
 
   function expandTerms(q) {
     var out = [q];
+    // 单字符不做同义扩展：否则输入 a / i 会命中组内词 "ai"，把结果全变成 AI 工具
+    if (q.length < 2) return out;
     for (var i = 0; i < SYN_GROUPS.length; i++) {
       var g = SYN_GROUPS[i];
-      var hit = g.some(function (w) { return q.indexOf(w.toLowerCase()) > -1 || w.toLowerCase().indexOf(q) > -1; });
+      var hit = g.some(function (w) {
+        var lw = w.toLowerCase();
+        return lw === q || q.indexOf(lw) > -1 || lw.indexOf(q) > -1;
+      });
       if (hit) {
         out = out.concat(g.map(function (w) { return w.toLowerCase(); }));
       }
@@ -216,15 +221,22 @@
   function scoreOf(it, q) {
     var terms = expandTerms(q);
     var best = 0;
+    var single = q.length < 2 && /[a-z0-9]/i.test(q); // 仅拉丁字母/数字收紧；中文单字照常搜
     for (var i = 0; i < terms.length; i++) {
       var t = terms[i];
       var s = 0;
-      if ((it.name || '').toLowerCase().indexOf(t) > -1) s += 30;
-      if ((it.tags || []).join(' ').toLowerCase().indexOf(t) > -1) s += 20;
-      if ((it.py || '').indexOf(t) > -1 || (it.pyi || '').indexOf(t) > -1) s += 15;
-      if ((it.desc || '').toLowerCase().indexOf(t) > -1) s += 10;
-      if ((it.cat || '').toLowerCase().indexOf(t) > -1) s += 6;
-      if ((it.sub || '').toLowerCase().indexOf(t) > -1) s += 4;
+      if (single) {
+        // 单字符只认「名字 / 拼音以它开头」，否则任意含该字或字母的条目都会命中
+        if ((it.name || '').toLowerCase().indexOf(t) === 0) s += 30;
+        else if ((it.py || '').indexOf(t) === 0 || (it.pyi || '').indexOf(t) === 0) s += 20;
+      } else {
+        if ((it.name || '').toLowerCase().indexOf(t) > -1) s += 30;
+        if ((it.tags || []).join(' ').toLowerCase().indexOf(t) > -1) s += 20;
+        if ((it.py || '').indexOf(t) > -1 || (it.pyi || '').indexOf(t) > -1) s += 15;
+        if ((it.desc || '').toLowerCase().indexOf(t) > -1) s += 10;
+        if ((it.cat || '').toLowerCase().indexOf(t) > -1) s += 6;
+        if ((it.sub || '').toLowerCase().indexOf(t) > -1) s += 4;
+      }
       if (s > best) best = s;
     }
     return best;
