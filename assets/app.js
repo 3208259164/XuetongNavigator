@@ -222,24 +222,36 @@
   function scoreOf(it, q) {
     var terms = expandTerms(q);
     var best = 0;
+    var primary = false; // 是否命中实体字段（名字/标签/拼音/简介/正文），供 filtered 判断相关性
     var single = q.length < 2 && /[a-z0-9]/i.test(q); // 仅拉丁字母/数字收紧；中文单字照常搜
+    var nm = (it.name || '').toLowerCase(), tg = (it.tags || []).join(' ').toLowerCase();
+    var ds = (it.desc || '').toLowerCase(), ct = (it.cat || '').toLowerCase(), sb = (it.sub || '').toLowerCase();
     for (var i = 0; i < terms.length; i++) {
       var t = terms[i];
-      var s = 0;
+      var s = 0, p = false;
       if (single) {
         // 单字符只认「名字 / 拼音以它开头」，否则任意含该字或字母的条目都会命中
-        if ((it.name || '').toLowerCase().indexOf(t) === 0) s += 30;
-        else if ((it.py || '').indexOf(t) === 0 || (it.pyi || '').indexOf(t) === 0) s += 20;
+        if (nm.indexOf(t) === 0) { s += 30; p = true; }
+        else if ((it.py || '').indexOf(t) === 0 || (it.pyi || '').indexOf(t) === 0) { s += 20; p = true; }
       } else {
-        if ((it.name || '').toLowerCase().indexOf(t) > -1) s += 30;
-        if ((it.tags || []).join(' ').toLowerCase().indexOf(t) > -1) s += 20;
-        if ((it.py || '').indexOf(t) > -1 || (it.pyi || '').indexOf(t) > -1) s += 15;
-        if ((it.desc || '').toLowerCase().indexOf(t) > -1) s += 10;
-        if ((it.cat || '').toLowerCase().indexOf(t) > -1) s += 6;
-        if ((it.sub || '').toLowerCase().indexOf(t) > -1) s += 4;
+        // 站名分三档：完全相同 > 开头 > 包含
+        if (nm === t) { s += 100; p = true; }
+        else if (nm.indexOf(t) === 0) { s += 86; p = true; }
+        else if (nm.indexOf(t) > -1) { s += 72; p = true; }
+        if (tg.indexOf(t) > -1) { s += 60; p = true; }
+        if ((it.py || '').indexOf(t) > -1 || (it.pyi || '').indexOf(t) > -1) { s += 50; p = true; }
+        if (ds.indexOf(t) > -1) { s += 30; p = true; }
+        // 分类 / 子类只负责加分，不单独决定入选；但查询词正好等于分类名时视为「浏览该分类」
+        if (ct === q) { s += 40; p = true; }
+        else if (q.length >= 2 && ct.indexOf(q) === 0) { s += 34; p = true; } // 如「马列」→马列经典
+        if (sb === q) { s += 36; p = true; }
+        if (ct.indexOf(t) > -1) s += 20;
+        if (sb.indexOf(t) > -1) s += 10;
       }
       if (s > best) best = s;
+      if (p) primary = true;
     }
+    it._p = primary;
     return best;
   }
 
@@ -259,7 +271,8 @@
       if (q) {
         var sc = scoreOf(it, q);
         if (BODIES) it._hit = bodyHit(it, q);
-        if (sc === 0 && !it._hit) return false;
+        // 仅靠分类/子类名沾边（如搜「工具」命中「在线工具」）不算相关，需实体字段或正文命中
+        if (!it._p && !it._hit) return false;
       }
       return true;
     });
