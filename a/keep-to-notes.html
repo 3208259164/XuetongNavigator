@@ -40,11 +40,16 @@ h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
 .card h2{font-size:15.5px;font-weight:650;margin-bottom:6px}
 .card p{font-size:12.5px;color:var(--sub);line-height:1.65;margin:0}
 .card .m{font-size:11px;color:var(--faint);margin-top:8px}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:14px 0}
+.tool .tn{font-size:15px;font-weight:650;margin-bottom:5px}
+.tool .td{font-size:13px;color:var(--sub);line-height:1.7;margin-bottom:10px}
+.tool .tl{display:flex;flex-wrap:wrap;gap:7px}
+.tool .tl a{font-size:12px;padding:4px 10px;border-radius:8px;background:var(--panel-2);color:var(--brand);text-decoration:none;border:1px solid var(--line)}
+.tool .tl a:hover{border-color:var(--brand)}
+.gsec{font-size:13px;font-weight:650;color:var(--sub);margin:26px 0 12px}
+.gsrc{font-size:11.5px;color:var(--faint);line-height:1.8}
 </style>
 
-<meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-guides.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 </head>
 <body>
 <header class="bhead">
@@ -54,8 +59,7 @@ h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
 </header>
 <div class="wrap">
   <h1 class="t">把 Google Keep 的笔记导出来，迁到端到端加密的笔记应用</h1>
-  <div class="meta">译自 PrivacyTools.io · 原文以 CC0 1.0 发布，译文可自由转载 ·
-  <a href="https://privacytools.io/guides/export-from-google-keep-import-privacynotes" target="_blank" rel="noopener nofollow">查看原文</a></div>
+  <div class="meta">译自 PrivacyTools.io · 原文以 CC0 1.0 发布，译文可自由转载 · <a href="https://privacytools.io/guides/export-from-google-keep-import-privacynotes" target="_blank" rel="noopener nofollow">查看原文</a></div>
   <article class="art">
 <p>Google Keep 没有一键搬家按钮，但路径是通的：用 Google Takeout 把笔记导出成 zip，再交给目标应用导入。实际操作几分钟就够，Google 在后台打包，期间你什么都不用做。清单会变成任务列表，标签变成标签，置顶的保持星标，加粗、斜体、下划线、删除线都能保留。</p><h2>第一步：从 Google Keep 导出</h2><ul><li>打开 takeout.google.com，用存着这些笔记的账号登录。</li><li>只选 Keep。点取消全选，再往下翻，勾上 Keep 这一项，导出体积会小很多。</li><li>格式不用改。Keep 每条笔记会同时导出 HTML 与 JSON，导入工具读的是 JSON。</li><li>选择接收方式。下一步里设为通过邮件发送下载链接、导出一次、文件类型 zip，默认值就可以。</li><li>创建导出。视笔记数量，几分钟到几小时不等，好了会收到邮件。</li><li>下载 zip。不要解压，导入工具能直接读这个压缩包。</li></ul><h2>第二步：导入</h2><ul><li>在目标应用的设置里找到导入与导出，切到导入页。</li><li>可选：给导入的笔记打来源标签，方便之后批量管理。</li><li>选择 Google Keep 导入器，再选中刚才下载的 zip。</li><li>看预览。工具会告诉你识别到多少条笔记、多少标签，以及会怎么转换。</li><li>确认导入。导入完成后笔记会加密同步到各个设备。</li></ul><h2>哪些能带过来</h2><p>清单会变成原生任务列表，勾选状态保留；标签变标签，置顶变星标，图片与语音附件、裸链接、各类格式都能过来。已归档和已删除的笔记会进入回收站，不会悄悄消失。要注意的是，导入一律当新增处理，同一个文件导两次就会有两份，目前没有自动去重。</p><h2>编者注</h2><p>原文是 PrivacyNotes 官方教程，末尾的推广段落已略去。步骤本身通用，换成 Notesnook、Standard Notes、Joplin 这类支持 Keep 导入的应用，前半段导出的做法完全一样。判断标准很简单：能读 Takeout 的 zip、导入后数据加密存储、随时能再导出。</p>
   </article>

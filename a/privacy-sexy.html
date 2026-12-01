@@ -40,11 +40,16 @@ h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
 .card h2{font-size:15.5px;font-weight:650;margin-bottom:6px}
 .card p{font-size:12.5px;color:var(--sub);line-height:1.65;margin:0}
 .card .m{font-size:11px;color:var(--faint);margin-top:8px}
+.tool{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;margin:14px 0}
+.tool .tn{font-size:15px;font-weight:650;margin-bottom:5px}
+.tool .td{font-size:13px;color:var(--sub);line-height:1.7;margin-bottom:10px}
+.tool .tl{display:flex;flex-wrap:wrap;gap:7px}
+.tool .tl a{font-size:12px;padding:4px 10px;border-radius:8px;background:var(--panel-2);color:var(--brand);text-decoration:none;border:1px solid var(--line)}
+.tool .tl a:hover{border-color:var(--brand)}
+.gsec{font-size:13px;font-weight:650;color:var(--sub);margin:26px 0 12px}
+.gsrc{font-size:11.5px;color:var(--faint);line-height:1.8}
 </style>
 
-<meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-guides.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 </head>
 <body>
 <header class="bhead">
@@ -54,8 +59,7 @@ h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
 </header>
 <div class="wrap">
   <h1 class="t">privacy.sexy：一键落实 Windows 与 macOS 的隐私加固</h1>
-  <div class="meta">译自 PrivacyTools.io · 原文以 CC0 1.0 发布，译文可自由转载 ·
-  <a href="https://privacytools.io/guides/enforce-privacy-security-on-windows-and-macos" target="_blank" rel="noopener nofollow">查看原文</a></div>
+  <div class="meta">译自 PrivacyTools.io · 原文以 CC0 1.0 发布，译文可自由转载 · <a href="https://privacytools.io/guides/enforce-privacy-security-on-windows-and-macos" target="_blank" rel="noopener nofollow">查看原文</a></div>
   <article class="art">
 <p>这次介绍一个开源工具：privacy.sexy，用来在 Windows 与 macOS 上落实安全与隐私的最佳实践。</p><p>界面现代、很好上手。它有两个版本：网页版不需要在你电脑上安装任何软件；离线版功能更多，可以直接执行脚本。</p><h2>它的特点</h2><ul><li>丰富：数百个脚本，覆盖你对自己数据的控制权。</li><li>免费：既免费使用，也开源自由。</li><li>透明：启用某一项时，能完整看到这条脚本到底改了什么。</li><li>可逆：觉得不对劲，可以一键还原。</li><li>免安装：网页版不用在电脑上运行任何编译过的程序。</li><li>开放：仓库里看到的代码就是实际运行的代码，构建与部署流程也开源、自动化。</li><li>经过测试：大量自动化与人工测试，社区参与验证，稳定性改进优先于新功能。</li><li>可扩展：用专门设计的模板语言就能自行扩展脚本。</li><li>便携简单：每个脚本都能独立执行，互不依赖。</li></ul><h2>编者注</h2><p>官网是 privacy.sexy，源码在 GitHub 的 undergroundwires/privacy.sexy。这些脚本改的是系统设置，执行前建议先看清楚每一条的作用，并利用它自带的还原功能，在改动效果不理想时恢复原状。</p>
   </article>
