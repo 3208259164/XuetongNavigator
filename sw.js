@@ -4,7 +4,7 @@
    - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
    改版时只需改 VERSION，激活阶段会清掉旧缓存。
 */
-var VERSION = '20261130k';
+var VERSION = '20261130l';
 var CACHE = 'xuetong-' + VERSION + '-shell';
 var RUNTIME = 'xuetong-' + VERSION + '-runtime';
 var MAX_RUNTIME = 60;
