@@ -341,7 +341,7 @@
     observeMore();
   }
 
-  var COMMON_TAGS = ['免费', '开源', '中文', 'AI', '需登录', '需付费', '需代理', '网盘资源'];
+  var COMMON_TAGS = ['免费', '中文', '开源', 'AI', '英文', '需登录', '需付费', '需代理'];
 
   function renderTagBar() {
     var bar = $('#tagBar');
