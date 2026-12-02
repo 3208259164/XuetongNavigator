@@ -54,7 +54,7 @@
   <h1>网络环境自检</h1>
 </header>
 <div class="wrap">
-  <div class="hero">页面在本地读取你浏览器的公开信息，并向几个公共查 IP 服务发起请求。除此之外不上传任何数据、不做统计。报告里的 IP 可一键打码后再复制。</div>
+  <div class="hero">页面在本地读取你浏览器的公开信息，并向 <b>myip.ipip.net</b>、<b>ipinfo.io</b>、<b>ipwho.is</b> 查询出口 IP；连通性一项会分别访问 6 个公开站点，仅用于判断网络可达性。除此之外不上传任何数据、不做统计。报告里的 IP 可一键打码后再复制。</div>
 
   <div class="panel">
     <h2>网络身份 <span class="st" id="netSt">检测中</span></h2>
@@ -71,9 +71,16 @@
   </div>
 
   <div class="panel">
+    <h2>连通性 <span class="st" id="connSt">检测中</span></h2>
+    <div id="conns"></div>
+    <div class="row"><span class="k">判断</span><span class="v" id="connVerdict">—</span></div>
+  </div>
+
+  <div class="panel">
     <h2>WebRTC 泄露 <span class="st" id="rtcSt">检测中</span></h2>
     <div class="row"><span class="k">本地地址</span><span class="v mono" id="rtcLocal">—</span></div>
     <div class="row"><span class="k">公网地址</span><span class="v mono" id="rtcPub">—</span></div>
+    <div class="row"><span class="k">与出口 IP</span><span class="v" id="rtcCmp">—</span></div>
   </div>
 
   <div class="panel">
@@ -84,12 +91,14 @@
     <div class="row"><span class="k">语言</span><span class="v" id="lang">—</span></div>
     <div class="row"><span class="k">Canvas 指纹</span><span class="v mono" id="cv">—</span></div>
     <div class="row"><span class="k">图形渲染器</span><span class="v" id="gl">—</span></div>
+    <div class="row"><span class="k">CPU / 内存</span><span class="v" id="hw">—</span></div>
   </div>
 
   <div class="panel">
     <h2>一致性判断 <span class="st" id="conSt">—</span></h2>
     <div class="row"><span class="k">时区</span><span class="v" id="cTz">—</span></div>
     <div class="row"><span class="k">语言与地区</span><span class="v" id="cLang">—</span></div>
+    <div class="row"><span class="k">本机时间</span><span class="v" id="cClock">检测中</span></div>
   </div>
 
   <div class="acts">
@@ -144,33 +153,54 @@
     } else set('gl','不可用');
   }catch(e){ set('gl','不可用'); }
 
+  set('hw', (navigator.hardwareConcurrency||'?')+' 核 · '+(navigator.deviceMemory? navigator.deviceMemory+' GB':'内存未知'));
+
   /* 多域名查 IP */
   var APIS=[
-    {n:'ipify',      u:'https://api.ipify.org?format=json',              pick:function(d){return {ip:d.ip}}},
-    {n:'ipwho.is',   u:'https://ipwho.is/',                              pick:function(d){return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '), isp:d.connection&&d.connection.isp, tz:(d.timezone&&d.timezone.id)||''}}},
-    {n:'ip.sb',      u:'https://api.ip.sb/geoip',                        pick:function(d){return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '), isp:d.isp||d.organization, tz:d.timezone||''}}},
-    {n:'ipapi.co',   u:'https://ipapi.co/json/',                         pick:function(d){return {ip:d.ip, geo:[d.country_name,d.region,d.city].filter(Boolean).join(' '), isp:d.org, tz:d.timezone||''}}}
+    {n:'ipip.net', u:'https://myip.ipip.net/', raw:true, pick:function(t){
+        var m=/IP[：:]\s*([0-9a-fA-F.:]+)/.exec(t)||[]; var g=/来自于[：:]\s*([^\n\r]+)/.exec(t)||[];
+        return {ip:m[1]||'', geo:(g[1]||'').replace(/\s+/g,' ').trim()};
+    }},
+    {n:'ipinfo.io', u:'https://ipinfo.io/json', pick:function(d){
+        return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '), isp:d.org, tz:d.timezone||''};
+    }},
+    {n:'ipwho.is', u:'https://ipwho.is/', pick:function(d){
+        return {ip:d.ip, geo:[d.country,d.region,d.city].filter(Boolean).join(' '),
+                isp:d.connection&&d.connection.isp, tz:(d.timezone&&d.timezone.id)||''};
+    }},
+    {n:'ipify', u:'https://api.ipify.org?format=json', pick:function(d){ return {ip:d.ip}; }}
   ];
 
-  function get(url){
-    return fetch(url,{cache:'no-store'}).then(function(r){return r.json()});
+  // 统一带超时：任一源挂起也不会把整个页面卡在「检测中」
+  function fetchT(url, ms, opts){
+    var ctl=null, timer=null, o={cache:'no-store'};
+    if(window.AbortController){ ctl=new AbortController(); o.signal=ctl.signal; }
+    if(opts&&opts.mode) o.mode=opts.mode;
+    if(ctl){ timer=setTimeout(function(){ try{ctl.abort()}catch(e){} }, ms||8000); }
+    return fetch(url,o).then(function(r){
+      if(timer) clearTimeout(timer); return r;
+    },function(e){
+      if(timer) clearTimeout(timer); throw e;
+    });
   }
+  function get(url, ms){ return fetchT(url, ms).then(function(r){ return r.json(); }); }
 
   function runSplit(){
     var box=$('splits'); box.innerHTML='';
-    var rows=[], done=0;
+    var rows=[], done=0, filled=false;
     APIS.forEach(function(a){
       var row=document.createElement('div'); row.className='row';
       row.innerHTML='<span class="k">'+a.n+'</span><span class="v mono">检测中…</span>';
       box.appendChild(row);
       var v=row.querySelector('.v');
-      get(a.u).then(function(d){
-        var o=a.pick(d)||{};
-        v.textContent=o.ip||'无返回';
+      var p = a.raw ? fetchT(a.u, 9000).then(function(r){ return r.text(); }) : get(a.u, 9000);
+      p.then(function(d){
+        var o=(a.pick(d||'')||{});
+        v.textContent=o.ip||'—';
         rows.push(o.ip||'');
-        if(a.n==='ipwho.is'&&o.ip){ fillIdentity(o); }
+        if(o.ip){ fillIdentity(o); filled=true; }
       }).catch(function(){
-        v.textContent='请求失败';
+        v.textContent='—';        // 单个源失败不再刷红字，只留占位
         rows.push('');
       }).then(function(){
         done++;
@@ -179,26 +209,23 @@
     });
   }
 
+  // 多源合并：哪个源先给出字段就用哪个，避免绑死单一源
   function fillIdentity(o){
-    set('ip', o.ip, 'mono'); store.ip=o.ip;
-    set('geo', o.geo||'未知');
-    set('isp', o.isp||'未知');
-    set('iptz', o.tz||'未知'); store.iptz=o.tz||'';
-    set('netSt','完成','ok');
-    // 时区一致性
-    if(o.tz && store.tz){
-      var same=o.tz===store.tz;
-      set('cTz', same? 'IP 时区与系统时区一致（'+store.tz+'）':'IP 时区 '+o.tz+' 与系统时区 '+store.tz+' 不一致', same?'ok':'mid');
+    if(o.ip && !store.ip){ set('ip', o.ip, 'mono'); store.ip=o.ip; }
+    if(o.geo && !store.geo){ set('geo', o.geo); store.geo=o.geo; }
+    if(o.isp && !store.isp){ set('isp', o.isp); store.isp=o.isp; }
+    if(o.tz && !store.iptz){ set('iptz', o.tz); store.iptz=o.tz; }
+    if(store.ip) set('netSt','完成','ok');
+    if(store.iptz && store.tz){
+      var same=(store.iptz===store.tz);
+      set('cTz', same? 'IP 时区与系统时区一致（'+store.tz+'）':'IP 时区 '+store.iptz+' 与系统时区 '+store.tz+' 不一致', same?'ok':'mid');
     }
-    // 语言与地区
-    if(o.geo && store.lang){
-      var cn=/中国|China/.test(o.geo);
-      var zh=/^zh/.test(store.lang);
-      var same2=cn===zh;
-      set('cLang', same2? '语言与 IP 地区相符':'语言（'+store.lang+'）与 IP 地区（'+o.geo+'）不一致', same2?'ok':'mid');
+    if(store.geo && store.lang){
+      var cn=/中国|China|CN/.test(store.geo), zh=/^zh/.test(store.lang), ok2=(cn===zh);
+      set('cLang', ok2? '语言与 IP 地区相符':'语言（'+store.lang+'）与 IP 地区（'+store.geo+'）不一致', ok2?'ok':'mid');
     }
-    var anyBad=$('cTz').className.indexOf('mid')>-1||$('cLang').className.indexOf('mid')>-1;
-    set('conSt', anyBad? '存在不一致':'一致', anyBad?'mid':'ok');
+    var anyBad=($('cTz').className.indexOf('mid')>-1)||($('cLang').className.indexOf('mid')>-1);
+    set('conSt', anyBad?'存在不一致':'一致', anyBad?'mid':'ok');
   }
 
   function verdict(ips){
@@ -207,6 +234,63 @@
     if(!filled){ set('splitVerdict','全部请求失败，无法判断','mid'); set('splitSt','失败','mid'); return; }
     if(uniq.length<=1){ set('splitVerdict','所有域名看到同一个出口 IP（'+uniq[0]+'），未发现分流','ok'); set('splitSt','一致','ok'); }
     else { set('splitVerdict','不同域名看到不同出口 IP（'+uniq.join(' / ')+'），可能存在分流或代理规则','mid'); set('splitSt','不一致','mid'); }
+  }
+
+  var CONN=[
+    {g:'国内', list:[['百度','https://www.baidu.com/favicon.ico'],
+                     ['腾讯','https://www.qq.com/favicon.ico'],
+                     ['本站','https://3208259164.github.io/XuetongNavigator/robots.txt']]},
+    {g:'国外', list:[['Google','https://www.google.com/favicon.ico'],
+                     ['GitHub','https://github.com/favicon.ico'],
+                     ['Cloudflare','https://www.cloudflare.com/favicon.ico']]}
+  ];
+
+  function now(){ return (window.performance&&performance.now)?performance.now():Date.now(); }
+
+  function runConn(){
+    var box=$('conns'); box.innerHTML='';
+    var pending=0, done=0, okCnt=0;
+    CONN.forEach(function(g){ pending+=g.list.length; });
+    CONN.forEach(function(g){
+      var h=document.createElement('div'); h.className='row';
+      h.innerHTML='<span class="k">'+g.g+'</span><span class="v" style="color:var(--faint)"></span>';
+      box.appendChild(h);
+      g.list.forEach(function(item){
+        var row=document.createElement('div'); row.className='row';
+        row.innerHTML='<span class="k" style="padding-left:14px">'+item[0]+'</span><span class="v">检测中…</span>';
+        box.appendChild(row);
+        var v=row.querySelector('.v'), t0=now();
+        fetchT(item[1], 6000, {mode:'no-cors'}).then(function(){
+          v.textContent='通  '+Math.round(now()-t0)+' ms'; v.className='v ok'; okCnt++;
+        },function(){
+          v.textContent='不通或超时'; v.className='v bad';
+        }).then(function(){
+          done++;
+          if(done!==pending) return;
+          var all=(okCnt===pending);
+          set('connSt', all?'全部可达':(okCnt?'部分不可达':'全部不可达'), all?'ok':(okCnt?'mid':'bad'));
+          set('connVerdict', all?'当前网络能访问全部检测站点':
+              (okCnt?('有 '+(pending-okCnt)+' 个站点不可达，可能是网络限制，也可能是站点自身故障'):
+                     '全部不可达，先检查本机是否联网'), all?'ok':(okCnt?'mid':'bad'));
+        });
+      });
+    });
+  }
+
+  // 本机时间与服务器时间比对：时间偏差过大会让 HTTPS 证书校验失败
+  function runClock(){
+    var t0=Date.now();
+    fetchT('https://ipinfo.io/json', 9000).then(function(r){
+      var rtt=Date.now()-t0, d=r.headers&&r.headers.get('date');
+      if(!d) throw new Error('no date');
+      var srv=Date.parse(d);
+      if(!srv) throw new Error('bad date');
+      var diff=Math.round((Date.now()-rtt/2-srv)/1000);
+      store.clock=diff;
+      var ok=Math.abs(diff)<=120;
+      set('cClock', ok? ('与服务器相差 '+Math.abs(diff)+' 秒'):
+                        ('偏差 '+Math.abs(diff)+' 秒，可能导致 HTTPS 证书校验失败'), ok?'ok':'bad');
+    }).catch(function(){ set('cClock','无法获取服务器时间','mid'); });
   }
 
   function runRTC(){
@@ -234,8 +318,17 @@
         set('rtcPub', pub.length? pub.join(', '):'未暴露', pub.length?'mid':'ok');
         set('rtcSt', local.length||pub.length? '有信息':'无泄露', local.length||pub.length?'mid':'ok');
         store.rtc={local:local,pub:pub};
+        if(pub.length && store.ip){
+          var sameIp=false;
+          for(var i=0;i<pub.length;i++){ if(pub[i]===store.ip) sameIp=true; }
+          set('rtcCmp', sameIp? '与出口 IP 一致':'与出口 IP 不同（'+pub[0]+'），可能绕过代理暴露真实地址', sameIp?'ok':'mid');
+        } else if(pub.length){
+          set('rtcCmp','已取到公网地址，出口 IP 尚未返回','mid');
+        } else {
+          set('rtcCmp','未暴露','ok');
+        }
       }
-    }catch(e){ set('rtcSt','检测失败','mid'); }
+    }catch(e){ set('rtcSt','检测失败','mid'); set('rtcCmp','未能检测','mid'); }
   }
 
   function mask(s){ return (s||'').replace(/\d+$/,'***').replace(/^(\d+\.\d+)\.\d+\.\d+$/,'$1.*.*'); }
@@ -250,6 +343,11 @@
     lines.push('多域名出口：'+$('splitVerdict').textContent);
     lines.push('WebRTC 本地：'+mask(($('rtcLocal').textContent||'')));
     lines.push('WebRTC 公网：'+mask(($('rtcPub').textContent||'')));
+    lines.push('WebRTC 与出口：'+$('rtcCmp').textContent);
+    lines.push('');
+    lines.push('连通性：'+$('connVerdict').textContent);
+    var rows=$('conns').querySelectorAll('.row');
+    for(var i=1;i<rows.length;i++){ lines.push('  '+rows[i].textContent.replace(/\s+/g,' ').trim()); }
     lines.push('');
     lines.push('UA：'+navigator.userAgent);
     lines.push('屏幕：'+$('scr').textContent);
@@ -257,9 +355,11 @@
     lines.push('语言：'+$('lang').textContent);
     lines.push('Canvas：'+$('cv').textContent);
     lines.push('图形渲染器：'+$('gl').textContent);
+    lines.push('CPU / 内存：'+$('hw').textContent);
     lines.push('');
     lines.push('时区一致性：'+$('cTz').textContent);
     lines.push('语言一致性：'+$('cLang').textContent);
+    lines.push('本机时间：'+$('cClock').textContent);
     var txt=lines.join('\n');
     // 统一打码：报告里出现的所有 IPv4 只保留前两段
     txt=txt.replace(/\b(\d{1,3}\.\d{1,3})\.\d{1,3}\.\d{1,3}\b/g, '$1.*.*');
@@ -272,6 +372,8 @@
   $('rerun').addEventListener('click', function(){ location.reload(); });
 
   runSplit();
+  runConn();
+  runClock();
   runRTC();
 })();
 </script>
