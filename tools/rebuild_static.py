@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""数据改动后，把「由数据决定的页面」重新生成一遍，避免数据与页面打架。
+
+覆盖三类产物：
+  1. c/*.html        分类页（标题里的条数、卡片列表、其他分类入口）
+  2. index.html      首页 <!--STATIC_START--> 段（无 JS 时可见的静态卡片，每类前 8 条）
+  3. sitemap.xml     /s/ 与 /c/ 的 URL 集合
+
+不改动的：s/*.html 详情页（含人工撰写的长文，除非用 --missing 给缺页的条目补基础页）
+
+用法：
+  python3 tools/rebuild_static.py              # 重建分类页 + 首页静态段 + sitemap
+  python3 tools/rebuild_static.py --check      # 只检查不一致，不写文件（退出码 1 表示有差异）
+  python3 tools/rebuild_static.py --missing    # 额外为没有详情页的条目生成基础页
+"""
+import json
+import os
+import re
+import sys
+import html
+from urllib.parse import quote
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = 'https://3208259164.github.io/XuetongNavigator'
+PER_CAT = 8  # 首页每个分类内联几条
+
+# 分类 → 文件名。历史命名（AI 工具 → gongju）必须保留，否则旧链接会 404
+SLUG = {
+    '推荐': 'tuijian', '马列经典': 'maliejingdian', '图书馆与文献': 'tushuguanyuwenxian',
+    '安全与开源': 'anquanyukaiyuan', 'AI 工具': 'gongju', '学术科研': 'xueshukeyan',
+    '编程开发': 'bianchengkaifa', '资源搜索': 'ziyuansousuo', '网盘资源': 'wangpanziyuan',
+    '在线工具': 'zaixiangongju', '学习资料': 'xuexiziliao', '素材设计': 'sucaisheji',
+    '地球与宇宙': 'diqiuyuyuzhou', '软件应用': 'ruanjianyingyong', '浏览器扩展': 'liulanqikuozhan',
+    '系统与镜像': 'xitongyujingxiang', '影视': 'yingshi', '动漫漫画': 'dongmanmanhua',
+    '古籍文史': 'gujiwenshi', '音乐音频': 'yinyueyinpin', '游戏': 'youxi',
+    '社区资讯': 'shequzixun', '其他': 'qita',
+}
+
+
+def esc(s):
+    return html.escape(str(s if s is not None else ''), quote=True)
+
+
+def load():
+    links = json.load(open(os.path.join(ROOT, 'data', 'links.json'), encoding='utf-8'))
+    cats = json.load(open(os.path.join(ROOT, 'data', 'cats.json'), encoding='utf-8'))['cats']
+    return links['links'], sorted(cats, key=lambda c: -c.get('weight', 0))
+
+
+def cat_slug(name):
+    if name in SLUG:
+        return SLUG[name]
+    return re.sub(r'[^a-z0-9]', '', ''.join(__import__('pypinyin').lazy_pinyin(name)))
+
+
+def card(it, prefix=''):
+    return ('<a class="card" href="%ss/%s.html" data-id="%s"><span class="ico-box"><img src="%sicons/%s.png" '
+            'alt="" loading="lazy"></span><span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'
+            % (prefix, it['id'], it['id'], prefix, it['id'], esc(it['name']), esc(it['desc'])))
+
+
+# ── 1. 分类页
+def build_cat_page(c, links, cats):
+    name = c['name']
+    items = sorted([x for x in links if x['cat'] == name], key=lambda x: -x.get('weight', 0))
+    others = ''.join('<a href="%s.html">%s</a>' % (cat_slug(o['name']), esc(o['name']))
+                     for o in cats if o['name'] != name)
+    descr = '%s分类下收录 %d 个站点：%s。' % (name, len(items), '、'.join(x['name'] for x in items[:6]))
+    jsonld = json.dumps({
+        '@context': 'https://schema.org', '@type': 'CollectionPage', 'name': name,
+        'url': '%s/c/%s.html' % (SITE, cat_slug(name)),
+        'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(items), 'itemListElement': [
+            {'@type': 'ListItem', 'position': i + 1, 'name': x['name'],
+             'url': '%s/s/%s.html' % (SITE, x['id'])} for i, x in enumerate(items)]}},
+        ensure_ascii=False, indent=1)
+    return '''<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{name} - {n} 个站点 | 学通资源导航</title>
+<meta name="description" content="{descr}">
+<link rel="canonical" href="{site}/c/{slug}.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{name} - {n} 个站点 | 学通资源导航">
+<meta property="og:description" content="{descr}">
+<meta property="og:image" content="{site}/og/og-home.png">
+<meta property="og:url" content="{site}/c/{slug}.html">
+<meta property="og:site_name" content="学通资源导航">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+{css}
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html">&#8592; 返回首页</a>
+  <h1>{name}</h1>
+  <div class="sub">共 {n} 个站点，按权重排序</div>
+  <div class="grid">{cards}</div>
+
+  <div class="others">
+    <h2>其他分类</h2>
+    <div class="other-links">{others}</div>
+  </div>
+</div>
+{script}
+<script type="application/ld+json">
+{jsonld}
+</script>
+{cf}
+'''.format(name=esc(name), n=len(items), descr=esc(descr), site=SITE, slug=cat_slug(name),
+           css=cat_css(), cards=''.join(card(x, '../') for x in items), others=others,
+           script=cat_script(), jsonld=jsonld, cf=cat_cf())
+
+
+_cache = {}
+
+
+def cat_css():
+    if 'css' not in _cache:
+        p = os.path.join(ROOT, 'tools', '_ref_cat.html')
+        s = open(p, encoding='utf-8').read()
+        _cache['css'] = re.search(r'<style>.*?</style>', s, re.S).group(0)
+    return _cache['css']
+
+
+def cat_cf():
+    if 'cf' not in _cache:
+        p = os.path.join(ROOT, 'tools', '_ref_cat.html')
+        s = open(p, encoding='utf-8').read()
+        _cache['cf'] = s[s.find('<!-- Cloudflare'):]
+    return _cache['cf']
+
+
+def cat_script():
+    if 'script' not in _cache:
+        p = os.path.join(ROOT, 'tools', '_ref_cat.html')
+        s = open(p, encoding='utf-8').read()
+        _cache['script'] = s[s.find('<script>'):s.find('<script type="application/ld+json"')]
+    return _cache['script']
+
+
+# ── 2. 首页静态段
+def build_static(links, cats):
+    parts = []
+    for c in cats:
+        items = sorted([x for x in links if x['cat'] == c['name']], key=lambda x: -x.get('weight', 0))
+        if not items:
+            continue
+        q = quote(c['name'])
+        parts.append('<section class="sec"><div class="sec-h"><a class="sec-t" href="#cat/%s">%s</a>'
+                     '<span class="sec-n">%d</span><a class="sec-more" href="#cat/%s">全部 &#8594;</a></div>'
+                     '<div class="sec-g">%s</div></section>'
+                     % (q, esc(c['name']), len(items), q, ''.join(card(x) for x in items[:PER_CAT])))
+    return ''.join(parts)
+
+
+# ── 3. sitemap
+def build_sitemap(links, cats):
+    p = os.path.join(ROOT, 'sitemap.xml')
+    s = open(p, encoding='utf-8').read()
+    keep = []
+    for line in s.split('\n'):
+        if '/s/' in line or '/c/' in line:
+            continue
+        keep.append(line)
+    head = '\n'.join(l for l in keep if '</urlset>' not in l and l.strip())
+    body = ['  <url><loc>%s/c/%s.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>'
+            % (SITE, cat_slug(c['name'])) for c in sorted(cats, key=lambda x: cat_slug(x['name']))]
+    body += ['  <url><loc>%s/s/%s.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>'
+             % (SITE, x['id']) for x in sorted(links, key=lambda x: x['id'])]
+    return head + '\n' + '\n'.join(body) + '\n</urlset>\n'
+
+
+# ── 4. 缺详情页的条目（基础页，不含长文）
+def build_basic_detail(it, links, cats):
+    cat = [c for c in cats if c['name'] == it['cat']]
+    sub = it.get('sub', '')
+    rel = sorted([x for x in links if x['cat'] == it['cat'] and x['id'] != it['id']],
+                 key=lambda x: -x.get('weight', 0))[:4]
+    rel_html = ''.join('<a href="%s.html"><span class="ic2"><img src="../icons/%s.png" alt="%s" loading="lazy">'
+                       '</span><span class="t">%s</span></a>' % (x['id'], x['id'], esc(x['name']), esc(x['name']))
+                       for x in rel)
+    title = '%s - %s | 学通资源导航' % (it['name'], it['cat'])
+    dom = re.sub(r'^https?://', '', it['url']).split('/')[0]
+    tags = ''.join('<span class="tg tg-neutral">%s</span>' % esc(t) for t in (it.get('tags') or [])) \
+        or '<span class="tg tg-none">未标注</span>'
+    return '''<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{site}/og/og-home.png">
+<meta property="og:url" content="{site}/s/{id}.html">
+<meta property="og:site_name" content="学通资源导航">
+<link rel="canonical" href="{site}/s/{id}.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/style.css">
+{css}
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html#/cat/{catq}">&#8592; 返回 {cat}</a>
+  <div class="head">
+    <span class="ic"><img src="../icons/{id}.png" alt="{name}" loading="lazy"></span>
+    <div><h1>{name}</h1><div class="tagline">{cat} · {sub}</div></div>
+  </div>
+  <a class="cta" href="{url}" target="_blank" rel="noopener nofollow">访问 {name} &#8599;</a>
+  <div class="desc">{desc}</div>
+  <div class="info">
+    <div class="info-row"><span class="k">域名</span><span class="v">{dom}</span></div>
+    <div class="info-row"><span class="k">分类</span><span class="v">{cat} · {sub}</span></div>
+    <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs">{tags}</span></span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="{id}">读取中</span></div>
+  </div>
+  <div class="ops">
+    <button type="button" id="favBtn" data-id="{id}">&#9734; 收藏</button>
+    <button type="button" id="copyBtn" data-url="{url}">&#128203; 复制链接</button>
+  </div>
+  <h2>同类站点</h2>
+  <div class="rel">{rel}</div>
+  <div class="foot">
+    <p>本站仅收录网站名称、简介与链接，不存储、不代理任何内容。</p>
+    <p>内容版权归 {name} 及各站点所有。</p>
+    <p><a href="../about.html">关于与反馈</a></p>
+  </div>
+</div>
+{cf}
+'''.format(title=esc(title), desc=esc(it['desc']), site=SITE, id=it['id'], name=esc(it['name']),
+           cat=esc(it['cat']), catq=quote(it['cat']), sub=esc(sub), url=esc(it['url']), dom=esc(dom),
+           tags=tags, rel=rel_html, css=detail_css(), cf=cat_cf())
+
+
+def detail_css():
+    if 'dcss' not in _cache:
+        p = os.path.join(ROOT, 'tools', '_ref_detail.html')
+        s = open(p, encoding='utf-8').read()
+        _cache['dcss'] = re.search(r'<style>.*?</style>', s, re.S).group(0)
+    return _cache['dcss']
+
+
+def main():
+    check = '--check' in sys.argv
+    links, cats = load()
+    problems = []
+
+    # 分类计数
+    real = {}
+    for x in links:
+        real[x['cat']] = real.get(x['cat'], 0) + 1
+    for name, n in real.items():
+        if name not in SLUG:
+            problems.append('分类没有 slug 映射：%s' % name)
+
+    # 分类页
+    for c in cats:
+        p = os.path.join(ROOT, 'c', cat_slug(c['name']) + '.html')
+        want = build_cat_page(c, links, cats)
+        if not os.path.exists(p):
+            problems.append('缺分类页 c/%s.html' % cat_slug(c['name']))
+            if not check:
+                open(p, 'w', encoding='utf-8', newline='').write(want)
+        elif open(p, encoding='utf-8').read() != want:
+            problems.append('分类页与数据不一致 c/%s.html（数据 %d 条）' % (cat_slug(c['name']), real.get(c['name'], 0)))
+            if not check:
+                open(p, 'w', encoding='utf-8', newline='').write(want)
+
+    # 首页静态段
+    p = os.path.join(ROOT, 'index.html')
+    s = open(p, encoding='utf-8').read()
+    i, j = s.find('<!--STATIC_START-->'), s.find('<!--STATIC_END-->')
+    if i < 0 or j < 0:
+        problems.append('index.html 里找不到 STATIC 段标记')
+    else:
+        want = build_static(links, cats)
+        if s[i + len('<!--STATIC_START-->'):j] != want:
+            problems.append('首页静态段与数据不一致（数据 %d 条 / %d 分类）' % (len(links), len(cats)))
+            if not check:
+                s = s[:i + len('<!--STATIC_START-->')] + want + s[j:]
+                open(p, 'w', encoding='utf-8', newline='').write(s)
+
+    # sitemap
+    p = os.path.join(ROOT, 'sitemap.xml')
+    old = open(p, encoding='utf-8').read()
+    want = build_sitemap(links, cats)
+    if old != want:
+        n_old, n_new = old.count('<url>'), want.count('<url>')
+        if n_old != n_new:
+            problems.append('sitemap URL 数不符：%d → 应为 %d' % (n_old, n_new))
+        else:
+            problems.append('sitemap 内容有差异（URL 数相同）')
+        if not check:
+            open(p, 'w', encoding='utf-8', newline='').write(want)
+
+    # 缺详情页
+    missing = [x for x in links if not os.path.exists(os.path.join(ROOT, 's', x['id'] + '.html'))]
+    if missing:
+        problems.append('缺详情页 %d 个：%s' % (len(missing), ', '.join(x['id'] for x in missing[:8])))
+        if '--missing' in sys.argv and not check:
+            for x in missing:
+                open(os.path.join(ROOT, 's', x['id'] + '.html'), 'w', encoding='utf-8', newline='').write(
+                    build_basic_detail(x, links, cats))
+            print('已补基础详情页 %d 个' % len(missing))
+
+    if problems:
+        print('发现 %d 处不一致：' % len(problems))
+        for x in problems:
+            print('  -', x)
+        if not check:
+            print('\n已按数据重建（s/*.html 详情页未动）。')
+        sys.exit(1)
+    print('✅ 分类页 / 首页静态段 / sitemap 均与数据一致（%d 条 / %d 分类）' % (len(links), len(cats)))
+
+
+if __name__ == '__main__':
+    main()
