@@ -95,3 +95,7 @@ jobs:
                 title, body, labels: ['死链巡检']
               });
             }
+
+      - name: 页面与数据一致性
+        # 数据改了但分类页/首页静态段/sitemap 没重建时会在这里报错
+        run: python3 tools/rebuild_static.py --check

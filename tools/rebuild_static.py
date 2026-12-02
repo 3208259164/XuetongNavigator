@@ -175,6 +175,27 @@ def build_sitemap(links, cats):
 
 
 # ── 4. 缺详情页的条目（基础页，不含长文）
+def detail_jsonld(it):
+    from datetime import date
+    url = '%s/s/%s.html' % (SITE, it['id'])
+    cat = it['cat']
+    return json.dumps({
+        '@context': 'https://schema.org',
+        '@graph': [
+            {'@type': 'WebPage', '@id': url + '#webpage', 'url': url,
+             'name': '%s - %s' % (it['name'], cat), 'description': it['desc'],
+             'inLanguage': 'zh-CN',
+             'isPartOf': {'@type': 'WebSite', 'name': '学通资源导航', 'url': SITE + '/'},
+             'about': {'@type': 'Thing', 'name': it['name']},
+             'datePublished': it.get('date') or date.today().isoformat()},
+            {'@type': 'BreadcrumbList', 'itemListElement': [
+                {'@type': 'ListItem', 'position': 1, 'name': '首页', 'item': SITE + '/'},
+                {'@type': 'ListItem', 'position': 2, 'name': cat, 'item': '%s/#/cat/%s' % (SITE, quote(cat))},
+                {'@type': 'ListItem', 'position': 3, 'name': it['name'], 'item': url}]}
+        ]}, ensure_ascii=False, indent=1)
+
+
+
 def build_basic_detail(it, links, cats):
     cat = [c for c in cats if c['name'] == it['cat']]
     sub = it.get('sub', '')
@@ -232,10 +253,13 @@ def build_basic_detail(it, links, cats):
     <p><a href="../about.html">关于与反馈</a></p>
   </div>
 </div>
+<script type="application/ld+json">
+{jsonld}
+</script>
 {cf}
 '''.format(title=esc(title), desc=esc(it['desc']), site=SITE, id=it['id'], name=esc(it['name']),
            cat=esc(it['cat']), catq=quote(it['cat']), sub=esc(sub), url=esc(it['url']), dom=esc(dom),
-           tags=tags, rel=rel_html, css=detail_css(), cf=cat_cf())
+           tags=tags, rel=rel_html, css=detail_css(), cf=cat_cf(), jsonld=detail_jsonld(it))
 
 
 def detail_css():
