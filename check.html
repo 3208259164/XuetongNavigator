@@ -65,6 +65,7 @@
     <div class="row"><span class="k">归属地</span><span class="v" id="geo">—</span></div>
     <div class="row"><span class="k">网络提供方</span><span class="v" id="isp">—</span></div>
     <div class="row"><span class="k">IP 时区</span><span class="v" id="iptz">—</span></div>
+    <div class="row"><span class="k">代理特征</span><span class="v" id="proxy">判断中…</span></div>
   </div>
 
   <div class="panel">
@@ -77,6 +78,13 @@
     <h2>连通性 <span class="st" id="connSt">检测中</span></h2>
     <div id="conns"></div>
     <div class="row"><span class="k">判断</span><span class="v" id="connVerdict">—</span></div>
+  </div>
+
+  <div class="panel">
+    <h2>网络质量 <span class="st" id="netSt">读取中</span></h2>
+    <div class="row"><span class="k">连接类型</span><span class="v" id="netType">—</span></div>
+    <div class="row"><span class="k">实测往返</span><span class="v" id="netRtt">—</span></div>
+    <div class="row"><span class="k">传输协议</span><span class="v" id="netProto">—</span></div>
   </div>
 
   <div class="panel">
@@ -354,6 +362,60 @@
     }).catch(function(){ set('cClock','无法获取服务器时间','mid'); });
   }
 
+  /* 代理特征：免费且支持跨域的代理检测 API 基本都关闭了（ipapi.is 的 is_proxy 属付费字段、
+     proxycheck.io 无 CORS 头、ip-api.com 免费版只有 HTTP），这里用 IP 归属 + WebRTC 做启发式判断 */
+  var CLOUD_RE=/cloud|hosting|datacenter|data ?center|server|amazon|aws|google|azure|microsoft|tencent|aliyun|alibaba|ovh|digitalocean|vultr|linode|hetzner|contabo|oracle|leaseweb|choopa|m247|colocation/i;
+
+  function runProxy(){
+    var org=(store.isp||'').trim();
+    var isCloud=CLOUD_RE.test(org);
+    var rtcPub=(store.rtc&&store.rtc.pub)||[];
+    var rtcDiff=false;
+    if(rtcPub.length && store.ip){
+      rtcDiff=rtcPub.every(function(x){ return x!==store.ip; });
+    }
+    var parts=[], lvl='ok';
+    if(rtcDiff){ parts.push('WebRTC 暴露的 IP 与出口 IP 不同'); lvl='bad'; }
+    if(isCloud){ parts.push('出口 IP 属云服务商或机房（'+org.slice(0,40)+'）'); if(lvl!=='bad') lvl='mid'; }
+    if(!parts.length){ parts.push('未发现明显代理特征（'+(org?org.slice(0,30):'归属信息不足')+'）'); }
+    parts.push('启发式判断，仅供参考');
+    set('proxy', parts.join('；'), lvl);
+    store.proxy=lvl;
+  }
+
+  function runNet(){
+    var c=navigator.connection||navigator.webkitConnection||navigator.mozConnection;
+    var a=[];
+    if(c){
+      if(c.effectiveType) a.push(String(c.effectiveType).toUpperCase());
+      if(typeof c.rtt==='number') a.push('估算 RTT '+c.rtt+' ms');
+      if(typeof c.downlink==='number') a.push('估算 '+c.downlink+' Mbps');
+      if(typeof c.saveData==='boolean') a.push(c.saveData?'省流量已开':'省流量未开');
+    }
+    set('netType', a.length? a.join(' · ') : '浏览器未提供（Safari 与部分 WebView 不支持）', a.length?'':'mid');
+
+    setTimeout(function(){
+      try{
+        var keys=['myip.ipip.net','ipinfo.io','ipwho.is','ipify'], ds=[], proto='';
+        performance.getEntriesByType('resource').forEach(function(e){
+          for(var i=0;i<keys.length;i++){
+            if(e.name.indexOf(keys[i])>-1 && e.duration>0){
+              ds.push(e.duration);
+              if(e.nextHopProtocol) proto=e.nextHopProtocol;
+            }
+          }
+        });
+        if(ds.length){
+          ds.sort(function(x,y){return x-y;});
+          var med=Math.round(ds[Math.floor(ds.length/2)]);
+          set('netRtt', '中位 '+med+' ms（'+Math.round(ds[0])+'–'+Math.round(ds[ds.length-1])+' ms，'+ds.length+' 次探测）','');
+          set('netSt','完成','ok');
+        } else { set('netRtt','未取到','mid'); set('netSt','部分完成','mid'); }
+        set('netProto', proto? proto.toUpperCase() : '未提供（跨域站点未授权 Timing-Allow-Origin）', proto?'':'mid');
+      }catch(e){ set('netRtt','读取失败','mid'); set('netSt','读取失败','mid'); }
+    }, 3000);
+  }
+
   function runRTC(){
     var local=[], pub=[];
     var PC=window.RTCPeerConnection||window.webkitRTCPeerConnection;
@@ -510,7 +572,9 @@
   runSplit();
   runConn();
   runClock();
+  runNet();
   runRTC();
+  setTimeout(runProxy, 3500);   // 等 IP 归属与 WebRTC 结果都回来后再判断
 })();
 </script>
 </body>
