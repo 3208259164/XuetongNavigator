@@ -38,12 +38,12 @@ li{margin-bottom:6px}
 .btn{display:inline-block;margin-top:10px;font-size:13px;padding:8px 14px;border-radius:9px;
  background:var(--brand);color:#fff;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--brand);border:1px solid color-mix(in srgb,var(--brand) 40%,var(--line));margin-left:8px}
-.joiner{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.joiner input{flex:1 1 150px;min-width:0;padding:10px 12px;border:1px solid var(--line);border-radius:10px;
- background:var(--bg);color:var(--text);font-size:15px;font-family:inherit;-webkit-appearance:none}
+.joiner{display:flex;gap:8px;margin-top:8px;flex-wrap:nowrap;align-items:stretch}
+.joiner input{flex:1 1 auto;width:1%;min-width:0;padding:10px 10px;border:1px solid var(--line);border-radius:10px;
+ background:var(--bg);color:var(--text);font-size:15px;font-family:inherit;-webkit-appearance:none;box-sizing:border-box}
 .joiner input:focus{outline:none;border-color:var(--brand)}
-.jbtn{flex:0 0 auto;padding:10px 16px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);
- color:#fff;font-size:14px;font-family:inherit;cursor:pointer}
+.jbtn{flex:0 0 auto;padding:10px 12px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);
+ color:#fff;font-size:14px;font-family:inherit;cursor:pointer;white-space:nowrap}
 .jbtn.ghost{background:transparent;color:var(--brand);border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
 .jhint{margin-top:8px;font-size:12px;color:var(--faint);line-height:1.7}
 .foot{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);line-height:1.8}
@@ -81,6 +81,13 @@ li{margin-bottom:6px}
   </div>
 
   <div class="card">
+    <div class="k">QQ 频道</div>
+    <div class="v">学通资源导航</div>
+    <div class="h">频道里发更新和失效提醒，也能直接在频道里说。</div>
+    <a class="btn" href="https://pd.qq.com/s/N9tkf0om2x?b=9" target="_blank" rel="noopener noreferrer">打开频道</a>
+  </div>
+
+  <div class="card">
     <div class="k">适合长一点的说明</div>
     <div class="v">fictional-doodle.percolate882@passinbox.com</div>
     <div class="h">建议在标题里写清是推荐站点还是报告失效，正文附上地址，方便处理。</div>
@@ -96,14 +103,12 @@ li{margin-bottom:6px}
 
   <div class="card">
     <div class="k">直接加群或找人</div>
-    <div class="v">输入群号或 QQ 号，点对应按钮</div>
-    <div class="h">需要在手机上、且已安装 QQ，点击后会自动唤起 QQ 完成跳转。同一个号码既可能是群号也可能是 QQ 号，所以两个按钮分开。</div>
     <div class="joiner">
       <input id="qNum" type="tel" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="群号或 QQ 号">
       <button type="button" class="jbtn" id="joinGroup">加群</button>
       <button type="button" class="jbtn ghost" id="joinFriend">加 QQ</button>
     </div>
-    <div class="jhint" id="jHint"></div>
+    <div class="jhint" id="jHint">手机上点击后会自动唤起 QQ。同一个号码既可能是群号也可能是 QQ 号，两个按钮分开。</div>
   </div>
 
   <p style="margin-top:14px;font-size:13px;color:var(--sub)">每个资源的详情页都有反馈入口，点开时会自动带上该资源的名称和地址，复制后直接发给上面任一渠道即可，不用自己描述是哪个站。</p>
