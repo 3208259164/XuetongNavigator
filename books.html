@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f7f9">
 <title>经典书库 | 学通资源导航</title>
-<meta name="description" content="马列经典著作书库，马克思、恩格斯、列宁、毛泽东著作合集，支持在线阅读与下载。">
+<meta name="description" content="马列经典著作书库：马克思、恩格斯、列宁、毛泽东著作合集，收录 98 部经典原著（可直接在线阅读）与蓝奏云网盘文库 73 个资料夹（可按目录下载）。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3Cpath d='M9 20l4-9 4 6 3-4 3 7z' fill='white'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/style.css">
 <style>
@@ -51,6 +51,17 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 .bfmt{font-size:10px;padding:1px 6px;border-radius:4px;background:var(--panel-2);color:var(--sub);text-transform:uppercase}
 .barrow{color:var(--faint);font-size:14px;flex:none}
 .bempty{padding:60px 0;text-align:center;color:var(--faint);font-size:13px}
+.bfolder{cursor:pointer}
+.bfolder.open{border-radius:11px 11px 0 0;border-bottom-color:transparent}
+.bitem.bfolder:hover{transform:none}
+.bpath{display:block;font-size:11px;color:var(--faint);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barrow.open{transform:rotate(180deg)}
+.bsub{margin:-8px 0 0;padding:12px 14px 14px;background:var(--panel-2);border:1px solid var(--line);border-top:0;border-radius:0 0 11px 11px}
+.bsub ol{margin:0 0 10px;padding-left:22px;font-size:13px;line-height:1.8;color:var(--text)}
+.bsub li{margin:1px 0}
+.baut{color:var(--faint);font-size:11.5px;margin-left:6px}
+.bgo{display:inline-block;padding:8px 14px;border-radius:9px;background:var(--brand);color:#fff;font-size:13px;text-decoration:none}
+html[data-theme="dark"] .bgo{color:#0e1116}
 </style>
 <meta property="og:image" content="https://3208259164.github.io/XuetongNavigator/og/og-books.png">
 <meta property="og:image:width" content="1200">
@@ -71,9 +82,9 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 
 <div class="bwrap">
   <div class="bhero">
-    收录 <strong id="total">0</strong> 部马列经典著作，书源来自
-    <a href="https://marxism.forum/" target="_blank" rel="noopener">马列毛主义研习社</a>，
-    点击条目跳转到原站阅读与下载。
+    收录 <strong id="total">0</strong> 部马列经典著作。经典原著来自
+    <a href="https://marxism.forum/" target="_blank" rel="noopener">马列毛主义研习社</a>，点击直接阅读；
+    「网盘文库」是蓝奏云上整档分享的资料，点开条目可看目录，再按路径到网盘下载。
   </div>
 
   <div class="bsrch">
@@ -87,7 +98,7 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 
 <script>
 (function(){
-  var D=null, state={group:'all', q:''};
+  var D=null, state={group:'all', q:'', open:{}};
   var $=function(s){return document.querySelector(s)};
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){
@@ -105,7 +116,7 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
     return D.books.filter(function(b){
       // 有关键词时跨分组搜索，不受当前分组限制
       if(q){
-        var hay=(b.title+' '+b.author+' '+b.tag).toLowerCase();
+        var hay=(b.title+' '+b.author+' '+b.tag+' '+(b.items?b.items.map(function(x){return x.t+' '+x.a}).join(' '):'')).toLowerCase();
         return hay.indexOf(q)>=0;
       }
       if(state.group!=='all' && b.group!==state.group) return false;
@@ -118,8 +129,21 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
     $('#cnt').textContent=arr.length+' 部';
     if(!arr.length){$('#list').innerHTML='<div class="bempty">没有匹配的书目</div>';return}
     $('#list').innerHTML=arr.map(function(b,i){
+      var n=String(i+1).padStart(2,'0');
+      if(b.fmt==='folder'){
+        var op=!!state.open[b.id];
+        var sub=op?('<div class="bsub"><ol>'+(b.items||[]).map(function(it){
+            return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
+          }).join('')+'</ol><a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开网盘，按上面的路径逐层点进去</a></div>'):'';
+        return '<div class="bitem bfolder'+(op?' open':'')+'" data-fid="'+esc(b.id)+'">'+
+          '<span class="bnum">'+n+'</span>'+
+          '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
+          '<span class="bm"><span>'+esc(b.tag)+'</span><span class="bfmt">'+b.count+' 本 · 需下载</span></span>'+
+          '<span class="bpath">'+esc((b.path||[]).join(' / '))+'</span></span>'+
+          '<span class="barrow'+(op?' open':'')+'">&#9662;</span></div>'+sub;
+      }
       return '<a class="bitem" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
-        '<span class="bnum">'+String(i+1).padStart(2,'0')+'</span>'+
+        '<span class="bnum">'+n+'</span>'+
         '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
         '<span class="bm"><span>'+esc(b.author)+'</span><span>'+esc(b.tag)+'</span>'+
         '<span class="bfmt">'+esc(b.fmt)+'</span></span></span>'+
@@ -138,7 +162,10 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 
   function bind(){
     document.addEventListener('click',function(e){
-      var b=e.target.closest?e.target.closest('#groups button'):null;
+      if(!e.target.closest) return;
+      var f=e.target.closest('.bfolder');
+      if(f){var id=f.getAttribute('data-fid');state.open[id]=!state.open[id];render();return}
+      var b=e.target.closest('#groups button');
       if(b){state.group=b.getAttribute('data-g');renderGroups();render();}
     });
     var t=null;
