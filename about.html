@@ -38,12 +38,18 @@ li{margin-bottom:6px}
 .btn{display:inline-block;margin-top:10px;font-size:13px;padding:8px 14px;border-radius:9px;
  background:var(--brand);color:#fff;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--brand);border:1px solid color-mix(in srgb,var(--brand) 40%,var(--line));margin-left:8px}
-.joiner{display:flex;gap:8px;margin-top:8px;flex-wrap:nowrap;align-items:stretch}
-.joiner input{flex:1 1 auto;width:1%;min-width:0;padding:10px 10px;border:1px solid var(--line);border-radius:10px;
- background:var(--bg);color:var(--text);font-size:15px;font-family:inherit;-webkit-appearance:none;box-sizing:border-box}
-.joiner input:focus{outline:none;border-color:var(--brand)}
-.jbtn{flex:0 0 auto;padding:10px 12px;border-radius:10px;border:1px solid var(--brand);background:var(--brand);
- color:#fff;font-size:14px;font-family:inherit;cursor:pointer;white-space:nowrap}
+.join-card{display:block !important}
+.jc-t{font-size:13px;color:var(--sub);font-weight:600;margin-bottom:10px}
+.jc-in{display:block;width:100%;box-sizing:border-box;padding:12px 13px;border:1px solid var(--line);
+ border-radius:10px;background:var(--bg);color:var(--text);font-size:16px;font-family:inherit;
+ -webkit-appearance:none;text-align:center}
+.jc-in:focus{outline:none;border-color:var(--brand)}
+.jc-btns{display:flex;gap:10px;margin-top:10px}
+.jc-btns button{flex:1 1 0;padding:12px 0;border-radius:10px;font-size:14.5px;font-family:inherit;
+ cursor:pointer;border:1px solid var(--brand);background:var(--brand);color:#fff}
+.jc-btns button.ghost{background:transparent;color:var(--brand);
+ border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
+.jhint{margin-top:8px;font-size:12px;color:var(--faint);line-height:1.7;text-align:center}
 .jbtn.ghost{background:transparent;color:var(--brand);border-color:color-mix(in srgb,var(--brand) 40%,var(--line))}
 .jhint{margin-top:8px;font-size:12px;color:var(--faint);line-height:1.7}
 .foot{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--faint);line-height:1.8}
@@ -101,14 +107,14 @@ li{margin-bottom:6px}
     <a class="btn ghost" href="https://github.com/3208259164/XuetongNavigator/issues/new" target="_blank" rel="noopener noreferrer">打开 issue 页</a>
   </div>
 
-  <div class="card">
-    <div class="k">直接加群或找人</div>
-    <div class="joiner">
-      <input id="qNum" type="tel" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="群号或 QQ 号">
-      <button type="button" class="jbtn" id="joinGroup">加群</button>
-      <button type="button" class="jbtn ghost" id="joinFriend">加 QQ</button>
+  <div class="card join-card">
+    <div class="jc-t">搜索隐藏 Q群/Q号</div>
+    <input class="jc-in" id="qNum" type="tel" inputmode="numeric" maxlength="12" autocomplete="off" placeholder="输入群号或 QQ 号">
+    <div class="jc-btns">
+      <button type="button" id="joinGroup">加群</button>
+      <button type="button" class="ghost" id="joinFriend">加 QQ</button>
     </div>
-    <div class="jhint" id="jHint">手机上点击后会自动唤起 QQ。同一个号码既可能是群号也可能是 QQ 号，两个按钮分开。</div>
+    <div class="jhint" id="jHint"></div>
   </div>
 
   <p style="margin-top:14px;font-size:13px;color:var(--sub)">每个资源的详情页都有反馈入口，点开时会自动带上该资源的名称和地址，复制后直接发给上面任一渠道即可，不用自己描述是哪个站。</p>
