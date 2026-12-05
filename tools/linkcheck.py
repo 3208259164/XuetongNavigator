@@ -88,7 +88,7 @@ def write_announcements(report, links):
     if bad:
         lines.append("需要留意的条目：")
         for x in bad[:40]:
-            lines.append(f"{name.get(x['id'], x.get('name') or x['id'])}  HTTP {x.get('http')}  {x.get('url')}")
+            lines.append(f"- {name.get(x['id'], x.get('name') or x['id'])}  HTTP {x.get('http')}  {x.get('url')}")
         lines.append("")
         lines.append("以上为境外机器巡检结果，未连通不等于国内打不开，可先试备用入口。")
     else:
