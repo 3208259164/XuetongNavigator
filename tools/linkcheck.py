@@ -63,6 +63,76 @@ def check(rec):
     return {'id': rec['id'], 'name': rec['name'], 'url': url, 'result': kind, 'http': code}
 
 
+ANN = os.path.join(ROOT, 'data', 'announcements.json')
+
+
+def write_announcements(report, links):
+    """把本次巡检结果整理成一条公告，写入 data/announcements.json（保留最近 30 条）。
+
+    文件格式与 App 的公告接口信封一致：{"success":true,"data":{...list:[...]}}，
+    软件直接拉取即可当公告显示，不需要另做接口。
+    """
+    day = (report.get('checked_at') or time.strftime('%Y-%m-%d'))[:10]
+    items = report.get('items') or []
+    s = report.get('summary') or {}
+    bad = [x for x in items if x.get('result') in ('server_error', 'other', 'dead')]
+    name = {x['id']: x.get('name') or x['id'] for x in links}
+
+    lines = [
+        f"本次巡检共 {report.get('checked', len(items))} 条，"
+        f"正常 {s.get('ok', 0)} 条，环境不通 {s.get('env', 0)} 条，"
+        f"被目标站拦截 {s.get('blocked', 0)} 条，服务器报错 {s.get('server_error', 0)} 条，"
+        f"状态不明 {s.get('other', 0)} 条。",
+        "",
+    ]
+    if bad:
+        lines.append("需要留意的条目：")
+        for x in bad[:40]:
+            lines.append(f"{name.get(x['id'], x.get('name') or x['id'])}  HTTP {x.get('http')}  {x.get('url')}")
+        lines.append("")
+        lines.append("以上为境外机器巡检结果，未连通不等于国内打不开，可先试备用入口。")
+    else:
+        lines.append("本次没有需要留意的条目。")
+
+    ann = {
+        'id': f'check-{day}',
+        'title': f'巡检结果 {day}：{len(bad)} 条待留意' if bad else f'巡检结果 {day}：全部正常',
+        'summary': lines[0],
+        'content': '\n'.join(lines),
+        'coverImage': None,
+        'images': [],
+        'publishAt': (report.get('checked_at') or '').replace(' ', 'T') + '+08:00' if report.get('checked_at') else None,
+        'author': '学通导航',
+        'viewCount': 0,
+        'publisher': {'name': '学通导航', 'avatarUrl': None},
+        'isPinned': False,
+        'pinnedAt': None,
+        'pinExpireAt': None,
+        'sortOrder': 0,
+        'createdAt': (report.get('checked_at') or time.strftime('%Y-%m-%d %H:%M:%S')),
+        'updatedAt': (report.get('checked_at') or time.strftime('%Y-%m-%d %H:%M:%S')),
+    }
+
+    old = []
+    if os.path.exists(ANN):
+        try:
+            old = (json.load(open(ANN, encoding='utf-8')).get('data') or {}).get('list') or []
+        except Exception:
+            old = []
+    lst = [x for x in old if x.get('id') != ann['id']]
+    lst.insert(0, ann)
+    lst = lst[:30]
+    payload = {
+        'success': True,
+        'data': {
+            'total': len(lst), 'page': 1, 'pageSize': 100,
+            'totalPages': 1, 'hasMore': False, 'list': lst,
+        },
+    }
+    json.dump(payload, open(ANN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print(f'已写入巡检公告 {ann["id"]}（共 {len(lst)} 条历史）')
+
+
 def main():
     d = json.load(open(LINKS, encoding='utf-8'))
     links = d['links']
@@ -99,6 +169,8 @@ def main():
             'r': {x['id']: x['result'] for x in report.get('items', []) if x.get('result')}}
     json.dump(lite, open(os.path.join(ROOT, 'data', 'health-lite.json'), 'w', encoding='utf-8'),
               ensure_ascii=False, separators=(',', ':'))
+
+    write_announcements(report, links)
 
     print('\n分布:', dict(c))
     print(f'确认失效 {len(dead)} 条')
