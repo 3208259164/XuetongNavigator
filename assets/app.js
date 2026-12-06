@@ -255,8 +255,18 @@
     return best;
   }
 
+  /* 条目 id 里的序号（l0971 → 971），用来排「最近新增」；非数字 id 归 0 */
+  function idNum(id) {
+    var m = String(id || '').match(/(\d+)$/);
+    return m ? parseInt(m[1], 10) : 0;
+  }
+
   function filtered() {
     var q = state.q.trim().toLowerCase();
+    // 最近新增：按 id 序号倒序，取前 60 条，不受分类与标签限制
+    if (state.view === 'new' && !q) {
+      return DATA.slice().sort(function (a, b) { return idNum(b.id) - idNum(a.id); }).slice(0, 60);
+    }
     var out = DATA.filter(function (it) {
       if (state.view === 'fav') {
         if (!favs.has(it.id)) return false;
@@ -321,6 +331,11 @@
       $('#subTabs').innerHTML = '';
       renderTagBar();
       $('#stat').textContent = '';
+    } else if (state.view === 'new') {
+      crumb.innerHTML = '<h2>最近新增</h2><span class="cnt">' + list.length + ' 个</span>';
+      $('#subTabs').innerHTML = '';
+      renderTagBar();
+      $('#stat').textContent = '按收录时间倒序，最新加进来的在前';
     } else if (state.q.trim()) {
       crumb.innerHTML = '<h2>搜索结果</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
@@ -340,7 +355,7 @@
       return;
     }
     // 首页默认视图：按分类分区块，每组只露前几张，其余进分类页
-    if (state.cat === 'all' && !state.q.trim() && state.view !== 'fav' && !state.tags.length) {
+    if (state.cat === 'all' && !state.q.trim() && state.view !== 'fav' && state.view !== 'new' && !state.tags.length) {
       renderSections();
       if (io) io.disconnect();
       return;
@@ -519,6 +534,7 @@
     if (!h) return null;
     if (h.indexOf('cat/') === 0) return { cat: decodeURIComponent(h.slice(4)) };
     if (h === 'fav') return { fav: true };
+    if (h === 'new') return { newer: true };
     return null;
   }
 
@@ -534,6 +550,22 @@
     $('#clearBtn').hidden = !state.q;
     setMnav(cat === 'all' ? 'all' : 'cats');
     setHash(cat === 'all' ? '' : 'cat/' + encodeURIComponent(cat));
+    renderCats();
+    render(true);
+    closeDrawer();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function goNew() {
+    state.view = 'new';
+    state.cat = 'all';
+    state.sub = '';
+    state.q = '';
+    state.tags = [];
+    $('#q').value = '';
+    $('#clearBtn').hidden = true;
+    setMnav('all');
+    setHash('new');
     renderCats();
     render(true);
     closeDrawer();
@@ -595,7 +627,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261206d';
+  var DATA_VER = '20261206e';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -664,6 +696,7 @@
       if (t.id === 'scrim') { closeDrawer(); return; }
       if (t.closest && t.closest('#themeBtn, #themeBtn2')) { toggleTheme(); return; }
       if (t.closest && t.closest('#favBtn')) { goFav(); return; }
+      if (t.id === 'newBtn') { goNew(); return; }
       if (t.closest && t.closest('.sheet-x')) { closeSheet(); return; }
       if (t.id === 'sheet') { closeSheet(); return; }
       var relItem = t.closest ? t.closest('.rel-item') : null;
@@ -703,6 +736,7 @@
     window.addEventListener('hashchange', function () {
       var h = readHash();
       if (h && h.fav) { goFav(); }
+      else if (h && h.newer) { goNew(); }
       else if (h && h.cat) { go(h.cat); }
       else { go('all'); }
     });
@@ -733,6 +767,7 @@
       buildIndex();
       var init = readHash();
       if (init && init.fav) { state.view = 'fav'; }
+      else if (init && init.newer) { state.view = 'new'; state.cat = 'all'; }
       else if (init && init.cat && CATS.some(function (c) { return c.name === init.cat; })) {
         state.cat = init.cat; state.view = 'all';
       }
