@@ -81,10 +81,24 @@
   </div>
 
   <div class="panel">
-    <h2>网络质量 <span class="st" id="netSt">读取中</span></h2>
+    <h2>网络质量 <span class="st" id="qualitySt">读取中</span></h2>
     <div class="row"><span class="k">连接类型</span><span class="v" id="netType">—</span></div>
     <div class="row"><span class="k">实测往返</span><span class="v" id="netRtt">—</span></div>
     <div class="row"><span class="k">传输协议</span><span class="v" id="netProto">—</span></div>
+  </div>
+
+  <div class="panel">
+    <h2>网速 <span class="st" id="spdSt">未开始</span></h2>
+    <div class="row"><span class="k">下行</span><span class="v" id="spdDown">—</span></div>
+    <div class="row"><span class="k">上行</span><span class="v" id="spdUp">—</span></div>
+    <div class="row"><span class="k">说明</span><span class="v" id="spdNote">测速会消耗约 15MB 流量，建议在 Wi-Fi 下进行</span></div>
+    <div style="padding:12px 0 2px"><button type="button" id="speedBtn">开始测速</button></div>
+  </div>
+
+  <div class="panel">
+    <h2>IPv6 可达 <span class="st" id="v6St">检测中</span></h2>
+    <div class="row"><span class="k">出口地址</span><span class="v mono" id="v6ip">—</span></div>
+    <div class="row"><span class="k">结论</span><span class="v" id="v6v">—</span></div>
   </div>
 
   <div class="panel">
@@ -120,6 +134,13 @@
     <button type="button" class="ghost" id="rerun">重新检测</button>
   </div>
   <div id="imgBox" class="imgbox" hidden></div>
+
+  <div class="panel">
+    <h2>更多检测 <span class="st">外部服务</span></h2>
+    <div class="row"><span class="k">DNS 泄漏</span><span class="v"><a href="https://detectradar.com/" target="_blank" rel="noopener noreferrer">DetectRadar</a> · 查 DNS、IPv6 泄露与深度指纹</span></div>
+    <div class="row"><span class="k">分流测试</span><span class="v"><a href="https://ip.net.coffee/" target="_blank" rel="noopener noreferrer">Net.Coffee</a> · 查 35 个以上站点的实际出口</span></div>
+    <div class="row"><span class="k">说明</span><span class="v">这两项需要服务端配合，本页做不到，点开在新标签里测</span></div>
+  </div>
 
   <div class="foot">
     <p>本页只做公开信息读取，不涉及账号与隐私内容。检测结果受浏览器、网络与第三方服务状态影响，仅供参考。</p>
@@ -308,13 +329,77 @@
   var CONN=[
     {g:'国内', list:[['百度','https://www.baidu.com/favicon.ico'],
                      ['腾讯','https://www.qq.com/favicon.ico'],
+                     ['哔哩哔哩','https://www.bilibili.com/favicon.ico'],
+                     ['知乎','https://www.zhihu.com/favicon.ico'],
                      ['本站','https://3208259164.github.io/XuetongNavigator/robots.txt']]},
     {g:'国外', list:[['Google','https://www.google.com/favicon.ico'],
                      ['GitHub','https://github.com/favicon.ico'],
-                     ['Cloudflare','https://www.cloudflare.com/favicon.ico']]}
+                     ['Cloudflare','https://www.cloudflare.com/favicon.ico'],
+                     ['ChatGPT','https://chatgpt.com/favicon.ico'],
+                     ['Discord','https://discord.com/favicon.ico'],
+                     ['YouTube','https://www.youtube.com/favicon.ico']]}
   ];
 
   function now(){ return (window.performance&&performance.now)?performance.now():Date.now(); }
+
+  /* IPv6 可达：走 api64 回显地址，含冒号即 IPv6 */
+  function runV6(){
+    fetch('https://api64.ipify.org?format=json', {cache:'no-store'}).then(function(r){return r.json()}).then(function(j){
+      var ip=(j&&j.ip)||'';
+      var is6=ip.indexOf(':')>-1;
+      set('v6ip', ip || '未返回', 'mono');
+      set('v6v', is6? '当前走 IPv6 出口' : '只有 IPv4，未走 IPv6' + (ip? '' : '（接口无返回）'), is6?'ok':'mid');
+      set('v6St', is6? '可用':'仅 IPv4', is6?'ok':'mid');
+      store.v6=ip;
+    }).catch(function(){
+      // 主接口不可达时换一个回显再试，两个都不通才判定无法判断
+      fetch('https://api.ip.sb/ip', {cache:'no-store'}).then(function(r){return r.text()}).then(function(t){
+        var ip=(t||'').trim();
+        var is6=ip.indexOf(':')>-1;
+        set('v6ip', ip || '未返回', 'mono');
+        set('v6v', is6? '当前走 IPv6 出口' : '只有 IPv4，未走 IPv6', is6?'ok':'mid');
+        set('v6St', is6? '可用':'仅 IPv4', is6?'ok':'mid');
+      }).catch(function(){
+        set('v6ip','接口不可达','bad'); set('v6v','无法判断（接口被拦截或网络不通）','mid'); set('v6St','未知','mid');
+      });
+    });
+  }
+
+  /* 网速：Cloudflare 公开测速端点，手动触发，避免自动跑流量 */
+  function runSpeed(){
+    var btn=$('speedBtn');
+    if(!btn || btn.disabled) return;
+    btn.disabled=true; btn.textContent='测速中…';
+    set('spdSt','测试中','mid'); set('spdDown','—'); set('spdUp','—'); set('spdNote','正在测下行，约 10MB…','');
+    var t0=now();
+    fetch('https://speed.cloudflare.com/__down?bytes=10000000', {cache:'no-store'})
+      .then(function(r){ return r.blob(); })
+      .then(function(b){
+        var sec=(now()-t0)/1000 || 0.001;
+        var mbps=(b.size*8/1e6)/sec;
+        set('spdDown', mbps.toFixed(1)+' Mbps（'+ (b.size/1048576).toFixed(1) +'MB / '+sec.toFixed(1)+' 秒）', 'ok');
+        set('spdNote','正在测上行，约 5MB…','');
+        // 上行：POST 一段随机数据
+        var up=new Uint8Array(5*1024*1024);
+        for(var i=0;i<up.length;i+=4096) up[i]=i&255;
+        var t1=now();
+        return fetch('https://speed.cloudflare.com/__up', {method:'POST', body:up, cache:'no-store'})
+          .then(function(){
+            var s2=(now()-t1)/1000 || 0.001;
+            var upMbps=(up.length*8/1e6)/s2;
+            set('spdUp', upMbps.toFixed(1)+' Mbps（5.0MB / '+s2.toFixed(1)+' 秒）','ok');
+            set('spdSt','完成','ok');
+            set('spdNote','结果受测速节点与当前网络负载影响，仅供参考','');
+            store.spdDown=mbps.toFixed(1); store.spdUp=upMbps.toFixed(1);
+          });
+      })
+      .catch(function(e){
+        set('spdDown','测速失败（'+(e&&e.name||'网络错误')+'）','bad');
+        set('spdSt','失败','bad');
+        set('spdNote','端点不可达或被拦截，换个网络再试','mid');
+      })
+      .then(function(){ btn.disabled=false; btn.textContent='重新测速'; });
+  }
 
   function runConn(){
     var box=$('conns'); box.innerHTML='';
@@ -464,6 +549,9 @@
     push('网络提供方', $('isp').textContent);
     push('IP 时区', $('iptz').textContent);
     push('多源判断', $('splitVerdict').textContent);
+    push('IPv6', $('v6v').textContent);
+    push('网速下行', $('spdDown').textContent);
+    push('网速上行', $('spdUp').textContent);
     push('连通性', $('connVerdict').textContent);
     var cr=$('conns').querySelectorAll('.row');
     for(var i=0;i<cr.length;i++){
@@ -574,6 +662,8 @@
   runClock();
   runNet();
   runRTC();
+  runV6();
+  if ($('speedBtn')) $('speedBtn').addEventListener('click', runSpeed);
   setTimeout(runProxy, 3500);   // 等 IP 归属与 WebRTC 结果都回来后再判断
 })();
 </script>
