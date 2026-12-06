@@ -131,6 +131,15 @@ html[data-theme="dark"] .bgo{color:#0e1116}
     $('#list').innerHTML=arr.map(function(b,i){
       var n=String(i+1).padStart(2,'0');
       if(b.fmt==='folder'){
+        // 只有一个文件的文件夹：点一次直接跳转，不再展开
+        if((b.count||0)<=1){
+          return '<a class="bitem" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
+            '<span class="bnum">'+n+'</span>'+
+            '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
+            '<span class="bm"><span>'+esc(b.tag)+'</span><span class="bfmt">'+(b.count||1)+' 本 · 需下载</span></span>'+
+            '<span class="bpath">'+esc((b.path||[]).join(' / '))+'</span></span>'+
+            '<span class="barrow">&#8599;</span></a>';
+        }
         var op=!!state.open[b.id];
         var sub=op?('<div class="bsub"><ol>'+(b.items||[]).map(function(it){
             return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
