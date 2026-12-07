@@ -35,6 +35,16 @@ def hit(url, ua=UA, referer=None):
         return type(e).__name__
 
 
+# 反爬与 CDN 挑战：站点活着，只是不欢迎脚本
+BLOCK_CODES = {401, 403, 405, 406, 409, 418, 429, 444, 451, 503}
+
+
+def again(url):
+    """换手机 UA 并带上 Referer 再请求一次，用于排除瞬时故障与反爬。"""
+    time.sleep(2)
+    return hit(url, UA_M, 'https://www.baidu.com/')
+
+
 def check(rec):
     url = rec['url']
     code = hit(url)
@@ -42,22 +52,26 @@ def check(rec):
     if isinstance(code, int):
         if 200 <= code < 400:
             kind = 'ok'
-        elif code in (401, 403, 405, 429, 451, 503):
+        elif code in BLOCK_CODES or 800 <= code < 900:
             kind = 'blocked'
         elif code in (404, 410):
-            # 二次确认：换 UA + 带 Referer
-            time.sleep(2)
-            code2 = hit(url, UA_M, 'https://www.baidu.com/')
+            code2 = again(url)
             if isinstance(code2, str) or 200 <= code2 < 400:
                 kind = 'ok'
             else:
                 kind = 'dead'
-        elif 500 <= code < 600:
-            kind = 'server_error'
         else:
-            kind = 'other'
-    elif code in ('Timeout',):
-        kind = 'env'
+            # 5xx 与其它状态码再确认一次：巡检时偶发的 520/521 很常见
+            code2 = again(url)
+            if isinstance(code2, int) and 200 <= code2 < 400:
+                kind = 'ok'
+                code = '{}->{}'.format(code, code2)
+            elif isinstance(code2, int) and 500 <= code2 < 600:
+                kind = 'server_error'
+            elif 500 <= code < 600:
+                kind = 'server_error'
+            else:
+                kind = 'other'
     else:
         kind = 'env'
     return {'id': rec['id'], 'name': rec['name'], 'url': url, 'result': kind, 'http': code}
