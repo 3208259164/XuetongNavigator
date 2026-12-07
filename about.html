@@ -146,32 +146,40 @@ li{margin-bottom:6px}
 </div>
 <script>
 (function(){
-  // 两份链接均原样保留（未删任何参数），只在号码位插入数字
-  var TPL_GROUP='https://imgcache.qq.com/club/themes/mobile/middle_page/index.html?url=https%3A%2F%2Fclub.vip.qq.com%2Ftransfer%3Fbundle_name%3Dmini_game_%26page_name%3DMiniGameTaskCenter%26kr_turbo_display%3D1%26kr_min_res_version%3D3350%26new_year_actid%3Dact2026_festival%26act_id%3D10059_3_AwNeJF%26bottom_nav_bar_immersive%3D1%26adtag%3Dpcqrcode%26open_kuikly_info%3D%257B%2522error_url%2522%253A%2522mqqapi%253A%255C%252F%255C%252Fgroup%255C%252Fjoin_troop%253Fsrc_type%253Dinternal%2526version%253D1%2526troop_uin%3D%2526subsource_id%253D1030%2526is_need_jump_aio%3D1%2522%257D%26traceDetail%3Dbase64-eyJhcHBpZCI6Im91dHNpZGUiLCJwYWdlX2lkIjoibm90X3FxIn0%253D&qq_aio_chat_type=3';
-  var TPL_FRIEND='https://imgcache.qq.com/club/themes/mobile/middle_page/index.html?url=https%3A%2F%2Fclub.vip.qq.com%2Ftransfer%3Fbundle_name%3Dmini_game_%26page_name%3DMiniGameTaskCenter%26kr_turbo_display%3D1%26kr_min_res_version%3D3350%26new_year_actid%3Dact2026_festival%26act_id%3D10059_3_AwNeJF%26bottom_nav_bar_immersive%3D1%26adtag%3Dpcqrcode%26open_kuikly_info%3D%257B%2522error_url%2522%253A%2522mqqapi%253A%252F%252Fcard%252Fshow_pslcard%253Fsrc_type%253Dinternal%2526version%253D1%2526uin%253D%2526card_type%253Dperson%2526source%253Dqrcode%2522%257D%26traceDetail%3Dbase64-eyJhcHBpZCI6Im91dHNpZGUiLCJwYWdlX2lkIjoibm90X3FxIn0%253D&qq_aio_chat_type=3';
+  // 用 QQ 原生协议直接拉起客户端。腾讯的网页中间页在部分 QQ 版本里会停在加载失败，
+  // 那套页面是给特定客户端版本准备的，不再使用。
   var inp=document.getElementById('qNum'), hint=document.getElementById('jHint');
 
   function say(t){ if(hint) hint.textContent=t; }
 
-  function pick(key, tpl, label){
+  function groupUrl(v){
+    return 'mqqapi://group/join_troop?src_type=internal&version=1&troop_uin=' + v +
+      '&subsource_id=1030&is_need_jump_aio=1';
+  }
+  function friendUrl(v){
+    return 'mqqapi://card/show_pslcard?src_type=internal&version=1&uin=' + v +
+      '&card_type=person&source=qrcode';
+  }
+
+  function pick(kind, label){
     var v=(inp.value||'').replace(/\D/g,'');
     if(!v){ say('请输入'+label); if(inp) inp.focus(); return; }
-    if(v.length<5||v.length>12){ say('号码应为 5–12 位数字，请核对'); if(inp) inp.focus(); return; }
+    if(v.length<5||v.length>12){ say('号码应为 5 到 12 位数字，请核对'); if(inp) inp.focus(); return; }
     inp.value=v;
-    // 号码插在 troop_uin= / uin= 之后、& 之前；两份模板编码层级不同，用正则兼容
-    var re=new RegExp('(%2526)'+key+'(%3D|%253D)(%2526)');
-    if(!re.test(tpl)){ say('链接模板异常，请联系维护者'); return; }
-    var url=tpl.replace(re, '$1'+key+'$2'+v+'$3');
-    say('正在跳转…');
+    var url=(kind==='group')?groupUrl(v):friendUrl(v);
+    say('正在打开 QQ');
     try{ location.href=url; }catch(e){}
-    setTimeout(function(){ say('没有跳转？请确认手机已安装 QQ，或核对号码是否正确'); }, 2500);
+    setTimeout(function(){
+      if(document.visibilityState==='hidden') return;
+      say('没跳到 QQ？确认本机已安装 QQ。微信内置浏览器会拦截唤起，请改用手机浏览器打开本页再试。');
+    }, 2200);
   }
 
   var g=document.getElementById('joinGroup'), f=document.getElementById('joinFriend');
-  if(g) g.addEventListener('click', function(){ pick('troop_uin', TPL_GROUP, '群号'); });
-  if(f) f.addEventListener('click', function(){ pick('uin', TPL_FRIEND, 'QQ 号'); });
+  if(g) g.addEventListener('click', function(){ pick('group', '群号'); });
+  if(f) f.addEventListener('click', function(){ pick('friend', 'QQ 号'); });
   if(inp) inp.addEventListener('keydown', function(e){
-    if(e.key==='Enter'){ e.preventDefault(); pick('troop_uin', TPL_GROUP, '群号'); }
+    if(e.key==='Enter'){ e.preventDefault(); pick('group', '群号'); }
   });
 })();
 </script>
