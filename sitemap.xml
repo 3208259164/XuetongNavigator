@@ -24,9 +24,11 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-password-managers.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-vpn.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/about.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/beginner.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/books.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/check.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/guides.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/jx.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/p/1984-web-hosting.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/p/1password.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/p/2fas.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -765,7 +767,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0161.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0163.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0164.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0165.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0166.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0167.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0168.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -798,7 +799,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0195.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0196.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0197.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0198.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0199.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0200.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0201.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -956,7 +956,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0365.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0366.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0367.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0368.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0369.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0370.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0371.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -975,7 +974,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0384.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0385.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0386.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0387.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0388.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0389.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0390.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -1085,7 +1083,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0496.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0498.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0499.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0500.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0501.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0503.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0504.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -1139,7 +1136,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0557.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0558.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0559.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0560.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0561.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0562.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0563.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -1303,7 +1299,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0732.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0733.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0734.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0735.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0736.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0737.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0738.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -1367,7 +1362,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0803.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0805.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0806.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0807.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0808.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0809.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0810.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -1385,12 +1379,10 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0823.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0824.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0825.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0826.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0827.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0828.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0829.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0830.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0831.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0832.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0834.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/s/l0836.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
