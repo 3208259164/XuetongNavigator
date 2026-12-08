@@ -627,7 +627,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261208c';
+  var DATA_VER = '20261208d';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -786,3 +786,20 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
+
+  // 侧栏专题分组：默认展开，侧栏内滚动或页面下滚时自动收起
+  (function(){
+    var g = $('#libGroup'), h = $('#libHead'), list = $('#catList');
+    if (!g || !h) return;
+    function setCol(on){
+      g.classList.toggle('collapsed', !!on);
+      h.setAttribute('aria-expanded', on ? 'false' : 'true');
+    }
+    h.addEventListener('click', function(){ setCol(!g.classList.contains('collapsed')); });
+    if (list) list.addEventListener('scroll', function(){
+      if (list.scrollTop > 6) setCol(true);
+    }, {passive:true});
+    window.addEventListener('scroll', function(){
+      if ((window.scrollY || 0) > 80) setCol(true);
+    }, {passive:true});
+  })();
