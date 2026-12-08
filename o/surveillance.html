@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9">
+<title>监控体系是怎么运转的 | 学通资源导航</title>
+<meta name="description" content="从数据到结论，中间有四道工序：采集、留存、关联、核实。理解这套架构，才知道哪些防护有效，哪些只是心理安慰。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="监控体系是怎么运转的 | 学通资源导航">
+<meta property="og:description" content="从数据到结论的四道工序，以及端到端加密保护不到的那部分。">
+<meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/o/surveillance.html">
+<meta property="og:site_name" content="学通资源导航">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://3208259164.github.io/XuetongNavigator/o/surveillance.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.bhead{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;
+ background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.bhead a{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--sub);text-decoration:none;font-size:15px}
+.bhead h1{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bhead .cnt{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+.wrap{max-width:720px;margin:0 auto;padding:18px 18px 70px}
+h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
+.sub{font-size:14px;color:var(--sub);line-height:1.8;margin-bottom:18px}
+.meta{font-size:12.5px;color:var(--faint);line-height:1.8;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.art{font-size:15.5px;line-height:1.95;color:var(--text)}
+.art h2{font-size:18px;font-weight:700;margin:32px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+.art p{margin:0 0 16px}
+.art b{font-weight:650}
+.art ul,.art ol{margin:0 0 16px;padding-left:22px}
+.art li{margin:0 0 8px}
+.art .box{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--brand);
+ border-radius:0 10px 10px 0;padding:12px 15px;margin:0 0 18px;color:var(--sub);font-size:14.5px;line-height:1.85}
+.art .box b{color:var(--text)}
+.art .flow{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.art .flow span{font-size:13px;padding:7px 12px;border-radius:9px;background:var(--panel);border:1px solid var(--line);color:var(--sub)}
+.art .flow span i{font-style:normal;color:var(--brand);margin-right:5px;font-weight:600}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.9}
+.foot{margin-top:22px;font-size:12.5px;color:var(--faint);line-height:1.9}
+.foot a{color:var(--brand);text-decoration:none}
+.nav{display:flex;gap:10px;margin-top:26px;font-size:13.5px}
+.nav a{flex:1;padding:11px 13px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--sub);background:var(--panel)}
+.nav a b{display:block;color:var(--text);font-weight:600;margin-top:2px}
+</style>
+</head>
+<body>
+<header class="bhead">
+  <a href="index.html">&#8592;</a>
+  <h1>网络安全</h1>
+  <span class="cnt">第 3 篇</span>
+</header>
+
+<div class="wrap">
+  <h1 class="t">监控体系是怎么运转的</h1>
+  <p class="sub">从数据到结论，中间隔着四道工序。看清这四步，才知道哪些防护有用。</p>
+  <div class="meta">网络安全专题 · 约 2700 字 · 阅读 9 分钟</div>
+
+  <div class="art">
+
+    <p>这一篇讲架构，不讲个案，也不针对任何具体的机构。目的很单纯：很多人对这套东西的印象来自影视剧，以为是一群人盯着屏幕就能看到你的一切。真实的体系不是这样运转的，它更像一条流水线，有四道工序，每道工序都有自己的能力和边界。</p>
+
+    <div class="flow">
+      <span><i>1</i>采集</span>
+      <span><i>2</i>留存</span>
+      <span><i>3</i>关联</span>
+      <span><i>4</i>核实</span>
+    </div>
+
+    <p>理解这条流水线之后，你会发现有些做法确实有用，有些只是心安。</p>
+
+    <h2>一、采集：三个面，各拿各的</h2>
+
+    <p>数据从三个方向进来。</p>
+
+    <p><b>网络侧。</b>你连上网，流量要经过运营商的设备。这些设备记录的不是内容，是元数据：什么时候连的，用了什么 IP，访问了哪个域名，持续多久，传了多少字节。这层信息量极大，因为它不需要解密，纯看流量特征就能画出行为轮廓。访问的域名本身就说明你在看什么、用什么服务。</p>
+
+    <p><b>终端侧。</b>手机和电脑自己产生的数据。系统日志、崩溃报告、位置记录、传感器读数。这部分大部分是设备为你服务的副产品，比如电池管理需要知道位置，输入法需要知道常用词。副作用是这些数据同时也可以被读取。</p>
+
+    <p><b>平台侧。</b>账号、内容、关系链、支付记录。这部分体量最大，信息密度最高。你的社交关系、消费能力、作息时间、兴趣偏好，平台比你自己整理得清楚。</p>
+
+    <div class="box"><b>关键差别：</b>网络侧拿到的是通信的壳，平台侧拿到的是内容本身。平台侧数据依法受严格限制，一般认为不经合法程序不得调取；网络侧的元数据因为不涉及内容，在很多地方的门槛低得多。</div>
+
+    <h2>二、留存：时间决定范围</h2>
+
+    <p>采集完之后要保存。保存多久，是个法规问题，各地差别巨大。</p>
+
+    <p>国内《网络安全法》第二十一条要求网络运营者留存网络日志不少于六个月。欧盟在 2006 年通过过一部数据留存指令，要求成员国保存通信数据半年到两年，2014 年被欧洲法院判决无效，理由是范围过宽、缺乏足够的保障。美国的做法更分散，各州和各行业规则不同。</p>
+
+    <p>为什么要强调留存期限？因为如果要回溯调查，能查的是留存期内的数据。保存得越久，可回溯的范围越大；超过期限的数据被删除，这条线就断了。</p>
+
+    <p>这也是为什么删除数据在安全实践里是一件正经事。你在上游删得干净，下游能拿到的就少。</p>
+
+    <h2>三、关联：这套体系真正的核心</h2>
+
+    <p>采集到的数据本身是零散的：一个 IP、一个手机号、一个账号、一台设备的序列号。这些数据来自不同的系统，彼此不认识。</p>
+
+    <p>把同一个人的多个身份连起来，这一步叫实体对齐，是整个体系里最核心、也最难的技术环节。</p>
+
+    <p>技术上怎么做？把所有实体当成图的节点，把能证明是同一个人的线索当成边。同一个手机号绑定过两个账号，这两个账号之间就有一条边；同一个 Wi-Fi 下出现过两台设备，这两台设备之间也有一条边。当一个图里的点足够多，边足够密，即使你从没在某个账号里填过真实姓名，这个点也会被和你实名的那个点连到一起。</p>
+
+    <p>难点在消歧。同一个名字可能对应几十个人，同一个 IP 可能对应一栋楼。机器给出的只是候选，需要人工判断。</p>
+
+    <div class="box"><b>这条最关键：</b>防护的重心不是隐藏每一条信息，而是切断身份之间的连接。同一张头像、同一个昵称、同一个手机号绑定的账号，是最容易被连起来的部分。只要有一个账号泄露了实名，连着的整片都会塌。</div>
+
+    <h2>四、筛选与核实：自动化给候选，人做决定</h2>
+
+    <p>流水线的最后一步不是机器关，而是人。</p>
+
+    <p>自动化系统做的事情是：按规则和模型，从海量数据里筛出一个候选集。比如某类行为出现频率异常的对象，或者某张关系图里连接特别密集的点。这个候选集可能几十个、几百个。</p>
+
+    <p>然后由人来看。</p>
+
+    <p>这就引出了两个常被忽略的指标：误报率和处理能力。误报率高，候选集就大，人工核实的工作量跟着涨；处理能力有限，很多候选就排不上队。这也是为什么真正落到实处的处理，往往需要额外的、更具体的线索，而不只是系统筛出来的名单。</p>
+
+    <p>换句话说，体系的能力不是无限的。它擅长的是从大海里捞针，不擅长的是凭一个模糊的印象锁定人。前一篇讲的关联分析，正是让针变粗的那一步：你的信息暴露得越多，被筛出来的概率越高，候选集里的位置越靠前。</p>
+
+    <h2>五、技术边界：加密保护到了什么</h2>
+
+    <p>这一节最需要讲清楚，因为误解最多。</p>
+
+    <p>端到端加密（E2EE）能保证：消息在发送方设备上加密，只有接收方设备能解密，中间的服务器、运营商、任何中转节点看到的都是密文。这一层是真实有效的，Signal 这类协议默认开启，技术上没有被普遍攻破。</p>
+
+    <p>所以很多人认为，用了端到端加密就等于隐身。这个结论错在哪里？</p>
+
+    <p>加密保护的是内容，不保护元数据。</p>
+
+    <p>谁在什么时候和谁通信，通信了多久，发了多少条，这些信息不需要解密，加密协议本身也不隐藏。路由要送达，就必须知道收件人是谁。这部分数据一样会被记录，一样能用来画关系图。</p>
+
+    <p>更细一层：加密能保护你说的话，保护不了你什么时候在线、什么时候打了一段又删掉、什么时候加入了哪个群。这些行为痕迹不需要破解算法就能拿到。</p>
+
+    <div class="box"><b>结论：</b>端到端加密是必要条件，不是充分条件。它防的是内容泄露，不防身份暴露。两者是两件事，混为一谈很危险。</div>
+
+    <h2>六、由此看哪些做法真的有用</h2>
+
+    <p>把四道工序摆开之后，判断标准就清楚了：有效的防护，要么减少被采集的量，要么切断关联，要么缩短留存。</p>
+
+    <p><b>有用的：</b>账号隔离，不同用途用不同账号，不复用头像和昵称，这是直接切断关联。少留下带位置和时间的内容，这是减少采集。定期清理旧账号和旧内容，这是缩短留存。用端到端加密的通信工具，这是保护内容。两步验证，这是防止别人拿到你的身份。</p>
+
+    <p><b>作用有限的：</b>只换一个昵称、只用一个陌生头像。这挡不住设备指纹和网络特征。以为开了飞行模式就完全离线，其实开机注册之后基站侧还有记录。以为删了应用就删了数据，其实平台侧的数据还在。</p>
+
+    <p><b>基本没用的：</b>装一堆所谓的安全工具，却不改任何习惯。工具会给你一种错觉，以为已经处理完了，实际上关键的那几处连接还在。</p>
+
+    <p>最后一句。这一篇讲架构，不是为了把人吓住，是为了让判断有依据。安全和隐私不是一个开关，是一组取舍：你愿意为某件事付出多少麻烦，换来多少确定性。想清楚这个，比背下一百条清单有用。</p>
+
+    <div class="ref">
+      本文为原创整理，法规条文引自公开发布的法律文本，技术原理来自公开的通信标准与密码学文献，可自由转载，注明来源即可。
+    </div>
+
+    <div class="nav">
+      <a href="location.html">上一篇<b>位置是怎么暴露的</b></a>
+      <a href="index.html">目录<b>网络安全专题</b></a>
+    </div>
+
+    <p class="foot"><a href="index.html">网络安全专题目录</a> · <a href="../index.html">回到首页</a></p>
+  </div>
+</div>
+</body>
+</html>

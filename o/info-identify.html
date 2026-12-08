@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7f9">
+<title>信息是怎么认出你的 | 学通资源导航</title>
+<meta name="description" content="从三条公开的数据事件看匿名是怎么失效的：邮编加生日能锁定八成人口，搜索词是指纹，评分记录也能反查到你。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="信息是怎么认出你的 | 学通资源导航">
+<meta property="og:description" content="从三条公开的数据事件看匿名是怎么失效的。">
+<meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/o/info-identify.html">
+<meta property="og:site_name" content="学通资源导航">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://3208259164.github.io/XuetongNavigator/o/info-identify.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232F6BFF'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.bhead{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;
+ background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.bhead a{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;color:var(--sub);text-decoration:none;font-size:15px}
+.bhead h1{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bhead .cnt{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+.wrap{max-width:720px;margin:0 auto;padding:18px 18px 70px}
+h1.t{font-size:23px;font-weight:700;line-height:1.35;margin:6px 0 10px}
+.sub{font-size:14px;color:var(--sub);line-height:1.8;margin-bottom:18px}
+.meta{font-size:12.5px;color:var(--faint);line-height:1.8;margin-bottom:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.art{font-size:15.5px;line-height:1.95;color:var(--text)}
+.art h2{font-size:18px;font-weight:700;margin:32px 0 12px;padding-top:8px;border-top:1px solid var(--line)}
+.art p{margin:0 0 16px}
+.art b{font-weight:650}
+.art ul,.art ol{margin:0 0 16px;padding-left:22px}
+.art li{margin:0 0 8px}
+.art .box{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--brand);
+ border-radius:0 10px 10px 0;padding:12px 15px;margin:0 0 18px;color:var(--sub);font-size:14.5px;line-height:1.85}
+.art .box b{color:var(--text)}
+.ref{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.9}
+.ref b{display:block;color:var(--sub);margin-bottom:6px;font-weight:600}
+.foot{margin-top:22px;font-size:12.5px;color:var(--faint);line-height:1.9}
+.foot a{color:var(--brand);text-decoration:none}
+</style>
+</head>
+<body>
+<header class="bhead">
+  <a href="../index.html">&#8592;</a>
+  <h1>网络安全</h1>
+  <span class="cnt">第 1 篇</span>
+</header>
+
+<div class="wrap">
+  <h1 class="t">信息是怎么认出你的</h1>
+  <p class="sub">删掉名字不等于匿名。三条公开的数据事件，和它们背后同一个原理。</p>
+  <div class="meta">网络安全专题 · 约 3200 字 · 阅读 9 分钟</div>
+
+  <div class="art">
+
+    <p>先说一个反直觉的结论：一份删掉了姓名的数据，往往还是能认出你是谁。不是靠什么高深技术，靠的是把几份互不相干的公开数据摆在一起对一对。</p>
+
+    <p>下面三件事都发生过，资料都在学术论文和政府公告里，谁都能查。</p>
+
+    <h2>一、邮编加生日，锁定八成人口</h2>
+
+    <p>1997 年，麻省理工学院的一位研究生拉坦娅·斯威尼做了一件今天看来很简单的事。她花几美元买了一份马萨诸塞州的选民登记表，姓名、邮编、性别、出生日期，全都在上面，属于公开信息。</p>
+
+    <p>与此同时，州政府公开了雇员健康记录。这份记录已经做过处理，姓名删掉了，只留下邮编、性别、生日和诊断。</p>
+
+    <p>她把两份表按后三项做交集。</p>
+
+    <p>结果她找到了当时州长威廉·韦尔德的完整病历。州政府刚刚公开保证过这些记录不会指向任何人。</p>
+
+    <p>这不是黑客手段，是集合运算，Excel 就能做。</p>
+
+    <div class="box"><b>她的结论：</b>美国 87% 的人口，仅凭五位邮编、性别、出生日期这三项，就能被唯一确定。这三项没有任何一项算敏感信息，组合起来却几乎是身份证。</div>
+
+    <h2>二、搜索词就是指纹</h2>
+
+    <p>2006 年 8 月，美国在线为了学术研究，公开了 65.7 万名用户的 2000 万条搜索记录。用户姓名全部替换成编号。</p>
+
+    <p>《纽约时报》的记者用了几天时间，把编号 4417749 定位到佐治亚州利尔本市一位 62 岁的女性，塞尔玛·阿诺德，养三条狗。</p>
+
+    <p>凭什么？她在搜索框里查过自家附近街道的名字，查过邻居的姓氏，问过六十岁的人关节疼怎么办。每一条都不起眼，合起来全世界只有一个人符合。</p>
+
+    <p>美国在线很快撤下了数据，但副本已经在网上传开了，现在还能找到。</p>
+
+    <p>这件事之后，行业里有个说法流传了很久：搜索历史比日记更了解你。</p>
+
+    <h2>三、你打的分数也能认出你</h2>
+
+    <p>2006 到 2009 年，Netflix 办了一场推荐算法比赛，公开了一亿条电影评分，涉及 48 万用户，姓名已经删掉，只剩下编号、评分和日期。</p>
+
+    <p>2008 年，得克萨斯大学的两位研究者阿尔温德·纳拉亚南和维塔利·什马季科夫做了一件事：他们拿 IMDb 上的公开影评做对照，把 Netflix 数据里的一部分评分和真实用户对上了。</p>
+
+    <p>他们发现，只要知道某人大概八条评分和大致的评分时间，就能以很高概率锁定这个人。顺着评分的口味，还能推断出政治倾向、性别、年龄段。</p>
+
+    <p>Netflix 后来取消了第二期比赛。这个数据集也成了隐私课上的经典案例。</p>
+
+    <h2>四、现在的情况更难</h2>
+
+    <p>2019 年，《自然通讯》上的一篇论文给出更彻底的结论。研究者用美国人寿保险的公开数据，加上商业数据商出售的人口统计信息，做了重新识别的测试。</p>
+
+    <p>结果是，在 15 个人口统计属性下，<b>99.98% 的美国人可以被重新识别</b>，而且通常只需要其中几个属性，不需要全部。数据里大多数人的组合都是唯一的，也就是所谓的一行一个人。</p>
+
+    <p>解释一下什么叫唯一。把所有美国人按邮编、性别、年龄分桶，有的桶里几万人，有的桶里只有一个人。桶越小，指认的成本越低。研究者算的是这件事的数学下限，不是某个黑客的能力上限。</p>
+
+    <h2>五、为什么删掉名字没用</h2>
+
+    <p>因为在数据的语境里，只有一类东西叫直接标识符，姓名、身份证号、手机号。删掉它，只堵住了一条路。</p>
+
+    <p>其余的叫准标识符：邮编、生日、性别、时间戳、设备型号、评分数、浏览顺序。单独看都不敏感，组合起来，落在你身上往往就是唯一。</p>
+
+    <p>学术上有个词叫 k-匿名，意思是保证每个组合至少对应 k 个人。听起来稳妥，但它对连接攻击基本不设防：两份各自满足 k-匿名的数据集，做一次交集，剩下的常常只有一个人。</p>
+
+    <p>更关键的一点，匿名化算法只能看见自己那份数据。而现实里，对手手里的辅助信息不在你的表里，可能来自别家公司的泄露、公开的登记表、社交平台的老照片。你删得再干净，别人那份还在。</p>
+
+    <div class="box">所以匿名不是一个状态，不是一个勾选项。它是一个相对的判断：在对手已经掌握了多少信息的前提下，还剩下几个人可能是你。</div>
+
+    <h2>六、时间是最容易被忽略的那一项</h2>
+
+    <p>同一天里，很多人会在朋友圈发同一张图。同一分钟里，就少得多。同一分钟、同一个定位、同一款手机、同一句话，往往只剩你一个。</p>
+
+    <p>照片自带的信息比大多数人想的多：拍摄时间、设备型号、光圈快门、有的还带 GPS 坐标。这些叫 EXIF，手机默认就写进去。发原图，它跟着走；有些平台转发后会清掉，有些不会。</p>
+
+    <p>2014 年纽约市公开过一批出租车行程数据，里面车牌号做过哈希处理。研究者发现车牌号码的取值范围很小，穷举几分钟就能反查出真实车牌。哈希不是加密，只是把原文换成一段定长的串，原文范围小的时候，反查就变得很便宜。</p>
+
+    <h2>七、位置是怎么暴露的</h2>
+
+    <p>三条路，精度依次提高。</p>
+
+    <p><b>IP 地址。</b>运营商分配，粗到城市，细一些能到小区，取决于接入方式和是否共享出口。它不等于你家门牌，但配合其他信息可以收得很紧。</p>
+
+    <p><b>基站。</b>手机只要开机，就不断向附近基站注册，这是移动通信的基本机制。多个基站根据信号强弱做三角定位，误差几十米到几百米。它不需要你打开任何应用。</p>
+
+    <p><b>Wi-Fi。</b>设备会扫描周围的热点，每个热点的 MAC 地址是全球唯一的。一份热点列表，能说明你在哪一栋楼、哪一层，比 GPS 更准，因为 GPS 在室内经常失灵。</p>
+
+    <h2>八、能做什么</h2>
+
+    <p>说回到可操作的层面。下面这些都不难，做和不做，差别很大。</p>
+
+    <ul>
+      <li>发截图之前看一眼，图里有没有时间、地点、设备型号、账号头像。Windows 用户记得关闭文件名里的完整路径。</li>
+      <li>不同平台的账号，不要复用头像、昵称、简介。复用是最容易被串起来的一环。</li>
+      <li>关闭不必要的位置权限，尤其是常年后台读取的那几个。</li>
+      <li>公开发布的照片，先去掉 EXIF。多数相册应用有这个选项，或者用专门的清理工具。</li>
+      <li>订单、快递单、车牌、门牌、工牌，不要在公开场合贴。这些信息一条就足够定位。</li>
+      <li>想匿名说话，就不要用实名的网络和账号，两者一旦同时出现，前面的努力全部作废。</li>
+      <li>重要账号开两步验证，验证器应用优先于短信。</li>
+      <li>定期检查那些第三方应用拿到了你多少权限，用不上的直接撤销。</li>
+    </ul>
+
+    <p>最后说一句。很多安全指南喜欢讲工具，讲加密，那些当然有用。但这件事的起点不在工具，在于意识到：你随手发出去的东西，单看都不算什么，合起来就是一个人的轮廓。</p>
+
+    <div class="ref">
+      <b>主要参考资料</b>
+      Sweeney, L. (1997). <i>k-anonymity: a model for protecting privacy.</i> 马萨诸塞州选民登记与健康记录重新识别研究。<br>
+      Barbaro, M. &amp; Zeller, T. (2006). <i>A Face Is Exposed for AOL Searcher No. 4417749.</i> The New York Times.<br>
+      Narayanan, A. &amp; Shmatikov, V. (2008). <i>Robust De-anonymization of Large Sparse Datasets.</i> IEEE Symposium on Security and Privacy.<br>
+      Rocher, L., Hendrickx, J. &amp; de Montjoye, Y.-A. (2019). <i>Estimating the success of re-identifications in incomplete datasets using generative models.</i> Nature Communications.
+    </div>
+
+    <p class="foot">本文为原创整理，可自由转载，注明来源即可。<a href="../index.html">回到首页</a></p>
+  </div>
+</div>
+</body>
+</html>
