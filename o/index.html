@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f7f9">
 <title>网络安全专题 | 学通资源导航</title>
-<meta name="description" content="二十四篇：账号与密码、加密原理、数据与设备、钓鱼与恶意软件、通信元数据。主体译自电子前哨基金会《监视自我防卫》中文版。">
+<meta name="description" content="二十一篇译自电子前哨基金会《监视自我防卫》中文版：账号与密码、加密原理、数据与设备、钓鱼与恶意软件、通信元数据，另附二十二篇隐私指南。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="网络安全专题 | 学通资源导航">
-<meta property="og:description" content="二十四篇，从密码管理到端到端加密，讲原理也讲操作。">
+<meta property="og:description" content="二十一篇 EFF 原文，加二十二篇隐私指南。">
 <meta property="og:url" content="https://3208259164.github.io/XuetongNavigator/o/index.html">
 <meta property="og:site_name" content="学通资源导航">
 <meta property="og:locale" content="zh_CN">
@@ -35,7 +35,7 @@ h2.g .n{font-size:12px;font-weight:400;color:var(--faint)}
 .pc b{display:block;font-size:15px;font-weight:650;line-height:1.5}
 .pc .ds{display:block;font-size:12.5px;color:var(--sub);line-height:1.7;margin-top:3px}
 .pc .mt{display:block;font-size:11.5px;color:var(--faint);margin-top:5px}
-.own{border-left:3px solid var(--brand)}
+.jump{border-left:3px solid var(--brand);background:color-mix(in srgb,var(--brand) 6%,var(--panel))}
 .soon{font-size:13px;line-height:1.95;color:var(--faint);background:var(--panel);border:1px dashed var(--line);
  border-radius:12px;padding:13px 15px;margin-top:10px}
 .foot{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--faint);line-height:1.9}
@@ -46,18 +46,11 @@ h2.g .n{font-size:12px;font-weight:400;color:var(--faint)}
 <header class="bhead">
   <a href="../index.html">&#8592;</a>
   <h1>网络安全</h1>
-  <span class="cnt">24 篇</span>
+  <span class="cnt">21 篇 + 22 篇</span>
 </header>
 
 <div class="wrap">
-  <p class="lead">主体是电子前哨基金会《监视自我防卫》中文版的完整篇目，讲的是密码怎么管、双因素怎么配、公钥加密怎么运作、钓鱼怎么识别这类具体问题。前面三篇是本站在这些原理上的整理，讲数据是怎么把一个人认出来的。</p>
-
-  <h2 class="g">先看原理 <span class="n">3 篇</span></h2>
-  <div class="pl">
-    <a class="pc own" href="info-identify.html"><span class="bd"><b>信息是怎么认出你的</b><span class="ds">邮编加生日锁定八成人口，搜索词是指纹，八条评分也能反查。三起公开事件与同一个原理。</span><span class="mt">2400 字 · 本站整理</span></span></a>
-    <a class="pc own" href="location.html"><span class="bd"><b>位置是怎么暴露的</b><span class="ds">IP、基站、Wi-Fi、照片元数据四条路，关掉定位权限只切断了其中一条。</span><span class="mt">2600 字 · 本站整理</span></span></a>
-    <a class="pc own" href="surveillance.html"><span class="bd"><b>监控体系是怎么运转的</b><span class="ds">采集、留存、关联、核实四道工序。端到端加密保护内容，不保护元数据。</span><span class="mt">2700 字 · 本站整理</span></span></a>
-  </div>
+  <p class="lead">主体译自电子前哨基金会《监视自我防卫》中文版，讲的都是具体问题：密码怎么管、双因素怎么配、公钥加密怎么运作、钓鱼怎么识别。隐私指南原在侧栏单独入口，现在并入这里，一起看更成体系。</p>
 
   <h2 class="g">安全入门 <span class="n">3 篇</span></h2>
   <div class="pl">
@@ -104,10 +97,15 @@ h2.g .n{font-size:12px;font-weight:400;color:var(--faint)}
     <a class="pc" href="vpn.html"><span class="bd"><b>选择适合你自己的 VPN</b><span class="ds">VPN 把信任交给了谁，怎么判断一个服务商的日志政策。</span><span class="mt">4400 字</span></span></a>
   </div>
 
-  <h2 class="g">后续</h2>
-  <div class="soon">还会补两类：一是邮箱安全自查，讲转发规则、过滤器、授权访问这三个后门怎么查；二是软件怎么挑，讲开源与安全的关系、安装时哪些选项要取消。这两块内容来自公开出版物，会按同样方式整理。</div>
+  <h2 class="g">隐私指南 <span class="n">22 篇</span></h2>
+  <div class="pl">
+    <a class="pc jump" href="../guides.html"><span class="bd"><b>进入隐私指南</b><span class="ds">工具怎么选、概念与做法两大类，二十二篇，讲浏览器、密码管理器、加密邮箱、VPN、两步验证、加密 DNS 的实际选择。</span><span class="mt">22 篇 · 单独页面</span></span></a>
+  </div>
 
-  <p class="foot">前 21 篇译自电子前哨基金会 Surveillance Self-Defense 中文版，以知识共享署名许可发布，本站仅做排版适配并注明出处。后 3 篇为本站整理。<a href="../index.html">回到首页</a></p>
+  <h2 class="g">后续</h2>
+  <div class="soon">还会补两类：一是邮箱安全自查，讲转发规则、过滤器、授权访问这三个后门怎么查；二是软件怎么挑，讲开源与安全的关系、安装时哪些选项要取消。</div>
+
+  <p class="foot">二十一篇译自电子前哨基金会 Surveillance Self-Defense 中文版，以知识共享署名许可发布，本站仅做排版适配并注明出处。隐私指南另有单独页面。<a href="../index.html">回到首页</a></p>
 </div>
 </body>
 </html>
