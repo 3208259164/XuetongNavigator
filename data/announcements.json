@@ -1,12 +1,33 @@
 {
  "success": true,
  "data": {
-  "total": 2,
+  "total": 3,
   "page": 1,
   "pageSize": 100,
   "totalPages": 1,
   "hasMore": false,
   "list": [
+   {
+    "id": "check-2026-12-09",
+    "title": "巡检结果 2026-12-09：3 条待留意",
+    "summary": "本次巡检共 1645 条，正常 1437 条，环境不通 90 条，被目标站拦截 115 条，服务器报错 3 条，状态不明 0 条。",
+    "content": "本次巡检共 1645 条，正常 1437 条，环境不通 90 条，被目标站拦截 115 条，服务器报错 3 条，状态不明 0 条。\n\n需要留意的条目：\n- 清欢短剧  HTTP 520  https://www.earxo.com\n- SearchEmoji  HTTP 502  https://searchemoji.app/zh-hans\n- Office plus  HTTP 521  http://www.officeplus.cn/Template/Home.shtml\n\n以上为境外机器巡检结果，未连通不等于国内打不开，可先试备用入口。",
+    "coverImage": null,
+    "images": [],
+    "publishAt": "2026-12-09T04:34:35+08:00",
+    "author": "学通导航",
+    "viewCount": 0,
+    "publisher": {
+     "name": "学通导航",
+     "avatarUrl": null
+    },
+    "isPinned": false,
+    "pinnedAt": null,
+    "pinExpireAt": null,
+    "sortOrder": 0,
+    "createdAt": "2026-12-09 04:34:35",
+    "updatedAt": "2026-12-09 04:34:35"
+   },
    {
     "id": "check-2026-12-08",
     "title": "巡检结果 2026-12-08：3 条待留意",
