@@ -10,6 +10,8 @@
   var state = { cat: 'all', sub: '', q: '', view: 'all', shown: 0, tags: [] };
   var DATA = [];
   var CATS = [];
+  var SCENES = [];
+  var HEALTH = null;
   var favs = new Set();
   var list = [];
   var io = null;
@@ -320,6 +322,7 @@
 
   function render(reset) {
     var grid = $('#grid');
+    hideScenes();
     grid.classList.remove('secs');
     if (reset) { grid.innerHTML = ''; state.shown = 0; }
     list = filtered();
@@ -346,7 +349,7 @@
       crumb.innerHTML = '<h2>' + esc(cname) + '</h2><span class="cnt">' + list.length + ' 个站点</span>';
       renderSubs();
       renderTagBar();
-      $('#stat').textContent = '收录 ' + DATA.length + ' 个站点，按分类整理';
+      $('#stat').textContent = '收录 ' + DATA.length + ' 个站点，按分类整理' + healthLine();
     }
 
     if (!list.length) {
@@ -356,6 +359,7 @@
     }
     // 首页默认视图：按分类分区块，每组只露前几张，其余进分类页
     if (state.cat === 'all' && !state.q.trim() && state.view !== 'fav' && state.view !== 'new' && !state.tags.length) {
+      renderScenes();
       renderSections();
       if (io) io.disconnect();
       return;
@@ -467,6 +471,38 @@
       '<span class="sec-n">' + cnt + '</span>' +
       '<a class="sec-more" href="' + h + '">全部 &#8594;</a></div>';
   }
+  /* ---------- 首页：场景入口与巡检说明 ---------- */
+  function hideScenes() {
+    var b = $('#scenes');
+    if (b) b.style.display = 'none';
+  }
+
+  function healthLine() {
+    if (!HEALTH || !HEALTH.summary) return '';
+    var g = HEALTH.summary, ok = g.ok || 0, tot = HEALTH.checked || 0;
+    var d = String(HEALTH.checked_at || '').slice(5, 10).replace('-', '-');
+    if (!tot) return '';
+    return ' · ' + d + ' 巡检 ' + ok + '/' + tot + ' 条可直连';
+  }
+
+  function renderScenes() {
+    var box = $('#scenes');
+    if (!box) return;
+    if (!SCENES.length) { box.style.display = 'none'; return; }
+    var h = '<div class="sc-h">不知道从哪开始</div><div class="sc-g">';
+    SCENES.forEach(function (sc) {
+      h += '<div class="sc"><div class="sc-t">' + esc(sc.t) + '</div>';
+      h += '<div class="sc-d">' + esc(sc.d || '') + '</div><div class="sc-l">';
+      (sc.links || []).forEach(function (l) {
+        h += '<a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a>';
+      });
+      h += '</div></div>';
+    });
+    h += '</div>';
+    box.innerHTML = h;
+    box.style.display = '';
+  }
+
   function renderSections() {
     var grid = $('#grid');
     var per = SEC_PER;
@@ -627,7 +663,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261209a';
+  var DATA_VER = '20261210a';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -754,7 +790,12 @@
 
     Promise.all([
       fetch('data/links.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
-      fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); })
+      fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
+      // 场景入口与巡检摘要：都是可选增强，取不到不影响主流程
+      fetch('data/scenes.json?v=' + DATA_VER, { cache: 'default' })
+        .then(function (r) { return r.json(); }).catch(function () { return null; }),
+      fetch('data/health.json?v=' + DATA_VER, { cache: 'default' })
+        .then(function (r) { return r.json(); }).catch(function () { return null; })
     ]).then(function (res) {
       DATA = res[0].links || [];
       DATA.forEach(function (it) {
@@ -763,6 +804,8 @@
         it.tags = ts;
       });
       CATS = res[1].cats || [];
+      SCENES = (res[2] && res[2].items) || [];
+      HEALTH = res[3] || null;
       $('#upd').textContent = res[0].updated || '—';
       buildIndex();
       var init = readHash();
