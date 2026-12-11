@@ -81,9 +81,13 @@
   }
 
   /* ---------- 详情浮层 ---------- */
+  var IDMAP = null;
   function byId(id) {
-    for (var i = 0; i < DATA.length; i++) if (DATA[i].id === id) return DATA[i];
-    return null;
+    if (!IDMAP || IDMAP.size !== DATA.length) {
+      IDMAP = new Map();
+      DATA.forEach(function (it) { IDMAP.set(it.id, it); });
+    }
+    return IDMAP.get(id) || null;
   }
 
   function openSheet(id) {
@@ -124,10 +128,12 @@
       '</div>' +
       (relHTML ? '<div class="sheet-rel"><div class="sheet-rel-t">同类站点</div><div class="rel-list">' + relHTML + '</div></div>' : '') +
       '</div>';
+    var wasOpen = el.classList.contains('on');
     el.classList.add('on');
     document.body.style.overflow = 'hidden';
-    // 记住是谁打开的：关闭时把焦点还回去，键盘用户不会掉到页面顶部
-    lastFocus = document.activeElement;
+    // 只在从关闭态变为打开态时记：浮层里点「同类站点」会再次进来，
+    // 若每次都覆盖，就会记住即将被 innerHTML 清掉的节点，关闭时无处可还
+    if (!wasOpen) lastFocus = document.activeElement;
     var x = el.querySelector('.sheet-x');
     if (x) x.focus();
   }
@@ -210,12 +216,15 @@
     return '';
   }
   function hlText(s, q) {
-    var e = esc(s);
-    if (!q) return e;
+    if (!q) return esc(s);
     try {
       var re = new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
-      return e.replace(re, '<mark>$1</mark>');
-    } catch (err) { return e; }
+      // 在原文上切分、逐段转义：先把整段 esc 再替换，正则会切进 &amp; 内部，
+      // 搜 amp / lt / quot 就会产出 &<mark>amp</mark>; 这种坏标记
+      return String(s).split(re).map(function (part, i) {
+        return (i % 2) ? '<mark>' + esc(part) + '</mark>' : esc(part);
+      }).join('');
+    } catch (err) { return esc(s); }
   }
 
   function scoreOf(it, q) {
@@ -654,7 +663,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261211d';
+  var DATA_VER = '20261211e';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -752,17 +761,19 @@
     });
     q.addEventListener('blur', function () {
       setTimeout(function () {
+        // 只记录历史，绝不重绘网格：blur 多半是「点某条结果」引起的，
+        // 这时一重绘，卡片就被换成历史列表，那一下点击直接落空
+        if (state.q.trim()) addHis(state.q.trim());
         if (!q.value.trim() && !state.q.trim() && state.shown === 0) render(true);
       }, 180);
     });
     q.addEventListener('input', onSearch);
     q.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') { q.value = ''; state.q = ''; render(true); }
-      // 历史只在确认搜索时记：中途停顿留下的「网」「网盘」不该进历史
-      if (e.key === 'Enter' && state.q.trim()) { addHis(state.q.trim()); renderHis(); }
-    });
-    q.addEventListener('blur', function () {
-      if (state.q.trim()) { addHis(state.q.trim()); renderHis(); }
+      if (e.key === 'Escape') {
+        q.value = ''; state.q = ''; $('#clearBtn').hidden = true; render(true);
+      }
+      // 同上：回车只记历史，结果保持不动
+      if (e.key === 'Enter' && state.q.trim()) addHis(state.q.trim());
     });
     document.addEventListener('keydown', function (e) {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); q.focus(); return; }
