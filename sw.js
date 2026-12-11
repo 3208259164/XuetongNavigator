@@ -4,7 +4,7 @@
    - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
    改版时只需改 VERSION，激活阶段会清掉旧缓存。
 */
-var VERSION = '20261210a'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
+var VERSION = '20261211a'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
 var CACHE = 'xuetong-' + VERSION + '-shell';
 var RUNTIME = 'xuetong-' + VERSION + '-runtime';
 var MAX_RUNTIME = 60;
@@ -15,7 +15,7 @@ var SHELL = [
   'offline.html',
   'assets/style.css',
   'assets/app.js?v=' + VERSION,
-  'data/scenes.json?v=' + VERSION,
+  'data/topics.json?v=' + VERSION,
   'manifest.webmanifest',
   'icons/app-192.png',
   'icons/app-512.png'

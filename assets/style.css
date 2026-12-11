@@ -424,17 +424,3 @@ html[data-theme="dark"] .pill.warn{background:#3a2a12;color:#e0a23c}
 .lib-group.collapsed .lib-link{display:none}
 .lib-group.collapsed .lib-head{margin-bottom:10px}
 .lib-group.collapsed .lib-head .lib-arrow{color:var(--brand)}
-
-
-/* ---------- 首页场景入口 ---------- */
-.scenes{margin:2px 0 18px}
-.sc-h{font-size:13px;font-weight:600;color:var(--sub);margin:0 0 10px 2px}
-.sc-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.sc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px}
-.sc-t{font-size:14px;font-weight:600;color:var(--text);margin-bottom:3px}
-.sc-d{font-size:12px;color:var(--faint);margin-bottom:9px;line-height:1.5}
-.sc-l{display:flex;flex-wrap:wrap;gap:6px}
-.sc-l a{font-size:12px;color:var(--brand);background:var(--brand-soft);
-  border-radius:999px;padding:3px 9px;text-decoration:none;white-space:nowrap}
-.sc-l a:hover{background:var(--brand);color:#fff}
-@media(max-width:560px){.sc-g{grid-template-columns:1fr 1fr}}
