@@ -3543,7 +3543,7 @@
    "url": "https://anybt.eth.limo/#",
    "desc": "一个免费强大简洁的磁力资源搜索引擎",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0517.png",
    "src": [
     "xzjs"
@@ -3565,7 +3565,7 @@
    "url": "https://1207dizhi.top",
    "desc": "磁力链接搜索引擎，快速找到所需BT资源！",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0520.png",
    "src": [
     "xzjs"
@@ -3650,7 +3650,7 @@
    "url": "https://bt.pyth.onl",
    "desc": "一个免费的磁力资源搜索引擎网站",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0523.png",
    "src": [
     "xzjs"
@@ -3736,7 +3736,7 @@
    "url": "https://tt6.ttcl.cc",
    "desc": "一个专业的磁力资源搜索引擎，提供多样化的资源搜索服务，支持在线快速检索各类磁力链接。",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0518.png",
    "src": [
     "xzjs"
@@ -3803,7 +3803,7 @@
    "url": "https://fx.sefan.cc",
    "desc": "专注于磁力链接搜索",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0524.png",
    "src": [
     "xzjs"
@@ -3826,7 +3826,7 @@
    "url": "https://cili.st",
    "desc": "一个完全免费的种子搜索和磁力搜索平台",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0522.png",
    "src": [
     "xzjs"
@@ -3936,7 +3936,7 @@
    "url": "https://er.cilido.top",
    "desc": "强大的磁力资源搜索网站",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0525.png",
    "src": [
     "xzjs"
@@ -3959,7 +3959,7 @@
    "url": "https://btstar.top",
    "desc": "一个专业的磁力资源搜索引擎，提供海量影视、音乐、软件等资源的在线检索服务。",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0519.png",
    "src": [
     "xzjs"
@@ -3983,7 +3983,7 @@
    "url": "https://bt31.foxs.vip",
    "desc": "一个免费的磁力资源搜索网站",
    "cat": "资源搜索",
-   "sub": "资源搜索",
+   "sub": "磁力搜索",
    "icon": "icons/l0521.png",
    "src": [
     "xzjs"
@@ -5271,7 +5271,7 @@
    "url": "https://www.hmxz.org",
    "desc": "专注网盘资源分享的论坛",
    "cat": "网盘资源",
-   "sub": "归墟之地",
+   "sub": "热门网盘资源",
    "icon": "icons/l0380.png",
    "src": [
     "yinghe"
@@ -6077,7 +6077,7 @@
    "url": "https://ai.haozcloud.com",
    "desc": "AI-POOL是皓臻云科技打造的专业AI API渠道站，汇集OpenAI、Claude、Gemini等顶尖大模型接口。提供稳定、高效、低成本的一站式AI模型接入服务，助力企业和开发者快速构建人工智能应用。",
    "cat": "在线工具",
-   "sub": "好评如潮",
+   "sub": "AI助手",
    "icon": "icons/l0644.png",
    "src": [
     "xzjs"
@@ -6678,7 +6678,7 @@
    "url": "https://flowith.io/?inv=YINGHEZHINAN",
    "desc": "创新的画布式AI智能体工具",
    "cat": "在线工具",
-   "sub": "归墟之地",
+   "sub": "AI助手",
    "icon": "icons/l0393.png",
    "src": [
     "yinghe"
@@ -7926,7 +7926,7 @@
    "url": "https://www.trae.cn/sem/?utm_source=advertising&amp;utm_medium=yinghezhinan_ug_cpa&amp;utm_term=hw_trae_yinghezhinan",
    "desc": "AI辅助编程，代码自动修复",
    "cat": "在线工具",
-   "sub": "好评如潮",
+   "sub": "AI助手",
    "icon": "icons/l0139.png",
    "src": [
     "xzjs",
@@ -8364,7 +8364,7 @@
    "url": "https://dis.csqixiang.cn/retouchpics?channel=yhzn",
    "desc": "一句话描述修图需求，AI 帮你修出高级感大片",
    "cat": "在线工具",
-   "sub": "好评如潮",
+   "sub": "AI助手",
    "icon": "icons/l0121.png",
    "src": [
     "xzjs",
@@ -9057,7 +9057,7 @@
    "url": "https://xingliu.cgref.cn/s/qyk4lv8e87",
    "desc": "低门槛输出专业级创意",
    "cat": "在线工具",
-   "sub": "归墟之地",
+   "sub": "AI助手",
    "icon": "icons/l0391.png",
    "src": [
     "yinghe"
@@ -9640,7 +9640,7 @@
    "url": "https://www.doubao.com/chat/?channel=doutui_hw_db_yhzn_nc2xp5&amp;source=doutui_hw_db_yhzn_nc2xp5",
    "desc": "视频模型Seedance 2.0上线",
    "cat": "在线工具",
-   "sub": "好评如潮",
+   "sub": "AI助手",
    "icon": "icons/l0133.png",
    "src": [
     "xzjs",
@@ -9865,7 +9865,7 @@
    "url": "https://astron-claw.cgref.cn/s/ydqndqre2z",
    "desc": "讯飞星辰AstronClaw：你的云端 AI 助手，全天候在线服务",
    "cat": "在线工具",
-   "sub": "归墟之地",
+   "sub": "AI助手",
    "icon": "icons/l0396.png",
    "src": [
     "yinghe"
@@ -9886,7 +9886,7 @@
    "url": "https://ai.2rdh.com/",
    "desc": "深度精选全球 Top AI 产品，涵盖文本、图像、视频、音频、编程、数字人及知识库全领域。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/l0397.png",
    "src": [
     "wangpan"
@@ -10029,7 +10029,7 @@
    "url": "https://maas.xfyun.cn/modelSquare?ch=maas-lm-5X9t",
    "desc": "提供丰富模型资源，支持精调、API调用、体验、一键部署。",
    "cat": "在线工具",
-   "sub": "归墟之地",
+   "sub": "AI助手",
    "icon": "icons/l0392.png",
    "src": [
     "yinghe"
@@ -10069,7 +10069,7 @@
    "url": "https://pan.quark.cn/s/8c5a78763c5f",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0489.png",
    "src": [
     "wangpan"
@@ -10112,7 +10112,7 @@
    "url": "https://pan.quark.cn/s/a12bc7ad017e",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0486.png",
    "src": [
     "wangpan"
@@ -10135,7 +10135,7 @@
    "url": "https://pan.quark.cn/s/4bef0d13d8d0",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0485.png",
    "src": [
     "wangpan"
@@ -10259,7 +10259,7 @@
    "url": "https://pan.quark.cn/s/0eb3a159acf6",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0487.png",
    "src": [
     "wangpan"
@@ -10404,7 +10404,7 @@
    "url": "https://paperpal.cn/?utm_source=yinghezhinan&amp;utm_medium=Banner&amp;utm_campaign=Banner",
    "desc": "免费写作及润色AI工具，兼备翻译及投稿检查等强大功能，大幅节省写作时长",
    "cat": "学习资料",
-   "sub": "归墟之地",
+   "sub": "学术工具",
    "icon": "icons/l0394.png",
    "src": [
     "yinghe"
@@ -10672,7 +10672,7 @@
    "url": "https://www.zhishikoo.com",
    "desc": "书籍、电子书分享的资源网站",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0182.png",
    "src": [
     "yinghe"
@@ -10938,7 +10938,7 @@
    "url": "https://pan.quark.cn/s/ed5e9ce64d54",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0399.png",
    "src": [
     "wangpan"
@@ -11265,7 +11265,7 @@
    "url": "https://pan.quark.cn/s/3d1e853a5702",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0490.png",
    "src": [
     "wangpan"
@@ -11329,7 +11329,7 @@
    "url": "https://pan.quark.cn/s/9027d01cdccb",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0488.png",
    "src": [
     "wangpan"
@@ -15647,7 +15647,7 @@
    "url": "https://btzhijia.sodanav.com/",
    "desc": "BT之家1LOU站是一个提供电影、电视剧、动漫、综艺等高清影视资源的分享社区，支持BT种子、磁力链接和网盘下载。站点分类清晰，更新较快，适合查找",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0443.png",
    "src": [
     "wangpan"
@@ -16021,7 +16021,7 @@
    "url": "https://seedhub.wwwnav.com/",
    "desc": "SeedHub是一个聚合影视与动漫资源的在线索引平台，提供磁力链接和多种网盘转存入口，支持按类型、年份、评分筛选，帮助用户快速找到高清电影、剧集",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0440.png",
    "src": [
     "wangpan"
@@ -16107,7 +16107,7 @@
    "url": "https://qwavi.hezidh.com/",
    "desc": "七味网提供电影、电视剧、综艺、动漫等在线影视资源，支持分类浏览、智能搜索、高清播放与缓存下载，帮助用户快速找到想看的热门剧集和最新影片。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0442.png",
    "src": [
     "wangpan"
@@ -16128,7 +16128,7 @@
    "url": "https://www.bttwo.me",
    "desc": "极速秒播的综合型高清影视资源网站",
    "cat": "影视",
-   "sub": "归墟之地",
+   "sub": "在线影视",
    "icon": "icons/l0383.png",
    "src": [
     "yinghe"
@@ -16333,7 +16333,7 @@
    "url": "https://www.ddys.ooo",
    "desc": "新低端影视，电影、电视剧、动漫为主",
    "cat": "影视",
-   "sub": "归墟之地",
+   "sub": "在线影视",
    "icon": "icons/l0382.png",
    "src": [
     "yinghe"
@@ -16582,7 +16582,7 @@
    "url": "https://netflixgc.2rdh.com/",
    "desc": "奈飞工厂是一个专注于提供Netflix风格影视资源的免费在线观看平台，涵盖电影、电视剧、动漫、综艺和纪录片等海量内容，支持4K蓝光画质与多线路切",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0445.png",
    "src": [
     "wangpan"
@@ -16668,7 +16668,7 @@
    "url": "https://khdapp.pages.dev/",
    "desc": "影视APP 安卓/IOS端，收录于影视分类。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0439.png",
    "src": [
     "wangpan"
@@ -16714,7 +16714,7 @@
    "url": "https://yingshi.xxsnav.com/",
    "desc": "影视导航大全 80+在线看，收录于影视分类。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0447.png",
    "src": [
     "wangpan"
@@ -17008,7 +17008,7 @@
    "url": "https://ikanbot.2rdh.com/",
    "desc": "爱看机器人是一个聚合全网公开影视资源的在线平台，支持电影、剧集、综艺、动漫搜索与多线路播放，提供榜单推荐、离线缓存和简洁观影体验。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0441.png",
    "src": [
     "wangpan"
@@ -17120,7 +17120,7 @@
    "url": "https://dianyingtiantang.xxsnav.com/",
    "desc": "电影天堂 在线下载，收录于影视分类。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0444.png",
    "src": [
     "wangpan"
@@ -17372,7 +17372,7 @@
    "url": "https://wangfeimao.ggonav.com/",
    "desc": "网飞猫 韩剧在线看，收录于影视分类。",
    "cat": "影视",
-   "sub": "影视",
+   "sub": "影视资源",
    "icon": "icons/l0446.png",
    "src": [
     "wangpan"
@@ -17414,7 +17414,7 @@
    "url": "https://www.ldysg.win",
    "desc": "提供迅雷下载、主流网盘资源下载的网站",
    "cat": "影视",
-   "sub": "归墟之地",
+   "sub": "电影下载",
    "icon": "icons/l0379.png",
    "src": [
     "yinghe"
@@ -19254,7 +19254,7 @@
    "url": "http://www.livepoo.cn",
    "desc": "无损音乐、MP3歌曲免费下载的网站",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "无损音乐下载",
    "icon": "icons/l0386.png",
    "src": [
     "yinghe"
@@ -19364,8 +19364,8 @@
    "name": "堆友 – 无损放大图片",
    "url": "https://d.design/?from=ab8",
    "desc": "最高支持16倍无损高清放大",
-   "cat": "音乐音频",
-   "sub": "归墟之地",
+   "cat": "在线工具",
+   "sub": "图片工具",
    "icon": "icons/l0390.png",
    "src": [
     "yinghe"
@@ -19534,7 +19534,7 @@
    "url": "https://fangkong.cc",
    "desc": "主打广播剧、有声剧的夸克资源网站",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "免费音乐",
    "icon": "icons/l0381.png",
    "src": [
     "yinghe"
@@ -19645,7 +19645,7 @@
    "url": "https://wwaoc.lanzoub.com/nmyy",
    "desc": "支持三大平台曲库的安卓听歌软件",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "音乐",
    "icon": "icons/l0378.png",
    "src": [
     "yinghe"
@@ -19710,7 +19710,7 @@
    "url": "https://www.gequhai.com",
    "desc": "免费的在线音乐试听、下载平台",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "免费在线听歌",
    "icon": "icons/l0384.png",
    "src": [
     "yinghe"
@@ -19730,7 +19730,7 @@
    "url": "https://pjmp3.vip",
    "desc": "提供无损歌曲直链下载的网站",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "无损音乐下载",
    "icon": "icons/l0385.png",
    "src": [
     "yinghe"
@@ -19833,7 +19833,7 @@
    "url": "https://zz123.com",
    "desc": "提供在线听歌、MP3歌曲下载的网站",
    "cat": "音乐音频",
-   "sub": "归墟之地",
+   "sub": "在线听歌",
    "icon": "icons/l0389.png",
    "src": [
     "yinghe"
@@ -20254,7 +20254,7 @@
    "url": "https://pan.quark.cn/s/e784c4bb4c29",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0459.png",
    "src": [
     "wangpan"
@@ -20420,7 +20420,7 @@
    "url": "https://itch.io",
    "desc": "独立游戏分享和下载的网站",
    "cat": "游戏",
-   "sub": "归墟之地",
+   "sub": "在线小游戏",
    "icon": "icons/l0388.png",
    "src": [
     "yinghe"
@@ -20483,7 +20483,7 @@
    "url": "https://pan.quark.cn/s/25d81c4f6102",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0457.png",
    "src": [
     "wangpan"
@@ -20567,7 +20567,7 @@
    "url": "https://pan.quark.cn/s/2624d0491201",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0461.png",
    "src": [
     "wangpan"
@@ -20630,7 +20630,7 @@
    "url": "https://pan.quark.cn/s/a40c40419171",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0456.png",
    "src": [
     "wangpan"
@@ -20779,7 +20779,7 @@
    "url": "https://pan.quark.cn/s/09a6557c0c76",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0460.png",
    "src": [
     "wangpan"
@@ -20843,7 +20843,7 @@
    "url": "https://www.vidbrowser.net/r/H52X9PAAJH",
    "desc": "告别广告干扰，专注视频本身。VidBrowser 自动识别页面视频，AI 标记精彩时刻，一键剪辑并保存到本地。支持 1000+ 平台，Windo",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/l0505.png",
    "src": [
     "xzjs"
@@ -21007,7 +21007,7 @@
    "url": "https://pan.quark.cn/s/1ecbbf617e5b",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0462.png",
    "src": [
     "wangpan"
@@ -21029,7 +21029,7 @@
    "url": "https://www.dousnap.com",
    "desc": "抖音、小红书、快手的素材提取工具",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/l0056.png",
    "src": [
     "xzjs",
@@ -21179,7 +21179,7 @@
    "url": "https://youxi.ggonav.com/",
    "desc": "游戏网站集合 在线下载，收录于游戏分类。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0463.png",
    "src": [
     "wangpan"
@@ -21220,7 +21220,7 @@
    "url": "https://pan.quark.cn/s/e58d70bd45c3",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
-   "sub": "游戏",
+   "sub": "游戏下载",
    "icon": "icons/l0458.png",
    "src": [
     "wangpan"
@@ -21388,7 +21388,7 @@
    "url": "https://www.doudou.fun/?channel=web_aitool25",
    "desc": "黑神话、原神、英雄联盟、王者荣耀等游戏均支持",
    "cat": "游戏",
-   "sub": "归墟之地",
+   "sub": "工具",
    "icon": "icons/l0395.png",
    "src": [
     "yinghe"
@@ -21770,7 +21770,7 @@
    "url": "https://heeee.com",
    "desc": "福利资源网，收录于其他分类。",
    "cat": "其他",
-   "sub": "好评如潮",
+   "sub": "综合",
    "icon": "icons/l0645.png",
    "src": [
     "xzjs"
@@ -30927,7 +30927,7 @@
    "url": "https://haveibeenpwned.com",
    "desc": "检查你的凭据（邮箱或密码）是否在数据泄漏事件中被泄露，另见 Firefox Monitor。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-have-i-been-pwned.png",
    "src": [
     "sec"
@@ -30949,7 +30949,7 @@
    "url": "https://reports.exodus-privacy.eu.org",
    "desc": "查看任意安卓应用里有多少、分别是哪些追踪器，在安装某个安装包之前先了解数据会被怎样采集，同时显示应用申请的权限。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-xodus.png",
    "src": [
     "sec"
@@ -30971,7 +30971,7 @@
    "url": "https://panopticlick.eff.org",
    "desc": "检查你的浏览器是否经得住追踪。分析浏览器与扩展对抗在线追踪技术的能力，以及你的系统配置是否独一无二、因此可被识别。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-panopticlick.png",
    "src": [
     "sec"
@@ -30993,7 +30993,7 @@
    "url": "https://phish.ly",
    "desc": "分析邮件，检查其中的网址，并对附件计算 SHA256 与 MD5 哈希，附上 VirusTotal 链接。用法是把可疑邮件转发到 scan@phish.ly，自动回复会带结果。他们声称分析后所有邮件数据都会清除，但仍建议不要放敏感信息，并用一个转发地址。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-phish-ly.png",
    "src": [
     "sec"
@@ -31015,7 +31015,7 @@
    "url": "https://browserleaks.com",
    "desc": "显示你的浏览器泄漏了哪些个人身份数据，便于更好地防范指纹识别。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-browser-leak-test.png",
    "src": [
     "sec"
@@ -31037,7 +31037,7 @@
    "url": "https://ipleak.net",
    "desc": "显示你的 IP 地址和相关细节：位置、运营商、WebRTC 检测、DNS 等。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-ip-leak-test.png",
    "src": [
     "sec"
@@ -31059,7 +31059,7 @@
    "url": "https://www.exifremove.com",
    "desc": "显示并移除上传照片或文档里的元数据与 EXIF 信息。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-exif-remove.png",
    "src": [
     "sec"
@@ -31081,7 +31081,7 @@
    "url": "https://redirectdetective.com",
    "desc": "查一个可疑网址最终跳到哪里，不必亲自点。这样能避免被广告软件或追踪站点中转，也能确认短链是否真的指向正规站，或是否属于推广链接。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-redirect-detective.png",
    "src": [
     "sec"
@@ -31103,7 +31103,7 @@
    "url": "https://www.blocked.org.uk",
    "desc": "检查某个网站在你的移动或宽带运营商所用过滤规则下是否被封。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-blocked-org.png",
    "src": [
     "sec"
@@ -32225,7 +32225,7 @@
    "url": "https://www.mumble.info",
    "desc": "开源、低延迟、高质量的语音聊天软件。可以自建服务器，也可以用托管实例，Windows、macOS、Linux 有客户端，安卓和 iOS 有第三方应用。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-mumble.png",
    "src": [
     "sec"
@@ -32291,7 +32291,7 @@
    "url": "https://netguard.me",
    "desc": "安卓上的防火墙应用，不需要 root。提供简单和进阶两种方式阻断联网，可以逐个决定应用和地址能否使用 Wi-Fi 或移动网络。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-netguard.png",
    "src": [
     "sec"
@@ -32313,7 +32313,7 @@
    "url": "https://island.oasisfeng.com",
    "desc": "沙盒环境，可以克隆选定的应用，让它们在隔离盒里运行，从而无法访问你的个人数据或设备信息。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-island.png",
    "src": [
     "sec"
@@ -32335,7 +32335,7 @@
    "url": "https://exodus-privacy.eu.org/en/page/what/#android-app",
    "desc": "显示你已安装的每个应用在用哪些追踪器，帮你更好理解数据是怎么被采集的。数据来自 Exodus 对安装包的扫描库。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-exodus.png",
    "src": [
     "sec"
@@ -32357,7 +32357,7 @@
    "url": "https://superfreezz.gitlab.io",
    "desc": "可以按应用彻底冻结全部后台活动。本意是让手机更快、续航更长，但它也是阻止某些应用在后台采集数据、追踪你行为的好工具。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-superfreezz.png",
    "src": [
     "sec"
@@ -32379,7 +32379,7 @@
    "url": "https://www.fing.com/products/fing-app",
    "desc": "网络扫描器，帮你监控并加固自己的 Wi-Fi 网络。应用完全免费，但要用进阶控制需要 Fing Box。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-fing-app.png",
    "src": [
     "sec"
@@ -32401,7 +32401,7 @@
    "url": "https://blokada.org",
    "desc": "拦截广告和追踪器，不需要 root，对安卓手机上所有应用生效。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-blokada.png",
    "src": [
     "sec"
@@ -32423,7 +32423,7 @@
    "url": "https://trackercontrol.org",
    "desc": "监控并控制手机应用里针对用户行为的隐蔽数据采集与追踪。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-trackercontrol.png",
    "src": [
     "sec"
@@ -32445,7 +32445,7 @@
    "url": "https://schiffer.tech/camwings-mobile.html",
    "desc": "防止后台进程未经授权访问设备摄像头。不过更好的办法还是给摄像头贴个遮挡贴。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "安全工具",
    "icon": "icons/s-ap-camwings.png",
    "src": [
     "sec"
@@ -32467,7 +32467,7 @@
    "url": "https://www.virustotal.com",
    "desc": "分析可疑的网络资源，按网址、IP、域名或文件哈希判断恶意软件类型。注意文件是被公开扫描的。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-virus-total.png",
    "src": [
     "sec"
@@ -32489,7 +32489,7 @@
    "url": "https://www.hardenize.com",
    "desc": "扫描网站并给出安全概览，涉及 HTTPS、域名信息、邮件数据、万维网协议等方面。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-hardenize.png",
    "src": [
     "sec"
@@ -32511,7 +32511,7 @@
    "url": "https://www.islegitsite.com",
    "desc": "在买东西之前，先查这个网站或商家是不是骗局。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-is-legit.png",
    "src": [
     "sec"
@@ -32533,7 +32533,7 @@
    "url": "https://www.shouldiremoveit.com",
    "desc": "在 Windows 上卸载程序时不确定某个东西是什么？这是一个 Windows 软件数据库，说明哪些是必需的、无害的、危险的。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-should-i-remove-it.png",
    "src": [
     "sec"
@@ -32555,7 +32555,7 @@
    "url": "https://10minemail.com",
    "desc": "生成临时一次性邮箱地址，避免交出真实信息。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-10-minute-mail.png",
    "src": [
     "sec"
@@ -32577,7 +32577,7 @@
    "url": "https://mxtoolbox.com/Public/Tools/EmailHeaders.aspx",
    "desc": "分析邮件头的工具，可用来核查邮件的真实性，也能看清你在发出的邮件里暴露了哪些信息。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-mxtoolbox-mail-headers.png",
    "src": [
     "sec"
@@ -32599,7 +32599,7 @@
    "url": "https://sitereport.netcraft.com",
    "desc": "Netcraft 的工具，用来分析任意网站在跑什么、位于哪里，以及它的主机、注册商、IP 和 SSL 证书信息。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-site-report.png",
    "src": [
     "sec"
@@ -32856,7 +32856,7 @@
    "url": "https://vocalinux.com",
    "desc": "Linux（X11 与 Wayland）上的离线全系统语音听写。使用本地模型（whisper.cpp、Whisper 或 VOSK），麦克风音频从不离开设备。带快捷键的托盘应用，GPLv3 授权，目前仍属测试软件。",
    "cat": "其他",
-   "sub": "其他",
+   "sub": "实用工具",
    "icon": "icons/s-ap-vocalinux.png",
    "src": [
     "sec"
@@ -33286,8 +33286,8 @@
    "name": "Heroic Games Launcher",
    "url": "https://heroicgameslauncher.com",
    "desc": "在 Linux、Windows、Mac 上访问 Epic 游戏商店、GOG 和 Amazon Prime Gaming 的开源启动器。用来替代官方闭源客户端，不过它仍需连接你的第三方商店账号。",
-   "cat": "其他",
-   "sub": "其他",
+   "cat": "游戏",
+   "sub": "工具",
    "icon": "icons/s-ap-heroic-games-launcher.png",
    "src": [
     "sec"
@@ -33308,7 +33308,7 @@
    "url": "https://ffmpeg.org",
    "desc": "完整的跨平台音视频录制、转换与串流方案，行业标准级的多媒体框架，支持格式极多。作为命令行工具，它保证所有处理都在你本机完成。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-ffmpeg.png",
    "src": [
     "sec"
@@ -33330,7 +33330,7 @@
    "url": "https://vert.sh",
    "desc": "基于网页的文件转换工具，用 WebAssembly 在你的设备本地运行。支持图像、音频、文档、视频等 250 多种格式。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/s-ap-vert.png",
    "src": [
     "sec"
@@ -33565,7 +33565,7 @@
    "url": "https://pan.quark.cn/s/f55d41cf6e62",
    "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "在线工具",
-   "sub": "在线工具",
+   "sub": "实用工具",
    "icon": "icons/l0401.png",
    "src": [
     "wangpan"
@@ -33585,7 +33585,7 @@
    "url": "https://herosms.2rdh.com/",
    "desc": "HeroSMS 官方使用指南：2026年首选接码平台。支持 ChatGPT、Claude、Google、TikTok 注册，提供全球 180+ ",
    "cat": "学习资料",
-   "sub": "学习资料",
+   "sub": "综合学习",
    "icon": "icons/l0402.png",
    "src": [
     "wangpan"

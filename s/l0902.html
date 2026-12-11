@@ -119,15 +119,13 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
 
   <div class="desc">软件安全与逆向技术交流社区</div>
 
-  <div class="long"><p>以软件安全、逆向分析与破解技术交流为主的中文论坛，教程与技术帖沉淀较多。</p><p>内容面向技术学习，下载区附件需自行判断安全性；部分板块需要注册并遵守版规。</p></div>
-
   
 
   <div class="info">
     <div class="info-row"><span class="k">域名</span><span class="v">52pojie.cn</span></div>
     <div class="info-row"><span class="k">分类</span><span class="v">安全与开源 · 技术社区</span></div>
     <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><a class="tg tg-neutral" href="../index.html?tag=%E4%B8%AD%E6%96%87">中文</a></span></span></div>
-    <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">收录</span><span class="v">2026-12-11</span></div>
     <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="l0902">读取中</span></div>
   </div>
 
@@ -192,7 +190,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
   if(hv){
     var dd=new Date();
     var kk=''+dd.getFullYear()+('0'+(dd.getMonth()+1)).slice(-2)+('0'+dd.getDate()).slice(-2);
-    var T={ok:'正常',blocked:'被拦截或需登录',env:'未连通（可能需代理）',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
+    var T={ok:'正常',blocked:'可能打不开：被拦截或需登录',env:'可能打不开：需代理',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
     fetch('../data/health-lite.json?d='+kk).then(function(r){return r.json()}).then(function(m){
       var v=(m.r||{})[hv.getAttribute('data-hid')];
       hv.textContent = v ? ((m.at||'')+' '+(T[v]||v)) : '暂无记录';

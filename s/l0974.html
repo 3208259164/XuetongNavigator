@@ -59,4 +59,181 @@ html[data-theme="dark"] .note{background:#33291000;background-color:#2f2712;colo
 .tg-danger{background:#ffebeb;color:#b32424;border-color:#f6c9c9}
 .tg-neutral{background:var(--panel-2);color:var(--sub);border-color:var(--line)}
 .tg-pan{background:#e3f4f7;color:#14606d;border-color:#bde4ea}
-.
+.tg-none{background:transparent;color:var(--faint);border-style:dashed}
+html[data-theme="dark"] .tg-free{background:#12301e;color:#6fd497;border-color:#1c4630}
+html[data-theme="dark"] .tg-oss{background:#14213d;color:#8fb0f2;border-color:#243a5e}
+html[data-theme="dark"] .tg-ai{background:#241a3d;color:#b79bf0;border-color:#3a2b5e}
+html[data-theme="dark"] .tg-warn{background:#33260f;color:#e5b262;border-color:#4a3719}
+html[data-theme="dark"] .tg-danger{background:#331717;color:#f08a8a;border-color:#4d2323}
+html[data-theme="dark"] .tg-pan{background:#0f2b30;color:#6fc7d4;border-color:#1c434a}
+.ops{display:flex;gap:9px;margin-bottom:24px}
+.ops button,.ops a{
+  flex:1;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
+  background:var(--panel);border:1px solid var(--line);color:var(--sub);
+  text-decoration:none;cursor:pointer;font-family:inherit;
+}
+.ops button:hover,.ops a:hover{color:var(--brand);border-color:var(--brand)}
+.ops .on{color:#f5a623;border-color:#f5c46b;background:#fffaf0}
+.fb{flex:1;position:relative}
+.fb summary{list-style:none;text-align:center;padding:10px;border-radius:11px;font-size:12.5px;
+ background:var(--panel);border:1px solid var(--line);color:var(--sub);cursor:pointer;font-family:inherit}
+.fb summary::-webkit-details-marker{display:none}
+.fb summary:hover{color:var(--brand);border-color:var(--brand)}
+.fb[open] summary{color:var(--brand);border-color:var(--brand)}
+.fb-box{position:absolute;right:0;top:calc(100% + 8px);width:min(320px,calc(100vw - 44px));z-index:30;
+ background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px;box-shadow:var(--rise)}
+.fb-box .t{font-size:12.5px;color:var(--sub);line-height:1.65;margin:0 0 9px;word-break:break-all}
+.fb-box .t b{color:var(--text)}
+.fb-box button,.fb-box a{display:block;width:100%;box-sizing:border-box;text-align:center;padding:9px;margin-top:7px;
+ border-radius:9px;font-size:12.5px;background:var(--panel-2);border:1px solid var(--line);color:var(--sub);
+ text-decoration:none;cursor:pointer;font-family:inherit}
+.fb-box button:hover,.fb-box a:hover{color:var(--brand);border-color:var(--brand)}
+h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
+.rel{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.rel a{display:flex;align-items:center;gap:9px;padding:10px;background:var(--panel);
+ border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;min-width:0}
+.rel a:hover{border-color:var(--brand)}
+.rel .ic2{width:32px;height:32px;border-radius:9px;flex:none;overflow:hidden;background:var(--panel-2);
+ display:flex;align-items:center;justify-content:center;font-size:13px;color:var(--brand)}
+.rel .ic2 img{width:100%;height:100%;object-fit:cover}
+.rel .t{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.foot{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);
+ font-size:11.5px;color:var(--faint);text-align:center;line-height:1.8}
+@media(min-width:700px){ .rel{grid-template-columns:1fr 1fr 1fr} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../index.html#/cat/马列经典">&#8592; 返回 马列经典</a>
+
+  <div class="head">
+    <span class="ic"><img src="../icons/l0974.png" alt="黎明导航 DawnNav" loading="lazy"></span>
+    <div>
+      <h1>黎明导航 DawnNav</h1>
+      <div class="tagline">马列经典 · 站点导航</div>
+    </div>
+  </div>
+
+  
+  <a class="cta" href="https://dawnnav.pages.dev/" target="_blank" rel="noopener nofollow">访问 黎明导航 DawnNav &#8599;</a>
+
+  <div class="desc">收录国际马克思主义、当代毛主义与全球左翼运动的站点索引，境外资源为主</div>
+
+  
+
+  <div class="info">
+    <div class="info-row"><span class="k">域名</span><span class="v">dawnnav.pages.dev</span></div>
+    <div class="info-row"><span class="k">分类</span><span class="v">马列经典 · 站点导航</span></div>
+    <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><a class="tg tg-neutral" href="../index.html?tag=%E4%B8%AD%E6%96%87">中文</a><a class="tg tg-free" href="../index.html?tag=%E5%85%8D%E8%B4%B9">免费</a></span></span></div>
+    <div class="info-row"><span class="k">收录</span><span class="v">2026-12-11</span></div>
+    <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="l0974">读取中</span></div>
+  </div>
+
+  <div class="ops">
+    <button type="button" id="favBtn" data-id="l0974">☆ 收藏</button>
+    <button type="button" id="copyBtn" data-url="https://dawnnav.pages.dev/">&#128203; 复制链接</button>
+    <details class="fb"><summary>&#9993; 反馈</summary>
+      <div class="fb-box">
+        <p class="t">反馈对象：<b>黎明导航 DawnNav</b><br>https://dawnnav.pages.dev/</p>
+        <button type="button" id="fbCopy" data-t="资源：黎明导航 DawnNav&#10;地址：https://dawnnav.pages.dev/&#10;问题描述：">复制反馈模板</button>
+        <a href="https://qun.qq.com/universal-share/share?ac=1&amp;authKey=UaX2BgWRZcFL6p37Dd6oZ9y1D5hm%2BUlMgjS45ZI18s6%2BIJ7rW4tw4fP23M67n8ql&amp;busi_data=eyJncm91cENvZGUiOiIxMTMxNjE3Mzg1IiwidG9rZW4iOiIxcWNoeWFmOUx6UHZwRTN4MERTSmRXQTY3RDVwZUtsSW5YbnRZUko5ZlpJMU9PaklNbzFNYS96M3g3aEY2KzVZIiwidWluIjoiMzc2MjQ2OTk0MiJ9&amp;data=JkgNofTrsJQHTyBGuV2j7ghz60luC0l5Eh8gpg8RslUA_MCmADO3fdjqGatgwprXVLMezbdVnegk0k-xGNvs4Q&amp;svctype=4&amp;tempid=h5_group_info" target="_blank" rel="noopener noreferrer">加 QQ 群 1131617385</a>
+        <a href="mailto:fictional-doodle.percolate882@passinbox.com?subject=%E8%B5%84%E6%BA%90%E5%8F%8D%E9%A6%88%EF%BC%9A%E9%BB%8E%E6%98%8E%E5%AF%BC%E8%88%AA%20DawnNav&amp;body=%E8%B5%84%E6%BA%90%EF%BC%9A%E9%BB%8E%E6%98%8E%E5%AF%BC%E8%88%AA%20DawnNav%0A%E5%9C%B0%E5%9D%80%EF%BC%9Ahttps%3A//dawnnav.pages.dev/%0A%E9%97%AE%E9%A2%98%E6%8F%8F%E8%BF%B0%EF%BC%9A">发邮件反馈</a>
+        <a href="https://github.com/3208259164/XuetongNavigator/issues/new?title=站点问题：黎明导航 DawnNav&body=站点：黎明导航 DawnNav
+地址：https://dawnnav.pages.dev/
+问题描述：" target="_blank" rel="noopener">GitHub issue</a>
+      </div>
+    </details>
+  </div>
+
+  <h2>同类站点</h2>
+  <div class="rel"><a href="l0880.html"><span class="ic2"><img src="../icons/l0880.png" alt="马克思主义文库" loading="lazy"></span><span class="t">马克思主义文库</span></a><a href="l0975.html"><span class="ic2"><img src="../icons/l0975.png" alt="毛泽东博览（红军旗）" loading="lazy"></span><span class="t">毛泽东博览（红军旗）</span></a><a href="l0998.html"><span class="ic2"><img src="../icons/l0998.png" alt="马主义资料 1000 本合集" loading="lazy"></span><span class="t">马主义资料 1000 本合集</span></a><a href="l0976.html"><span class="ic2"><img src="../icons/l0976.png" alt="无产阶级图书馆" loading="lazy"></span><span class="t">无产阶级图书馆</span></a><a href="l0999.html"><span class="ic2"><img src="../icons/l0999.png" alt="毛选合集" loading="lazy"></span><span class="t">毛选合集</span></a><a href="l0977.html"><span class="ic2"><img src="../icons/l0977.png" alt="激流网" loading="lazy"></span><span class="t">激流网</span></a><a href="l0978.html"><span class="ic2"><img src="../icons/l0978.png" alt="共产主义旗帜网" loading="lazy"></span><span class="t">共产主义旗帜网</span></a><a href="l0979.html"><span class="ic2"><img src="../icons/l0979.png" alt="布站" loading="lazy"></span><span class="t">布站</span></a><a href="l0980.html"><span class="ic2"><img src="../icons/l0980.png" alt="国际共产主义联盟" loading="lazy"></span><span class="t">国际共产主义联盟</span></a><a href="l0981.html"><span class="ic2"><img src="../icons/l0981.png" alt="马列毛图书馆" loading="lazy"></span><span class="t">马列毛图书馆</span></a><a href="l0982.html"><span class="ic2"><img src="../icons/l0982.png" alt="From Marx to Mao" loading="lazy"></span><span class="t">From Marx to Mao</span></a><a href="l1000.html"><span class="ic2"><img src="../icons/l1000.png" alt="历史政治图书馆" loading="lazy"></span><span class="t">历史政治图书馆</span></a></div>
+
+  <div class="foot">
+    <p>本站仅收录网站名称、简介与链接，不存储、不代理任何内容。</p>
+    <p>内容版权归 黎明导航 DawnNav 及各站点所有。</p>
+    <p><a href="../about.html">关于与反馈</a></p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var t=null;
+  try{t=localStorage.getItem('nav_theme_v1')}catch(e){}
+  if(!t) t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';
+  document.documentElement.setAttribute('data-theme',t);
+
+  var KEY='nav_fav_v1';
+  function favs(){try{return new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){return new Set()}}
+  var b=document.getElementById('favBtn');
+  if(b){
+    var id=b.getAttribute('data-id');
+    var s=favs();
+    if(s.has(id)){b.classList.add('on');b.textContent='\u2605 已收藏'}
+    b.addEventListener('click',function(){
+      var cur=favs();
+      if(cur.has(id)){cur.delete(id);b.classList.remove('on');b.textContent='\u2606 收藏'}
+      else{cur.add(id);b.classList.add('on');b.textContent='\u2605 已收藏'}
+      try{localStorage.setItem(KEY,JSON.stringify(Array.from(cur)))}catch(e){}
+    });
+  }
+  var fc=document.getElementById('fbCopy');
+  if(fc){
+    fc.addEventListener('click',function(){
+      var t=fc.getAttribute('data-t')||'';
+      var done=function(){var o=fc.textContent;fc.textContent='已复制，可粘贴到群或邮件';setTimeout(function(){fc.textContent=o},1600)};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,done)}
+      else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
+    });
+  }
+  var hv=document.querySelector('[data-hid]');
+  if(hv){
+    var dd=new Date();
+    var kk=''+dd.getFullYear()+('0'+(dd.getMonth()+1)).slice(-2)+('0'+dd.getDate()).slice(-2);
+    var T={ok:'正常',blocked:'可能打不开：被拦截或需登录',env:'可能打不开：需代理',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
+    fetch('../data/health-lite.json?d='+kk).then(function(r){return r.json()}).then(function(m){
+      var v=(m.r||{})[hv.getAttribute('data-hid')];
+      hv.textContent = v ? ((m.at||'')+' '+(T[v]||v)) : '暂无记录';
+      if(v==='dead'){
+        var box=document.createElement('div');
+        box.className='note';
+        box.innerHTML='<span class="ni">&#9888;</span><span>最近一次巡检未通过，该站点可能已失效，可先看下方同类站点。</span>';
+        var cta=document.querySelector('.cta');
+        if(cta&&cta.parentNode) cta.parentNode.insertBefore(box,cta);
+      }
+    }).catch(function(){hv.textContent='暂无记录'});
+  }
+  var c=document.getElementById('copyBtn');
+  if(c){
+    c.addEventListener('click',function(){
+      var u=c.getAttribute('data-url');
+      var done=function(){var o=c.textContent;c.textContent='已复制';setTimeout(function(){c.textContent=o},1200)};
+      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,done)}
+      else{var ta=document.createElement('textarea');ta.value=u;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy')}catch(e){}document.body.removeChild(ta);done()}
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebPage",
+ "name":"黎明导航 DawnNav",
+ "description":"收录国际马克思主义、当代毛主义与全球左翼运动的站点索引，境外资源为主",
+ "url":"https://3208259164.github.io/XuetongNavigator/s/l0974.html",
+ "isPartOf":{"@type":"WebSite","name":"学通资源导航","url":"https://3208259164.github.io/XuetongNavigator/"},
+ "breadcrumb":{
+   "@type":"BreadcrumbList",
+   "itemListElement":[
+     {"@type":"ListItem","position":1,"name":"学通资源导航","item":"https://3208259164.github.io/XuetongNavigator/"},
+     {"@type":"ListItem","position":2,"name":"马列经典","item":"https://3208259164.github.io/XuetongNavigator/#/cat/马列经典"},
+     {"@type":"ListItem","position":3,"name":"黎明导航 DawnNav","item":"https://3208259164.github.io/XuetongNavigator/s/l0974.html"}
+   ]
+ }
+}
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5afb2a8eaba941f8bab9cd5dd49666f2"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

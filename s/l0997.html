@@ -119,15 +119,13 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
 
   <div class="desc">自由的百科全书，中文条目量仅次于英文版，支持下载离线包</div>
 
-  <div class="long"><p>协作编辑的百科全书，条目附来源引用，适合快速了解概念与事件脉络。</p><p>内容由社区维护，不同条目质量差异较大，重要结论建议回到原始来源核对；访问需要能连上维基的线路。</p></div>
-
   <div class="note"><span class="ni">&#9432;</span><span>该站需要代理才能访问，国内直连可能打不开。</span></div>
 
   <div class="info">
     <div class="info-row"><span class="k">域名</span><span class="v">zh.wikipedia.org</span></div>
     <div class="info-row"><span class="k">分类</span><span class="v">图书馆与文献 · 百科</span></div>
     <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><a class="tg tg-warn" href="../index.html?tag=%E9%9C%80%E4%BB%A3%E7%90%86">需代理</a></span></span></div>
-    <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">收录</span><span class="v">2026-12-11</span></div>
     <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="l0997">读取中</span></div>
   </div>
 
@@ -192,7 +190,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
   if(hv){
     var dd=new Date();
     var kk=''+dd.getFullYear()+('0'+(dd.getMonth()+1)).slice(-2)+('0'+dd.getDate()).slice(-2);
-    var T={ok:'正常',blocked:'被拦截或需登录',env:'未连通（可能需代理）',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
+    var T={ok:'正常',blocked:'可能打不开：被拦截或需登录',env:'可能打不开：需代理',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
     fetch('../data/health-lite.json?d='+kk).then(function(r){return r.json()}).then(function(m){
       var v=(m.r||{})[hv.getAttribute('data-hid')];
       hv.textContent = v ? ((m.at||'')+' '+(T[v]||v)) : '暂无记录';

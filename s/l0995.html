@@ -119,15 +119,13 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
 
   <div class="desc">全球电子书库中文镜像，可检索下载海量图书</div>
 
-  <div class="long"><p>全球规模的电子书库中文镜像，可检索图书并下载 PDF、EPUB 等格式。</p><p>免费账号每日有下载额度，注册后额度更高；域名经常变动，打不开就换镜像。仅供个人学习使用。</p></div>
-
   
 
   <div class="info">
     <div class="info-row"><span class="k">域名</span><span class="v">zh.101sun.ru</span></div>
     <div class="info-row"><span class="k">分类</span><span class="v">图书馆与文献 · 电子书库</span></div>
-    <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><span class="tg tg-none">未标注</span></span></span></div>
-    <div class="info-row"><span class="k">收录</span><span class="v">2026-11-25</span></div>
+    <div class="info-row"><span class="k">标签</span><span class="v"><span class="tgs"><a class="tg tg-neutral" href="../index.html?tag=%E4%B8%AD%E6%96%87">中文</a><a class="tg tg-free" href="../index.html?tag=%E5%85%8D%E8%B4%B9">免费</a></span></span></div>
+    <div class="info-row"><span class="k">收录</span><span class="v">2026-12-11</span></div>
     <div class="info-row"><span class="k">巡检</span><span class="v" data-hid="l0995">读取中</span></div>
   </div>
 
@@ -192,7 +190,7 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
   if(hv){
     var dd=new Date();
     var kk=''+dd.getFullYear()+('0'+(dd.getMonth()+1)).slice(-2)+('0'+dd.getDate()).slice(-2);
-    var T={ok:'正常',blocked:'被拦截或需登录',env:'未连通（可能需代理）',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
+    var T={ok:'正常',blocked:'可能打不开：被拦截或需登录',env:'可能打不开：需代理',dead:'已失效',server_error:'服务器异常',other:'状态不明'};
     fetch('../data/health-lite.json?d='+kk).then(function(r){return r.json()}).then(function(m){
       var v=(m.r||{})[hv.getAttribute('data-hid')];
       hv.textContent = v ? ((m.at||'')+' '+(T[v]||v)) : '暂无记录';
