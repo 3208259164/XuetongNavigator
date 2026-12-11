@@ -663,7 +663,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261211e';
+  var DATA_VER = '20261211f';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -690,6 +690,10 @@
         toggleFav(star.getAttribute('data-fav'), star);
         return;
       }
+      // 点结果会立刻跳转，blur 里那个 180ms 的定时器来不及跑，
+      // 这次搜索就进不了历史 —— 在这里补记一次
+      var cardEl = t.closest ? t.closest('.card') : null;
+      if (cardEl && state.q.trim()) addHis(state.q.trim());
       var ci = t.closest ? t.closest('.cat-item') : null;
       if (ci) { go(ci.getAttribute('data-cat')); return; }
       var hi = t.closest ? t.closest('.his-item') : null;
