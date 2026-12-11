@@ -12,6 +12,7 @@
   var CATS = [];
   var HEALTH = null;
   var TOPICS = [];
+  var lastFocus = null;
   var favs = new Set();
   var list = [];
   var io = null;
@@ -125,13 +126,20 @@
       '</div>';
     el.classList.add('on');
     document.body.style.overflow = 'hidden';
+    // 记住是谁打开的：关闭时把焦点还回去，键盘用户不会掉到页面顶部
+    lastFocus = document.activeElement;
+    var x = el.querySelector('.sheet-x');
+    if (x) x.focus();
   }
 
   function closeSheet() {
     var el = $('#sheet');
+    if (!el.classList.contains('on')) return;
     el.classList.remove('on');
     el.innerHTML = '';
     document.body.style.overflow = '';
+    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (e) {} }
+    lastFocus = null;
   }
 
   /* ---------- 取数 ---------- */
@@ -239,6 +247,9 @@
         if (ct.indexOf(t) > -1) s += 20;
         if (sb.indexOf(t) > -1) s += 10;
       }
+      // 同义词扩展出来的词只把分数打对折，让它排后面；
+      // 但命中资格仍然保留 —— 实测直接取消资格会让「AI 工具」这类词组查询归零
+      if (i > 0) s = Math.round(s * 0.5);
       if (s > best) best = s;
       if (p) primary = true;
     }
@@ -643,7 +654,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261211c';
+  var DATA_VER = '20261211d';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -754,7 +765,12 @@
       if (state.q.trim()) { addHis(state.q.trim()); renderHis(); }
     });
     document.addEventListener('keydown', function (e) {
-      if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); q.focus(); }
+      if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); q.focus(); return; }
+      // Esc 关掉详情浮层（原先只有搜索框响应 Esc，浮层打开后键盘用户退不出去）
+      if (e.key === 'Escape') {
+        var sh = $('#sheet');
+        if (sh && sh.classList.contains('on')) { e.preventDefault(); closeSheet(); }
+      }
     });
     window.addEventListener('hashchange', function () {
       var h = readHash();
