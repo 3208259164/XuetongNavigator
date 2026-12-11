@@ -135,18 +135,7 @@
   }
 
   /* ---------- 取数 ---------- */
-  function match(it, q) {
-    if (!q) return true;
-    if (it._s.indexOf(q) > -1) return true;
-    return false;
-  }
 
-  function buildIndex() {
-    DATA.forEach(function (it) {
-      it._s = [it.name, it.desc, it.py, it.pyi, it.url, it.cat, it.sub]
-        .filter(Boolean).join(' ').toLowerCase();
-    });
-  }
 
   function matchTags(it) {
     if (!state.tags.length) return true;
@@ -281,7 +270,7 @@
       if (!matchTags(it)) return false;
       it._hit = '';
       if (q) {
-        var sc = scoreOf(it, q);
+        it._sc = scoreOf(it, q);
         if (BODIES) it._hit = bodyHit(it, q);
         // 仅靠分类/子类名沾边（如搜「工具」命中「在线工具」）不算相关，需实体字段或正文命中
         if (!it._p && !it._hit) return false;
@@ -289,8 +278,9 @@
       return true;
     });
     if (q) {
+      // 分数在过滤阶段已经算过（it._sc），排序直接比，不再每条重算
       out.sort(function (a, b) {
-        var d = scoreOf(b, q) - scoreOf(a, q);
+        var d = (b._sc || 0) - (a._sc || 0);
         if (d) return d;
         return (b.weight || 0) - (a.weight || 0);
       });
@@ -324,7 +314,7 @@
     if (state.q.trim() && it._hit) {
       ds += '<div class="ds hit">' + hlText(it._hit, state.q.trim().toLowerCase()) + '</div>';
     }
-    var href = it.href ? it.href : ('s/' + it.id + '.html');
+    var href = esc(it.href ? it.href : ('s/' + it.id + '.html'));
     var star = it.noFav ? '' :
       '<button class="star' + (favs.has(it.id) ? ' on' : '') + '" data-fav="' + it.id + '" type="button" aria-label="收藏">★</button>';
     return '<a class="card" href="' + href + '" data-id="' + it.id + '" ' +
@@ -336,7 +326,6 @@
 
   function render(reset) {
     var grid = $('#grid');
-    hideScenes();
     grid.classList.remove('secs');
     if (reset) { grid.innerHTML = ''; state.shown = 0; }
     list = filtered();
@@ -485,8 +474,6 @@
       '<a class="sec-more" href="' + h + '">全部 &#8594;</a></div>';
   }
   /* ---------- 首页：巡检说明 ---------- */
-  function hideScenes() {}
-
   function healthLine() {
     if (!HEALTH || !HEALTH.summary) return '';
     var g = HEALTH.summary, ok = g.ok || 0, tot = HEALTH.checked || 0;
@@ -605,6 +592,7 @@
     state.cat = 'all';
     state.sub = '';
     state.q = '';
+    state.tags = [];   // 否则从分类页点过标签再进收藏，列表会被悄悄过滤
     $('#q').value = '';
     $('#clearBtn').hidden = true;
     setMnav('fav');
@@ -655,7 +643,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261211b';
+  var DATA_VER = '20261211c';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -663,7 +651,7 @@
     clearTimeout(timer);
     timer = setTimeout(function () {
       state.q = $('#q').value;
-      if (state.q) { state.tags = []; addHis(state.q); }
+      if (state.q) { state.tags = []; }
       $('#clearBtn').hidden = !state.q;
       state.view = state.view === 'fav' ? 'all' : state.view;
       render(true);
@@ -757,7 +745,14 @@
       }, 180);
     });
     q.addEventListener('input', onSearch);
-    q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { q.value = ''; state.q = ''; render(true); } });
+    q.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { q.value = ''; state.q = ''; render(true); }
+      // 历史只在确认搜索时记：中途停顿留下的「网」「网盘」不该进历史
+      if (e.key === 'Enter' && state.q.trim()) { addHis(state.q.trim()); renderHis(); }
+    });
+    q.addEventListener('blur', function () {
+      if (state.q.trim()) { addHis(state.q.trim()); renderHis(); }
+    });
     document.addEventListener('keydown', function (e) {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); q.focus(); }
     });
@@ -800,7 +795,6 @@
       HEALTH = res[2] || null;
       TOPICS = (res[3] && res[3].items) || [];
       $('#upd').textContent = res[0].updated || '—';
-      buildIndex();
       var init = readHash();
       if (init && init.fav) { state.view = 'fav'; }
       else if (init && init.newer) { state.view = 'new'; state.cat = 'all'; }

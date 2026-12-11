@@ -4,7 +4,7 @@
    - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
    改版时只需改 VERSION，激活阶段会清掉旧缓存。
 */
-var VERSION = '20261211b'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
+var VERSION = '20261211c'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
 var CACHE = 'xuetong-' + VERSION + '-shell';
 var RUNTIME = 'xuetong-' + VERSION + '-runtime';
 var MAX_RUNTIME = 60;
@@ -64,8 +64,13 @@ self.addEventListener('fetch', function (e) {
   if (isHTML(req)) {
     e.respondWith(
       fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(RUNTIME).then(function (c) { c.put(req, copy); trimRuntime(); });
+        // 只缓存成功响应：404/5xx 一旦写进缓存，用户以后每次打开都是那张错误页
+        if (res.ok) {
+          var copy = res.clone();
+          e.waitUntil(caches.open(RUNTIME).then(function (c) {
+            return c.put(req, copy).then(trimRuntime);
+          }));
+        }
         return res;
       }).catch(function () {
         return caches.match(req).then(function (hit) {

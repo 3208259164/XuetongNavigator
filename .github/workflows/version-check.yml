@@ -1,0 +1,44 @@
+name: Version Check
+
+# 版本号必须三处一致：index.html 的 app.js?v=、app.js 的 DATA_VER、sw.js 的 VERSION。
+# 漏改一处，老访客的 Service Worker 就会继续端旧脚本（预缓存 URL 与实际请求对不上）。
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 三处版本号一致
+        run: |
+          set -e
+          A=$(grep -oE 'assets/app\.js\?v=[0-9a-zA-Z]+' index.html | head -1 | sed 's/.*=//')
+          B=$(grep -oE "DATA_VER = '[0-9a-zA-Z]+'" assets/app.js | head -1 | tr -d "'" | awk '{print $3}')
+          C=$(grep -oE "VERSION = '[0-9a-zA-Z]+'" sw.js | head -1 | tr -d "'" | awk '{print $3}')
+          echo "index.html=$A"
+          echo "app.js=$B"
+          echo "sw.js=$C"
+          if [ -z "$A" ] || [ -z "$B" ] || [ -z "$C" ]; then
+            echo "::error::有一处没取到版本号，检查写法是否被改动"
+            exit 1
+          fi
+          if [ "$A" != "$B" ] || [ "$B" != "$C" ]; then
+            echo "::error::版本号不一致：index=$A app=$B sw=$C。三处必须同时改。"
+            exit 1
+          fi
+          echo "版本号一致：$A"
+
+      - name: 数据文件里的版本号也要跟上
+        run: |
+          set -e
+          B=$(grep -oE "DATA_VER = '[0-9a-zA-Z]+'" assets/app.js | head -1 | tr -d "'" | awk '{print $3}')
+          # 预缓存清单里带版本串的资源，必须与 DATA_VER 同源
+          if grep -q "data/topics.json?v=' + VERSION" sw.js; then :; else
+            echo "::warning::sw.js 预缓存里没找到 topics.json，检查是否漏了"
+          fi
+          echo "OK ($B)"
