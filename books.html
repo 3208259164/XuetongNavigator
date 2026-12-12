@@ -83,7 +83,7 @@ html[data-theme="dark"] .bgo{color:#0e1116}
 <div class="bwrap">
   <div class="bhero">
     收录 <strong id="total">0</strong> 部马列经典著作。经典原著来自
-    <a href="https://marxism.forum/" target="_blank" rel="noopener">马列毛主义研习社</a>，点击直接阅读；
+    <a href="https://marxism.forum/" target="_blank" rel="noopener">马列毛主义研习社</a>，点击直接阅读；全集卷次为中文马克思主义文库文字版；
     「网盘文库」是蓝奏云上整档分享的资料，点开条目可看目录，再按路径到网盘下载。
   </div>
 
@@ -126,6 +126,8 @@ html[data-theme="dark"] .bgo{color:#0e1116}
 
   function render(){
     var arr=list();
+    var MIR=String(D.mirror||'https://marxists.org.cn.incn.me');
+    arr.forEach(function(b){var u=String(b.url||'');if(u.charAt(0)==='/')b.url=MIR+u;});
     $('#cnt').textContent=arr.length+' 部';
     if(!arr.length){$('#list').innerHTML='<div class="bempty">没有匹配的书目</div>';return}
     $('#list').innerHTML=arr.map(function(b,i){
