@@ -67,6 +67,7 @@ TMPL = '''<!DOCTYPE html>
 
   {dead_html}
   <a class="cta" href="{url}" target="_blank" rel="noopener nofollow">访问 {name} &#8599;</a>
+{alt_html}
 
   <div class="desc">{desc_full}</div>{long_html}
 
@@ -93,7 +94,7 @@ TMPL = '''<!DOCTYPE html>
       </div>
     </details>
   </div>
-{alt_html}
+
   <h2>同类站点</h2>
   <div class="rel">{related}</div>
 
