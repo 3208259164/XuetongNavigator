@@ -1,13 +1,13 @@
-name: Rebuild Detail Pages
+name: Rebuild Static Pages
 
-# 详情页样式外链化：把 s/*.html 里那段「每页完全相同」的 <style>（5828 字节）
-# 换成 <link rel="stylesheet" href="../assets/detail.css">。
+# 数据改动后，把「由数据决定的页面」重新生成一遍，避免数据与页面打架。
+# 覆盖：
+#   1. s/*.html 里那段每页相同的 <style>（5828B）→ 外链 assets/detail.css
+#   2. s/*.html 里仍是平台营销模板的描述 → 同步成 data/links.json 的新描述
+#   3. c/*.html 分类页、index.html 的静态卡片段与「全部分类」区块、sitemap.xml
 #
-# 为什么要 CI 做而不是本地跑：s/ 下有 1600+ 个已提交的 HTML，逐页改完要提交
-# 1600+ 个 blob，走 API 太慢且容易中途失败。放在 Actions 里一次 commit 更稳。
-#
-# 模板与生成器已在同一次提交里改好（tools/_ref_detail.html 去掉 style 块、
-# rebuild_static.py 的 detail_css() 改为返回 link），此后新生成的页面天然是外链。
+# 为什么放在 Actions 里：s/ 下有 1600+ 个已提交的 HTML，逐页改完要提交 1600+ 个
+# blob，走 API 太慢且容易中途失败。CI 里一次 commit 更稳。
 
 on:
   workflow_dispatch:
@@ -27,7 +27,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: 替换详情页内嵌样式
+      - name: 1. 详情页内嵌样式改为外链
         run: |
           python3 - <<'PY'
           import glob, re
@@ -50,17 +50,36 @@ jobs:
           print(f'详情页 {total} 个，含共用样式 {hit} 个，已改写 {changed} 个')
           PY
 
-      - name: 校验
+      - name: 2. 详情页描述同步数据
+        run: python3 tools/sync_detail_desc.py
+
+      - name: 3. 重建数据驱动的页面
+        run: |
+          # 第一次按数据重建（有差异时脚本会 exit 1，这里是预期行为）
+          python3 tools/rebuild_static.py || echo "已按数据重建，继续校验"
+          # 第二次只检查，此时应该零差异；仍有差异说明是真问题
+          python3 tools/rebuild_static.py --check
+
+      - name: 4. 校验
         run: |
           python3 - <<'PY'
-          import glob
+          import glob, re
           left = [f for f in glob.glob('s/*.html') if '.wrap{max-width:680px' in open(f, encoding='utf-8').read()]
           print('仍内嵌共用样式的页面:', len(left))
-          if left[:5]:
-              print('示例:', left[:5])
           if left:
-              raise SystemExit(1)
-          print('全部完成')
+              print('示例:', left[:5]); raise SystemExit(1)
+
+          MARK = re.compile(r'夸克网盘是夸克推出|百度网盘为您提供|阿里云盘是阿里巴巴')
+          bad = []
+          for f in glob.glob('s/*.html'):
+              s = open(f, encoding='utf-8').read()
+              m = re.search(r'<div class="desc">(.*?)</div>', s, re.S)
+              if m and MARK.search(m.group(1)):
+                  bad.append(f)
+          print('仍含平台营销模板的详情页:', len(bad))
+          if bad:
+              print('示例:', bad[:5]); raise SystemExit(1)
+          print('校验通过')
           PY
 
       - name: 提交
@@ -70,5 +89,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "没有变化，跳过"; exit 0; fi
-          git commit -m "perf: 详情页样式外链化（去掉每页 5.8KB 重复内嵌 style）[skip ci]"
+          git commit -m "chore: 按数据重建静态页（样式外链/描述同步/分类计数）[skip ci]"
           git push

@@ -157,6 +157,21 @@ def build_static(links, cats):
     return ''.join(parts)
 
 
+# ── 2b. 首页「全部分类」区块（seo-cats）
+# 这块是给搜索引擎和禁用 JS 的访问者看的静态链接区，早先是手写死在 index.html 里的，
+# 结果数据一直涨、它一直不动（曾经 22 个分类全错，合计 1079 vs 实际 1665）。
+# 现在改为每次重建时按数据重写。
+def build_seo_cats(links, cats):
+    cnt = {}
+    for x in links:
+        cnt[x['cat']] = cnt.get(x['cat'], 0) + 1
+    row = ''.join('<a href="c/%s.html">%s<i>%d</i></a>'
+                  % (cat_slug(c['name']), esc(c['name']), cnt.get(c['name'], 0))
+                  for c in cats)
+    return ('<nav class="seo-cats" aria-label="全部分类"><div class="seo-t">全部分类</div>'
+            '<div class="seo-row">' + row + '</div></nav>')
+
+
 # ── 3. sitemap
 def build_sitemap(links, cats):
     p = os.path.join(ROOT, 'sitemap.xml')
@@ -305,11 +320,26 @@ def main():
         problems.append('index.html 里找不到 STATIC 段标记')
     else:
         want = build_static(links, cats)
+        changed = False
         if s[i + len('<!--STATIC_START-->'):j] != want:
             problems.append('首页静态段与数据不一致（数据 %d 条 / %d 分类）' % (len(links), len(cats)))
             if not check:
                 s = s[:i + len('<!--STATIC_START-->')] + want + s[j:]
-                open(p, 'w', encoding='utf-8', newline='').write(s)
+                changed = True
+
+        # 「全部分类」静态区块（seo-cats）：必须与上面的分类页计数同源
+        want_cats = build_seo_cats(links, cats)
+        m = re.search(r'<nav class="seo-cats".*?</nav>', s, re.S)
+        if not m:
+            problems.append('index.html 里找不到 seo-cats 区块')
+        elif m.group(0) != want_cats:
+            problems.append('首页「全部分类」区块与数据不一致')
+            if not check:
+                s = s[:m.start()] + want_cats + s[m.end():]
+                changed = True
+
+        if changed:
+            open(p, 'w', encoding='utf-8', newline='').write(s)
 
     # sitemap
     p = os.path.join(ROOT, 'sitemap.xml')
