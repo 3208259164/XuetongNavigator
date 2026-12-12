@@ -1,6 +1,6 @@
 {
- "count": 1658,
- "updated": "2026-12-11",
+ "count": 1665,
+ "updated": "2026-12-12",
  "cats": [
   "推荐",
   "马列经典",
@@ -35449,6 +35449,160 @@
     "免费",
     "英文",
     "需代理"
+   ]
+  },
+  {
+   "id": "l1659",
+   "name": "Open Notebook",
+   "url": "https://github.com/lfnovo/open-notebook",
+   "desc": "开源版 NotebookLM，导入文档与音视频后问答并生成播客，需 Docker 自建",
+   "cat": "AI 工具",
+   "sub": "AI 助手",
+   "icon": "icons/l1659.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 76,
+   "py": "opennotebook",
+   "pyi": "on",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1660",
+   "name": "Khoj",
+   "url": "https://github.com/khoj-ai/khoj",
+   "desc": "把笔记与文档整理成可问答的第二大脑，有在线版也可自建",
+   "cat": "AI 工具",
+   "sub": "AI 助手",
+   "icon": "icons/l1660.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 74,
+   "py": "khoj",
+   "pyi": "k",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1661",
+   "name": "Kotaemon",
+   "url": "https://github.com/Cinnamon/kotaemon",
+   "desc": "文档问答工具，回答标注原文出处，界面朴素，需自行部署",
+   "cat": "AI 工具",
+   "sub": "AI 助手",
+   "icon": "icons/l1661.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 72,
+   "py": "kotaemon",
+   "pyi": "k",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1662",
+   "name": "SurfSense",
+   "url": "https://github.com/MODSetter/SurfSense",
+   "desc": "自托管研究助手，把多来源资料汇进同一处检索与问答",
+   "cat": "AI 工具",
+   "sub": "AI 助手",
+   "icon": "icons/l1662.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 70,
+   "py": "surfsense",
+   "pyi": "s",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1663",
+   "name": "RAGFlow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "desc": "开源 RAG 引擎，擅长复杂 PDF 与表格解析，需 Docker 与足够内存",
+   "cat": "编程开发",
+   "sub": "开发工具",
+   "icon": "icons/l1663.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 76,
+   "py": "ragflow",
+   "pyi": "r",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1664",
+   "name": "PaperQA",
+   "url": "https://github.com/Future-House/paper-qa",
+   "desc": "论文问答工具，每句回答都要给原文段落作依据，适合写综述",
+   "cat": "学术科研",
+   "sub": "学术工具",
+   "icon": "icons/l1664.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 74,
+   "py": "paperqa",
+   "pyi": "p",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
+   ]
+  },
+  {
+   "id": "l1665",
+   "name": "GPT Researcher",
+   "url": "https://github.com/assafelovic/gpt-researcher",
+   "desc": "给定题目后自动多站检索，最后生成一份带出处的调研报告",
+   "cat": "学术科研",
+   "sub": "学术工具",
+   "icon": "icons/l1665.png",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 72,
+   "py": "gptresearcher",
+   "pyi": "g",
+   "tags": [
+    "免费",
+    "开源",
+    "英文"
    ]
   }
  ]

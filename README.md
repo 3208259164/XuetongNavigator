@@ -9,8 +9,8 @@
 
 ## 特点
 
-- 1658 条资源、23 个一级分类、244 个子分类
-- 每条资源一个详情页（1658 个），另有 545 个工具与专题详情页
+- 1665 条资源、23 个一级分类、244 个子分类
+- 每条资源一个详情页（1665 个），另有 545 个工具与专题详情页
 - 22 篇隐私指南，译自 PrivacyTools.io（原文 CC0）
 - 每日自动巡检，两次确认 404 才判定失效；被拦截与未连通单独标注
 - 搜索支持中文、拼音全拼、首字母、网址匹配
@@ -83,9 +83,9 @@ python3 -m http.server 8099
 | 2 | 马列经典 | 95 | 19 |
 | 3 | 图书馆与文献 | 90 | 75 |
 | 4 | 安全与开源 | 85 | 177 |
-| 5 | AI 工具 | 84 | 47 |
-| 6 | 学术科研 | 83 | 31 |
-| 7 | 编程开发 | 82 | 42 |
+| 5 | AI 工具 | 84 | 51 |
+| 6 | 学术科研 | 83 | 33 |
+| 7 | 编程开发 | 82 | 43 |
 | 8 | 资源搜索 | 80 | 51 |
 | 9 | 网盘资源 | 78 | 96 |
 | 10 | 在线工具 | 75 | 303 |
@@ -111,8 +111,8 @@ python3 -m http.server 8099
 
 ```json
 {
-  "count": 1658,
-  "updated": "2026-12-11",
+  "count": 1665,
+  "updated": "2026-12-12",
   "cats": ["在线工具", "..."],
   "links": [
     {
@@ -165,3 +165,4 @@ python3 -m http.server 8099
 - 2026-11-29 详情页加反馈面板与 about 页；详情页显示开源标识与巡检状态
 - 2026-11-30 数据清理：删 9 条重复与失效条目，修正 40 条子分类、23 条乱码描述；新增 tools/audit_quality.py 质量审计（重复 URL/名称、分类计数、乱码、图标、巡检异常），已接入每日巡检
 - 2026-12-11 新增 13 条资源（Squoosh、Ray.so、Carbon、ExplainShell、JustWatch、archive.today、Consensus、Elicit、Raindrop.io、Downdetector、Every Noise at Once、Music For Programming、Library Genesis）；子分类归一化，91 条归位，清掉采集站栏目名与两个空子类；详情页巡检提示改为可能打不开并给出原因
+- 2026-12-12 新增 7 条自托管 AI 研究工具（Open Notebook、Khoj、Kotaemon、SurfSense、RAGFlow、PaperQA、GPT Researcher），描述注明需要自行部署
