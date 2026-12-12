@@ -354,8 +354,8 @@
    "risk": [],
    "status": "ok",
    "weight": 86,
-   "py": "",
-   "pyi": "",
+   "py": "frommarxtomao",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -447,7 +447,7 @@
    "id": "l0434",
    "name": "毛选集 全五卷（电子书+有声听书） 夸克",
    "url": "https://pan.quark.cn/s/1465f44154f7",
-   "desc": "毛泽东选集全五卷，含电子书与有声听书两种形式。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "马列经典",
    "sub": "电子书",
    "icon": "icons/l0434.png",
@@ -479,8 +479,8 @@
    "risk": [],
    "status": "ok",
    "weight": 89,
-   "py": "",
-   "pyi": "",
+   "py": "zlibrary",
+   "pyi": "Z",
    "tags": [
     "中文",
     "免费"
@@ -541,8 +541,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "502book",
+   "pyi": "5",
    "tags": [
     "中文",
     "免费"
@@ -584,8 +584,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "audiobookbay",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -625,8 +625,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "moreread",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -646,8 +646,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "nmod",
+   "pyi": "N",
    "tags": [
     "中文",
     "免费"
@@ -657,7 +657,7 @@
    "id": "l0432",
    "name": "Olib开源图书（Win+安卓，Zlib无限下载器） 夸克",
    "url": "https://pan.quark.cn/s/23da72b910d3",
-   "desc": "Olib 开源图书工具，提供 Windows 与安卓客户端，可用于 Z-Library 电子书下载。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "图书馆与文献",
    "sub": "电子书",
    "icon": "icons/l0432.png",
@@ -690,8 +690,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "openslum",
+   "pyi": "O",
    "tags": [
     "中文",
     "免费"
@@ -733,8 +733,8 @@
    ],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "sobooks",
+   "pyi": "S",
    "tags": [
     "免费"
    ]
@@ -743,7 +743,7 @@
    "id": "l0431",
    "name": "Z-Library 客户端 夸克",
    "url": "https://pan.quark.cn/s/883b0d8d883b",
-   "desc": "Z-Library 客户端安装包，用于访问该电子书库。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "图书馆与文献",
    "sub": "电子书",
    "icon": "icons/l0431.png",
@@ -1369,7 +1369,7 @@
    "id": "l0437",
    "name": "百家讲坛最全合集 夸克",
    "url": "https://pan.quark.cn/s/391624bbfb58",
-   "desc": "《百家讲坛》节目合集，涵盖多位主讲人的系列讲座。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "图书馆与文献",
    "sub": "电子书",
    "icon": "icons/l0437.png",
@@ -1682,7 +1682,7 @@
    "id": "l0435",
    "name": "邵鑫精读四大名著系列 百度",
    "url": "https://pan.baidu.com/s/1R-ZRwuL7QXonb1KyiDWzqw?pwd=abh2",
-   "desc": "邵鑫精读四大名著的讲解系列。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "图书馆与文献",
    "sub": "电子书",
    "icon": "icons/l0435.png",
@@ -1724,7 +1724,7 @@
    "id": "l0436",
    "name": "金瓶梅书籍合集及品评 夸克",
    "url": "https://pan.quark.cn/s/a72c5df7c039",
-   "desc": "《金瓶梅》相关书籍与评点文章合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "图书馆与文献",
    "sub": "电子书",
    "icon": "icons/l0436.png",
@@ -1883,8 +1883,8 @@
    "risk": [],
    "status": "ok",
    "weight": 76,
-   "py": "",
-   "pyi": "",
+   "py": "wormhole",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -1904,8 +1904,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "gofile",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -1950,8 +1950,8 @@
     "需代理",
     "需登录"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "chatgpt",
+   "pyi": "C"
   },
   {
    "id": "l1016",
@@ -1972,8 +1972,8 @@
     "需代理",
     "需登录"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "claude",
+   "pyi": "C"
   },
   {
    "id": "l1039",
@@ -1994,8 +1994,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "codeium",
+   "pyi": "C"
   },
   {
    "id": "l1029",
@@ -2016,8 +2016,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "comfyui",
+   "pyi": "C"
   },
   {
    "id": "l1036",
@@ -2038,8 +2038,8 @@
     "需付费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "cursor",
+   "pyi": "C"
   },
   {
    "id": "l1018",
@@ -2059,8 +2059,8 @@
     "AI",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "deepseek",
+   "pyi": "D"
   },
   {
    "id": "l1048",
@@ -2081,8 +2081,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "elevenlabs",
+   "pyi": "E"
   },
   {
    "id": "l1017",
@@ -2103,8 +2103,8 @@
     "需代理",
     "需登录"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "gemini",
+   "pyi": "G"
   },
   {
    "id": "l1037",
@@ -2126,8 +2126,8 @@
     "需付费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "githubcopilot",
+   "pyi": "G"
   },
   {
    "id": "l1023",
@@ -2148,8 +2148,8 @@
     "需代理",
     "需登录"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "grok",
+   "pyi": "G"
   },
   {
    "id": "l1044",
@@ -2170,8 +2170,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "huggingface",
+   "pyi": "H"
   },
   {
    "id": "l1019",
@@ -2192,8 +2192,8 @@
     "中文",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "kimi",
+   "pyi": "K"
   },
   {
    "id": "l1030",
@@ -2213,8 +2213,8 @@
     "AI",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "liblibai",
+   "pyi": "L"
   },
   {
    "id": "l1025",
@@ -2235,8 +2235,8 @@
     "需付费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "midjourney",
+   "pyi": "M"
   },
   {
    "id": "l1024",
@@ -2258,8 +2258,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "mistrallechat",
+   "pyi": "M"
   },
   {
    "id": "l1045",
@@ -2303,8 +2303,8 @@
     "需付费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "openaiplatform",
+   "pyi": "O"
   },
   {
    "id": "l1040",
@@ -2325,8 +2325,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "perplexity",
+   "pyi": "P"
   },
   {
    "id": "l1042",
@@ -2347,8 +2347,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "phind",
+   "pyi": "P"
   },
   {
    "id": "l1033",
@@ -2369,8 +2369,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "pika",
+   "pyi": "P"
   },
   {
    "id": "l1032",
@@ -2391,8 +2391,8 @@
     "需付费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "runway",
+   "pyi": "R"
   },
   {
    "id": "l1028",
@@ -2413,8 +2413,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "stablediffusion",
+   "pyi": "S"
   },
   {
    "id": "l1047",
@@ -2435,8 +2435,8 @@
     "免费",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "suno",
+   "pyi": "S"
   },
   {
    "id": "l1038",
@@ -2456,8 +2456,8 @@
     "AI",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "trae",
+   "pyi": "T"
   },
   {
    "id": "l1035",
@@ -2478,8 +2478,8 @@
     "中文",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "vidu",
+   "pyi": "V"
   },
   {
    "id": "l1026",
@@ -2733,8 +2733,8 @@
     "英文",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "arxiv",
+   "pyi": "A"
   },
   {
    "id": "l1064",
@@ -2754,8 +2754,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "connectedpapers",
+   "pyi": "C"
   },
   {
    "id": "l1053",
@@ -2775,8 +2775,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "core",
+   "pyi": "C"
   },
   {
    "id": "l1052",
@@ -2797,8 +2797,8 @@
     "开源",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "doaj",
+   "pyi": "D"
   },
   {
    "id": "l1065",
@@ -2818,8 +2818,8 @@
     "中文",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "letpub",
+   "pyi": "L"
   },
   {
    "id": "l1061",
@@ -2839,8 +2839,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "orcid",
+   "pyi": "O"
   },
   {
    "id": "l1063",
@@ -2860,8 +2860,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "overleaf",
+   "pyi": "O"
   },
   {
    "id": "l1050",
@@ -2881,8 +2881,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "pubmed",
+   "pyi": "P"
   },
   {
    "id": "l1060",
@@ -2903,8 +2903,8 @@
     "英文",
     "需登录"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "researchgate",
+   "pyi": "R"
   },
   {
    "id": "l1051",
@@ -2925,8 +2925,8 @@
     "英文",
     "AI"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "semanticscholar",
+   "pyi": "S"
   },
   {
    "id": "l1062",
@@ -2946,8 +2946,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "zotero",
+   "pyi": "Z"
   },
   {
    "id": "l1056",
@@ -3110,8 +3110,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "caniuse",
+   "pyi": "C"
   },
   {
    "id": "l1072",
@@ -3131,8 +3131,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "codepen",
+   "pyi": "C"
   },
   {
    "id": "l1079",
@@ -3152,8 +3152,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "codesandbox",
+   "pyi": "C"
   },
   {
    "id": "l1077",
@@ -3174,8 +3174,8 @@
     "开源",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "devdocs",
+   "pyi": "D"
   },
   {
    "id": "l1076",
@@ -3196,8 +3196,8 @@
     "英文",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "dockerhub",
+   "pyi": "D"
   },
   {
    "id": "l1069",
@@ -3281,8 +3281,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "mdnwebdocs",
+   "pyi": "M"
   },
   {
    "id": "l1074",
@@ -3303,8 +3303,8 @@
     "开源",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "npm",
+   "pyi": "N"
   },
   {
    "id": "l1075",
@@ -3325,8 +3325,8 @@
     "开源",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "pypi",
+   "pyi": "P"
   },
   {
    "id": "l1080",
@@ -3346,8 +3346,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "roadmapsh",
+   "pyi": "R"
   },
   {
    "id": "l1068",
@@ -3367,8 +3367,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "stackoverflow",
+   "pyi": "S"
   },
   {
    "id": "l1078",
@@ -3388,8 +3388,8 @@
     "免费",
     "英文"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "stackblitz",
+   "pyi": "S"
   },
   {
    "id": "l1081",
@@ -3409,8 +3409,8 @@
     "中文",
     "免费"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "w3school",
+   "pyi": "W"
   },
   {
    "id": "l1082",
@@ -3508,8 +3508,8 @@
    "risk": [],
    "status": "ok",
    "weight": 77,
-   "py": "",
-   "pyi": "",
+   "py": "github",
+   "pyi": "G",
    "tags": [
     "免费",
     "开源",
@@ -3553,8 +3553,8 @@
    ],
    "status": "ok",
    "weight": 80,
-   "py": "",
-   "pyi": "",
+   "py": "anybt",
+   "pyi": "A",
    "tags": [
     "免费"
    ]
@@ -3575,8 +3575,8 @@
    ],
    "status": "ok",
    "weight": 80,
-   "py": "",
-   "pyi": "",
+   "py": "bt1027",
+   "pyi": "B",
    "tags": [
     "中文",
     "免费"
@@ -3596,8 +3596,8 @@
    "risk": [],
    "status": "ok",
    "weight": 80,
-   "py": "",
-   "pyi": "",
+   "py": "learnanything",
+   "pyi": "L",
    "tags": [
     "免费",
     "开源"
@@ -3617,8 +3617,8 @@
    "risk": [],
    "status": "ok",
    "weight": 80,
-   "py": "",
-   "pyi": "",
+   "py": "luxirtysearch",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -4122,8 +4122,8 @@
    "risk": [],
    "status": "ok",
    "weight": 71,
-   "py": "",
-   "pyi": "",
+   "py": "panhub",
+   "pyi": "P",
    "tags": [
     "开源"
    ]
@@ -4299,7 +4299,7 @@
    "id": "l0417",
    "name": "0-10岁幼儿英语启蒙动画片",
    "url": "https://pan.quark.cn/s/80ba9cc74393",
-   "desc": "面向 0-10 岁幼儿的英语启蒙动画合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0417.png",
@@ -4319,7 +4319,7 @@
    "id": "l0409",
    "name": "100部+经典老电影修复版合集",
    "url": "https://pan.baidu.com/s/12pCaZOjaH0OCgMGQZK2Y_Q?pwd=yfy4",
-   "desc": "收录 100 余部经典老电影的修复版本。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0409.png",
@@ -4342,7 +4342,7 @@
    "id": "l0405",
    "name": "30+热门经典漫画合集·火影·海贼等",
    "url": "https://pan.baidu.com/s/112RulnZbcRWfFpVHdYYIQg?pwd=y9fj",
-   "desc": "收录 30 余部热门经典漫画，含《火影忍者》《海贼王》等。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0405.png",
@@ -4363,7 +4363,7 @@
    "id": "l0414",
    "name": "37门外语小语种零基础学习",
    "url": "https://pan.quark.cn/s/41379b1b1b5e",
-   "desc": "37 门外语的小语种零基础学习资料。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0414.png",
@@ -4383,7 +4383,7 @@
    "id": "l0427",
    "name": "4K·8K·超清·壁纸合集29G",
    "url": "https://pan.baidu.com/s/1gZ0fcLh_6bjZhaSpRZs7Lg?pwd=qwrg",
-   "desc": "4K／8K 超高清壁纸合集，约 29GB。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0427.png",
@@ -4404,7 +4404,7 @@
    "id": "l0410",
    "name": "60部最适合学习英语电影(中英字幕)",
    "url": "https://pan.baidu.com/s/1I9r-dLQT65BUNq7678vjDg?pwd=y7av",
-   "desc": "60 部适合英语学习的电影，配中英字幕。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0410.png",
@@ -4427,7 +4427,7 @@
    "id": "l0421",
    "name": "700本世界名著英汉双语版",
    "url": "https://pan.baidu.com/s/1-amgfJJ8NBjrFh9tIESb4A?pwd=gejs",
-   "desc": "700 本世界名著的英汉双语版本。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0421.png",
@@ -4448,7 +4448,7 @@
    "id": "l0425",
    "name": "890+部经典传统相声合集",
    "url": "https://pan.baidu.com/s/1fDfnt2oKXTjMTvC1MVUIwA?pwd=62th",
-   "desc": "收录 890 余部经典传统相声音频。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0425.png",
@@ -4492,7 +4492,7 @@
    "id": "l0415",
    "name": "B站高质量付费课合集 (全) 夸克",
    "url": "https://pan.quark.cn/s/631e479acd90",
-   "desc": "哔哩哔哩平台的付费课程合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0415.png",
@@ -4548,8 +4548,8 @@
    ],
    "status": "ok",
    "weight": 78,
-   "py": "",
-   "pyi": "",
+   "py": "ggpan",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -4638,8 +4638,8 @@
    ],
    "status": "ok",
    "weight": 78,
-   "py": "",
-   "pyi": "",
+   "py": "showpaw",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -4693,7 +4693,7 @@
    "id": "l0404",
    "name": "Zlibrary·安娜·千万书库·APP下载",
    "url": "https://pan.quark.cn/s/e9fae4259281",
-   "desc": "Z-Library、安娜的档案等电子书库的客户端，含千万级书库入口。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0404.png",
@@ -4713,7 +4713,7 @@
    "id": "l0407",
    "name": "人生必看纪录片500+合集",
    "url": "https://pan.quark.cn/s/13429ba0f372",
-   "desc": "500 余部纪录片合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0407.png",
@@ -5072,7 +5072,7 @@
    "id": "l0418",
    "name": "当代人的齐民要术《高性价比人生指南》 夸克",
    "url": "https://pan.quark.cn/s/5fd2655aa81d",
-   "desc": "《高性价比人生指南》电子书。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0418.png",
@@ -5094,7 +5094,7 @@
    "id": "l0403",
    "name": "影视动漫漫画小说·安卓IOS·APP合集",
    "url": "https://pan.quark.cn/s/5cfe4c2dee1b",
-   "desc": "影视、动漫、漫画、小说类 App 合集，含安卓与 iOS 版本。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0403.png",
@@ -5116,7 +5116,7 @@
    "id": "l0426",
    "name": "戏曲·相声·评书音频合集",
    "url": "https://pan.baidu.com/s/1BpC_TfKnATVB2ZHIKxaI8w?pwd=rumj",
-   "desc": "戏曲、相声、评书类音频合集。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0426.png",
@@ -5160,7 +5160,7 @@
    "id": "l0416",
    "name": "抖音付费视频课合集 夸克",
    "url": "https://pan.quark.cn/s/735cc683215c",
-   "desc": "抖音平台的付费视频课程合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0416.png",
@@ -5249,7 +5249,7 @@
    "id": "l0406",
    "name": "植物单机·端游·Switch游戏&模拟器",
    "url": "https://pan.quark.cn/s/1e1e4f1bf254",
-   "desc": "《植物大战僵尸》等单机游戏、端游与 Switch 游戏，附模拟器。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0406.png",
@@ -5361,7 +5361,7 @@
    "id": "l0424",
    "name": "白噪音助眠视频直播合集",
    "url": "https://pan.baidu.com/s/153JM_haMBzUU8ePh9h21CA?pwd=kb59",
-   "desc": "白噪音与助眠类视频、直播素材合集。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0424.png",
@@ -5563,7 +5563,7 @@
    "id": "l0423",
    "name": "粤语老歌香港怀旧歌曲合集",
    "url": "https://pan.baidu.com/s/1ITdoHj4W-sfC9KEYYt13hg?pwd=p9ub",
-   "desc": "粤语老歌与香港怀旧金曲合集。百度网盘分享。",
+   "desc": "百度网盘为您提供文件的网络备份、同步和分享服务。空间大、速度快、安全稳固，支持教育网加速，支持手机端。注册使用百度网盘即可享受免费存储空间",
    "cat": "网盘资源",
    "sub": "热门网盘资源",
    "icon": "icons/l0423.png",
@@ -5874,8 +5874,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "123apps",
+   "pyi": "1",
    "tags": [
     "中文",
     "免费"
@@ -6002,8 +6002,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "aconvert",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -6024,8 +6024,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "airportal",
+   "pyi": "A",
    "tags": [
     "中文"
    ]
@@ -6044,8 +6044,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "aishort",
+   "pyi": "A",
    "tags": [
     "AI"
    ]
@@ -6125,8 +6125,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "all2all",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -6146,8 +6146,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "anishort",
+   "pyi": "A",
    "tags": [
     "中文"
    ]
@@ -6186,8 +6186,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "artplayertool",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -6207,8 +6207,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "audioconvert",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -6228,8 +6228,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "bgsub",
+   "pyi": "B",
    "tags": [
     "中文",
     "免费"
@@ -6249,8 +6249,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "bigjpg",
+   "pyi": "B",
    "tags": [
     "中文",
     "免费"
@@ -6291,8 +6291,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "cleverpdf",
+   "pyi": "C",
    "tags": [
     "免费"
    ]
@@ -6311,8 +6311,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "cobalt",
+   "pyi": "C",
    "tags": [
     "开源"
    ]
@@ -6373,8 +6373,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "convertfiles",
+   "pyi": "C",
    "tags": [
     "免费"
    ]
@@ -6393,8 +6393,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "convertio",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -6414,8 +6414,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "coverbox",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -6435,8 +6435,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "cpuzbenchmark",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -6478,8 +6478,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "datatool",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -6519,8 +6519,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "deviceshots",
+   "pyi": "D",
    "tags": [
     "免费"
    ]
@@ -6539,8 +6539,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "dimmyclub",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -6560,8 +6560,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "drawio",
+   "pyi": "D",
    "tags": [
     "免费"
    ]
@@ -6580,8 +6580,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "ezgif",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -6603,8 +6603,8 @@
    ],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "facebookdesign",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -6624,8 +6624,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "fileunzip",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -6665,8 +6665,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "fixmyphoto",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -6707,8 +6707,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "flowpick",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -6728,8 +6728,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "framegrab",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -6791,8 +6791,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "greenvideo",
+   "pyi": "G",
    "tags": [
     "免费"
    ]
@@ -6831,8 +6831,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "iloveimg",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -6853,8 +6853,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "ilovepdf",
+   "pyi": "I",
    "tags": [
     "免费"
    ]
@@ -6873,8 +6873,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "imageextractor",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -6894,8 +6894,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "imagetools",
+   "pyi": "I",
    "tags": [
     "免费"
    ]
@@ -6914,8 +6914,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "imsdn",
+   "pyi": "I",
    "tags": [
     "中文"
    ]
@@ -6996,8 +6996,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "landrop",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -7017,8 +7017,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "laper",
+   "pyi": "L",
    "tags": [
     "中文"
    ]
@@ -7057,8 +7057,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "lookscanned",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -7078,8 +7078,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "loomy",
+   "pyi": "L",
    "tags": [
     "中文",
     "AI"
@@ -7099,8 +7099,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "mdnice",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -7120,8 +7120,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "mockuphone",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -7140,8 +7140,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "mockupnest",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -7160,8 +7160,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "mockupphotos",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -7180,8 +7180,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "nextbconvert",
+   "pyi": "N",
    "tags": [
     "中文",
     "免费"
@@ -7201,8 +7201,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "notebookcheck",
+   "pyi": "N",
    "tags": [
     "中文",
     "免费"
@@ -7263,8 +7263,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pdfcandy",
+   "pyi": "P",
    "tags": [
     "免费"
    ]
@@ -7283,8 +7283,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pdfeagle",
+   "pyi": "P",
    "tags": [
     "免费"
    ]
@@ -7303,8 +7303,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pdfio",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -7325,8 +7325,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pdf24tools",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -7346,8 +7346,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pdf2go",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -7409,8 +7409,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "picdone",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -7430,8 +7430,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pixpix",
+   "pyi": "P",
    "tags": [
     "中文"
    ]
@@ -7450,8 +7450,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "pnghero",
+   "pyi": "P",
    "tags": [
     "免费"
    ]
@@ -7491,8 +7491,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "readify",
+   "pyi": "R",
    "tags": [
     "中文"
    ]
@@ -7512,8 +7512,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "removebg",
+   "pyi": "R",
    "tags": [
     "中文",
     "免费"
@@ -7534,8 +7534,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "saucenao",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -7576,8 +7576,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "siliconcat",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -7599,8 +7599,8 @@
    ],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "smms",
+   "pyi": "S",
    "tags": [
     "免费"
    ]
@@ -7619,8 +7619,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "smallpdf",
+   "pyi": "S",
    "tags": [
     "免费"
    ]
@@ -7660,8 +7660,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "snapany",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -7681,8 +7681,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "speedai",
+   "pyi": "S",
    "tags": [
     "中文"
    ]
@@ -7722,8 +7722,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "tempmail",
+   "pyi": "T",
    "tags": [
     "免费"
    ]
@@ -7742,8 +7742,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "tempmail100",
+   "pyi": "T",
    "tags": [
     "免费"
    ]
@@ -7762,8 +7762,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "texttologo",
+   "pyi": "T",
    "tags": [
     "免费",
     "开源"
@@ -7783,8 +7783,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "textsharing",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7806,8 +7806,8 @@
    ],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "tgvideodown",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7827,8 +7827,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "thiings",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7848,8 +7848,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "tinypng",
+   "pyi": "T",
    "tags": [
     "中文"
    ]
@@ -7889,8 +7889,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "topcpu",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7913,8 +7913,8 @@
    ],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "tracemoe",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7956,8 +7956,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "twitterxdownload",
+   "pyi": "T",
    "tags": [
     "免费",
     "需代理"
@@ -7977,8 +7977,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "txt2eb",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -7998,8 +7998,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "txt2epub",
+   "pyi": "T",
    "tags": [
     "中文"
    ]
@@ -8018,8 +8018,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "updream",
+   "pyi": "U",
    "tags": [
     "中文"
    ]
@@ -8058,8 +8058,8 @@
    "risk": [],
    "status": "ok",
    "weight": 75,
-   "py": "",
-   "pyi": "",
+   "py": "zoomearth",
+   "pyi": "Z",
    "tags": [
     "中文",
     "免费"
@@ -10067,7 +10067,7 @@
    "id": "l0489",
    "name": "37门小语种全套自学精品资料 夸克",
    "url": "https://pan.quark.cn/s/8c5a78763c5f",
-   "desc": "37 门小语种的全套自学资料。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0489.png",
@@ -10099,8 +10099,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "50language",
+   "pyi": "5",
    "tags": [
     "中文",
     "免费"
@@ -10110,7 +10110,7 @@
    "id": "l0486",
    "name": "AI大模型应用+行业报告合集 夸克",
    "url": "https://pan.quark.cn/s/a12bc7ad017e",
-   "desc": "AI 大模型应用案例与行业研究报告合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0486.png",
@@ -10133,7 +10133,7 @@
    "id": "l0485",
    "name": "ChinaTextbook 电子教材合集 夸克",
    "url": "https://pan.quark.cn/s/4bef0d13d8d0",
-   "desc": "ChinaTextbook 项目的电子教材合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0485.png",
@@ -10165,8 +10165,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "coursera",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -10186,8 +10186,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "edx",
+   "pyi": "E",
    "tags": [
     "免费"
    ]
@@ -10206,8 +10206,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "englishereader",
+   "pyi": "E",
    "tags": [
     "免费"
    ]
@@ -10226,8 +10226,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "excelhome",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -10247,8 +10247,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "justlaws",
+   "pyi": "J",
    "tags": [
     "中文"
    ]
@@ -10257,7 +10257,7 @@
    "id": "l0487",
    "name": "keep运动健身教程合集 夸克",
    "url": "https://pan.quark.cn/s/0eb3a159acf6",
-   "desc": "Keep 平台的运动健身教程合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0487.png",
@@ -10310,8 +10310,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "magazinelib",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -10330,8 +10330,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "musclewiki",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -10351,8 +10351,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "nounplus",
+   "pyi": "N",
    "tags": [
     "免费"
    ]
@@ -10371,8 +10371,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "oalib",
+   "pyi": "O",
    "tags": [
     "免费"
    ]
@@ -10391,8 +10391,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "oeasy",
+   "pyi": "O",
    "tags": [
     "中文",
     "免费"
@@ -10454,8 +10454,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "typelit",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -10516,8 +10516,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "youzack",
+   "pyi": "Y",
    "tags": [
     "中文",
     "免费"
@@ -10936,7 +10936,7 @@
    "id": "l0399",
    "name": "夸百迅网盘扩容&不限速教程",
    "url": "https://pan.quark.cn/s/ed5e9ce64d54",
-   "desc": "夸克、百度、迅雷网盘的扩容与提速教程。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0399.png",
@@ -11263,7 +11263,7 @@
    "id": "l0490",
    "name": "编程开发付费课程合集大全 夸克",
    "url": "https://pan.quark.cn/s/3d1e853a5702",
-   "desc": "编程开发方向的付费课程合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0490.png",
@@ -11327,7 +11327,7 @@
    "id": "l0488",
    "name": "股票投资/理财教程精选 夸克",
    "url": "https://pan.quark.cn/s/9027d01cdccb",
-   "desc": "股票投资与理财类教程精选。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "学习资料",
    "sub": "综合学习",
    "icon": "icons/l0488.png",
@@ -11483,8 +11483,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "ted",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -11504,8 +11504,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "wikihow",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -11607,8 +11607,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "100font",
+   "pyi": "1",
    "tags": [
     "免费"
    ]
@@ -11627,8 +11627,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "10wallpaper",
+   "pyi": "1",
    "tags": [
     "免费"
    ]
@@ -11709,8 +11709,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "adobecolor",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -11730,8 +11730,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "alphacoders",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -11751,8 +11751,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "appledesign",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -11792,8 +11792,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "brandlogos",
+   "pyi": "B",
    "tags": [
     "免费"
    ]
@@ -11854,8 +11854,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "colorhunt",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -11875,8 +11875,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "colordrop",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -11896,8 +11896,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "colorhexa",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -11917,8 +11917,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "coolors",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -11938,8 +11938,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "coverr",
+   "pyi": "C",
    "tags": [
     "免费"
    ]
@@ -11958,8 +11958,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "dafont",
+   "pyi": "D",
    "tags": [
     "免费"
    ]
@@ -11978,8 +11978,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "dashboardicons",
+   "pyi": "D",
    "tags": [
     "开源"
    ]
@@ -12019,8 +12019,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "emojiclick",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -12082,8 +12082,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "everyhexcodes",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -12103,8 +12103,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "flaticons",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -12124,8 +12124,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "foter",
+   "pyi": "F",
    "tags": [
     "免费"
    ]
@@ -12144,8 +12144,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "freebiebug",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -12165,8 +12165,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "freepik",
+   "pyi": "F",
    "tags": [
     "中文",
     "免费"
@@ -12186,8 +12186,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "giphy",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -12207,8 +12207,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "gradients",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -12250,8 +12250,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "healthicon",
+   "pyi": "H",
    "tags": [
     "中文",
     "免费"
@@ -12271,8 +12271,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "iconfinder",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -12292,8 +12292,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "iconify",
+   "pyi": "I",
    "tags": [
     "免费",
     "开源"
@@ -12313,8 +12313,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "icons8",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -12334,8 +12334,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "iconstore",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -12355,8 +12355,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "icooon",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -12376,8 +12376,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "ikonate",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -12397,8 +12397,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "librestock",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -12418,8 +12418,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "livewallpapers4free",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -12439,8 +12439,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "lobehubicons",
+   "pyi": "L",
    "tags": [
     "开源",
     "AI"
@@ -12460,8 +12460,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "lolcolors",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -12483,8 +12483,8 @@
    ],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "lookae",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -12504,8 +12504,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "mazwai",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -12525,8 +12525,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "mixkit",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -12545,8 +12545,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "mylivewallpaper",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -12568,8 +12568,8 @@
    ],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "officeplus",
+   "pyi": "O",
    "tags": [
     "中文",
     "免费"
@@ -12589,8 +12589,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "pexels",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -12610,8 +12610,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "phonewallpaper",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -12631,8 +12631,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "pixabay",
+   "pyi": "P",
    "tags": [
     "免费"
    ]
@@ -12651,8 +12651,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "pngimg",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -12672,8 +12672,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "pptfans",
+   "pyi": "P",
    "tags": [
     "中文",
     "需登录"
@@ -12755,8 +12755,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "pxhere",
+   "pyi": "P",
    "tags": [
     "免费"
    ]
@@ -12775,8 +12775,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "qingicon",
+   "pyi": "Q",
    "tags": [
     "中文",
     "免费"
@@ -12796,8 +12796,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "reshot",
+   "pyi": "R",
    "tags": [
     "免费"
    ]
@@ -12816,8 +12816,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "searchemoji",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -12880,8 +12880,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "svgsilh",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -12901,8 +12901,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "uigradients",
+   "pyi": "U",
    "tags": [
     "中文",
     "免费"
@@ -12922,8 +12922,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "undraw",
+   "pyi": "U",
    "tags": [
     "免费"
    ]
@@ -12943,8 +12943,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "unsplash",
+   "pyi": "U",
    "tags": [
     "免费"
    ]
@@ -12963,8 +12963,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "vecteezy",
+   "pyi": "V",
    "tags": [
     "免费"
    ]
@@ -12983,8 +12983,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "videezy",
+   "pyi": "V",
    "tags": [
     "中文",
     "免费"
@@ -13004,8 +13004,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "videvo",
+   "pyi": "V",
    "tags": [
     "中文",
     "免费"
@@ -13025,8 +13025,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallhaven",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13067,8 +13067,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpaperenginespace",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13088,8 +13088,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpaperfm",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13109,8 +13109,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpapercave",
+   "pyi": "W",
    "tags": [
     "免费"
    ]
@@ -13132,8 +13132,8 @@
    ],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpaperscraft",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13153,8 +13153,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpapershome",
+   "pyi": "W",
    "tags": [
     "免费"
    ]
@@ -13173,8 +13173,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallpaperwaifu",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13194,8 +13194,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallroom",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13216,8 +13216,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wallspic",
+   "pyi": "W",
    "tags": [
     "免费"
    ]
@@ -13236,8 +13236,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "worldvectorlogo",
+   "pyi": "W",
    "tags": [
     "免费"
    ]
@@ -13256,8 +13256,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "wsupercars",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费"
@@ -13277,8 +13277,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "yesicon",
+   "pyi": "Y",
    "tags": [
     "免费",
     "开源"
@@ -14006,8 +14006,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "cleanpng",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -14027,8 +14027,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "gifabyss",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -14048,8 +14048,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "soogif",
+   "pyi": "S",
    "tags": [
     "需登录"
    ]
@@ -14089,8 +14089,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "423down",
+   "pyi": "4",
    "tags": [
     "中文",
     "免费"
@@ -14100,7 +14100,7 @@
    "id": "l0483",
    "name": "Adobe 全家桶资源合集 夸克",
    "url": "https://pan.quark.cn/s/53a40ab26c61",
-   "desc": "Adobe 系列软件资源合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0483.png",
@@ -14175,8 +14175,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "crxdl",
+   "pyi": "C",
    "tags": [
     "免费"
    ]
@@ -14195,8 +14195,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "cxyhub",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -14216,8 +14216,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "digit77",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -14280,8 +14280,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "localization",
+   "pyi": "L",
    "tags": [
     "免费"
    ]
@@ -14344,8 +14344,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "openalternative",
+   "pyi": "O",
    "tags": [
     "开源"
    ]
@@ -14387,8 +14387,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "qiuquansblog",
+   "pyi": "Q",
    "tags": [
     "中文",
     "免费"
@@ -14398,7 +14398,7 @@
    "id": "l0478",
    "name": "TikTok安卓版 (全球版&亚洲版) 夸克",
    "url": "https://pan.quark.cn/s/c69fca05a0ab",
-   "desc": "TikTok 安卓客户端，含全球版与亚洲版。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0478.png",
@@ -14420,7 +14420,7 @@
    "id": "l0482",
    "name": "windows系统下载工具 夸克",
    "url": "https://pan.quark.cn/s/ecba859d914f",
-   "desc": "Windows 系统镜像下载工具合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0482.png",
@@ -14452,8 +14452,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "winnew",
+   "pyi": "W",
    "tags": [
     "中文",
     "免费",
@@ -14464,7 +14464,7 @@
    "id": "l0484",
    "name": "WPS Office 资源合集 夸克",
    "url": "https://pan.quark.cn/s/ec1847c17776",
-   "desc": "WPS Office 相关软件资源合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0484.png",
@@ -14497,8 +14497,8 @@
    "risk": [],
    "status": "ok",
    "weight": 65,
-   "py": "",
-   "pyi": "",
+   "py": "xclient",
+   "pyi": "X",
    "tags": [
     "中文",
     "免费"
@@ -14549,7 +14549,7 @@
    "id": "l0481",
    "name": "剪映全平台解锁版 (Win/Mac/安卓/iOS) 夸克",
    "url": "https://pan.quark.cn/s/7dc6f371fa22",
-   "desc": "剪映客户端，覆盖 Windows、macOS、安卓与 iOS 平台。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0481.png",
@@ -14571,7 +14571,7 @@
    "id": "l0475",
    "name": "吾爱破解精品软件合集 夸克",
    "url": "https://pan.quark.cn/s/84aa4d5d58a6",
-   "desc": "吾爱破解论坛整理的精品软件合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0475.png",
@@ -14594,7 +14594,7 @@
    "id": "l0477",
    "name": "哔哩哔哩大会员版 (去广告·解锁大会员·4K) 夸克",
    "url": "https://pan.quark.cn/s/4127a2c3e74e",
-   "desc": "哔哩哔哩第三方客户端，支持去广告与 4K 播放。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0477.png",
@@ -14616,7 +14616,7 @@
    "id": "l0479",
    "name": "喜马拉雅 (解锁VIP会员) 夸克",
    "url": "https://pan.quark.cn/s/1c121752964b",
-   "desc": "喜马拉雅音频客户端修改版。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0479.png",
@@ -14872,7 +14872,7 @@
    "id": "l0480",
    "name": "百度网盘 (纯净版·解锁会员) 夸克",
    "url": "https://pan.quark.cn/s/2c0197c6cc7a",
-   "desc": "百度网盘客户端纯净版。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0480.png",
@@ -14915,7 +14915,7 @@
    "id": "l0476",
    "name": "笔趣阁黑色版 夸克",
    "url": "https://pan.quark.cn/s/de6891198891",
-   "desc": "笔趣阁小说阅读客户端黑色主题版。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "软件应用",
    "sub": "手机/电脑软件",
    "icon": "icons/l0476.png",
@@ -15210,8 +15210,8 @@
     "开源",
     "需代理"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "greasyfork",
+   "pyi": "G"
   },
   {
    "id": "l1089",
@@ -15231,8 +15231,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "tampermonkey",
+   "pyi": "T"
   },
   {
    "id": "l1092",
@@ -15293,8 +15293,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "debian",
+   "pyi": "D"
   },
   {
    "id": "l1101",
@@ -15314,8 +15314,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "homebrew",
+   "pyi": "H"
   },
   {
    "id": "l1100",
@@ -15335,8 +15335,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "linuxmint",
+   "pyi": "L"
   },
   {
    "id": "l1094",
@@ -15377,8 +15377,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "rufus",
+   "pyi": "R"
   },
   {
    "id": "l1096",
@@ -15398,8 +15398,8 @@
     "免费",
     "开源"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "ventoy",
+   "pyi": "V"
   },
   {
    "id": "l1105",
@@ -15566,8 +15566,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "anyshort",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -15720,8 +15720,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "freeok",
+   "pyi": "F",
    "tags": [
     "免费"
    ]
@@ -15742,8 +15742,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "gying",
+   "pyi": "G",
    "tags": [
     "中文",
     "免费"
@@ -15765,8 +15765,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "hdmoli",
+   "pyi": "H",
    "tags": [
     "中文",
     "免费"
@@ -15808,8 +15808,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "iptvindex",
+   "pyi": "I",
    "tags": [
     "需代理"
    ]
@@ -15830,8 +15830,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "libvio",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -15853,8 +15853,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "movtor",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -15895,8 +15895,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "nettvlive",
+   "pyi": "N",
    "tags": [
     "中文",
     "免费"
@@ -15942,8 +15942,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "pomo4k",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -15965,8 +15965,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "ppnix",
+   "pyi": "P",
    "tags": [
     "需代理"
    ]
@@ -15985,8 +15985,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "quodb",
+   "pyi": "Q",
    "tags": [
     "中文",
     "免费"
@@ -16008,8 +16008,8 @@
    ],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "seedhub",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -16051,8 +16051,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "subhd",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -16073,8 +16073,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "tvgarden",
+   "pyi": "T",
    "tags": [
     "免费"
    ]
@@ -17712,8 +17712,8 @@
    ],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "acgrip",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -17735,8 +17735,8 @@
    ],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "acgnhub",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -17758,8 +17758,8 @@
    ],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "animegarden",
+   "pyi": "A",
    "tags": [
     "中文"
    ]
@@ -17826,8 +17826,8 @@
    ],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "dialoguemoe",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -17929,8 +17929,8 @@
    "risk": [],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "koxmoe",
+   "pyi": "K",
    "tags": [
     "免费"
    ]
@@ -17949,8 +17949,8 @@
    "risk": [],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "mangabz",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -17970,8 +17970,8 @@
    "risk": [],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "mutefun",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -17991,8 +17991,8 @@
    "risk": [],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "mycomic",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -18034,8 +18034,8 @@
    ],
    "status": "ok",
    "weight": 60,
-   "py": "",
-   "pyi": "",
+   "py": "tvtfun",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -18941,8 +18941,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "lalaai",
+   "pyi": "L",
    "tags": [
     "AI"
    ]
@@ -18961,8 +18961,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "lucida",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -19002,8 +19002,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "musicenc",
+   "pyi": "M",
    "tags": [
     "免费"
    ]
@@ -19022,8 +19022,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "myfreemp3",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -19064,8 +19064,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "saofm",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -19108,8 +19108,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "zvu4no",
+   "pyi": "Z",
    "tags": [
     "中文",
     "免费"
@@ -20054,8 +20054,8 @@
    "risk": [],
    "status": "ok",
    "weight": 10,
-   "py": "",
-   "pyi": "",
+   "py": "imyshare",
+   "pyi": "I",
    "tags": [
     "免费"
    ]
@@ -20115,8 +20115,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "byrutor",
+   "pyi": "B",
    "tags": [
     "免费"
    ]
@@ -20135,8 +20135,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "cartoongames",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -20156,8 +20156,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "classicjoygames",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -20179,8 +20179,8 @@
    ],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "crackedgames",
+   "pyi": "C",
    "tags": [
     "中文",
     "免费"
@@ -20201,8 +20201,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "crazygames",
+   "pyi": "C",
    "tags": [
     "免费"
    ]
@@ -20241,8 +20241,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "emu666",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -20252,7 +20252,7 @@
    "id": "l0459",
    "name": "FC/MD/SFC家用机游戏集 夸克",
    "url": "https://pan.quark.cn/s/e784c4bb4c29",
-   "desc": "FC、MD、SFC 等家用机平台的经典游戏合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0459.png",
@@ -20346,8 +20346,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "freegame",
+   "pyi": "F",
    "tags": [
     "免费"
    ]
@@ -20366,8 +20366,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "gameshare",
+   "pyi": "G",
    "tags": [
     "免费"
    ]
@@ -20407,8 +20407,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "islide",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -20428,8 +20428,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "itchio",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -20481,7 +20481,7 @@
    "id": "l0457",
    "name": "PC端游白嫖中文游戏大全 夸克",
    "url": "https://pan.quark.cn/s/25d81c4f6102",
-   "desc": "PC 端中文单机游戏合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0457.png",
@@ -20534,8 +20534,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "playzip",
+   "pyi": "P",
    "tags": [
     "中文",
     "免费"
@@ -20565,7 +20565,7 @@
    "id": "l0461",
    "name": "PSV/PSP/GBA精品中文集 夸克",
    "url": "https://pan.quark.cn/s/2624d0491201",
-   "desc": "PSV、PSP、GBA 掌机平台的中文游戏合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0461.png",
@@ -20597,8 +20597,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "schoai",
+   "pyi": "S",
    "tags": [
     "中文"
    ]
@@ -20617,8 +20617,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "switch520",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -20628,7 +20628,7 @@
    "id": "l0456",
    "name": "Switch游戏大库+模拟器 夸克",
    "url": "https://pan.quark.cn/s/a40c40419171",
-   "desc": "Switch 游戏合集，附模拟器。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0456.png",
@@ -20681,8 +20681,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "xdgame",
+   "pyi": "X",
    "tags": [
     "中文",
     "免费"
@@ -20702,8 +20702,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "xhygame",
+   "pyi": "X",
    "tags": [
     "中文",
     "免费"
@@ -20744,8 +20744,8 @@
    "risk": [],
    "status": "ok",
    "weight": 55,
-   "py": "",
-   "pyi": "",
+   "py": "yandexgames",
+   "pyi": "Y",
    "tags": [
     "免费",
     "需代理"
@@ -20777,7 +20777,7 @@
    "id": "l0460",
    "name": "任天堂3DS/WSC掌机合集 夸克",
    "url": "https://pan.quark.cn/s/09a6557c0c76",
-   "desc": "任天堂 3DS 与 WSC 掌机游戏合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0460.png",
@@ -21005,7 +21005,7 @@
    "id": "l0462",
    "name": "帝国时代 历代全版本合集 夸克",
    "url": "https://pan.quark.cn/s/1ecbbf617e5b",
-   "desc": "《帝国时代》系列历代全版本合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0462.png",
@@ -21218,7 +21218,7 @@
    "id": "l0458",
    "name": "红警/帝国/植物大战单机集 夸克",
    "url": "https://pan.quark.cn/s/e58d70bd45c3",
-   "desc": "《红色警戒》《帝国时代》《植物大战僵尸》等单机游戏合集。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "游戏",
    "sub": "游戏下载",
    "icon": "icons/l0458.png",
@@ -21483,8 +21483,8 @@
    "risk": [],
    "status": "ok",
    "weight": 50,
-   "py": "",
-   "pyi": "",
+   "py": "linuxdo",
+   "pyi": "L",
    "tags": [
     "中文",
     "免费"
@@ -21525,8 +21525,8 @@
    "risk": [],
    "status": "ok",
    "weight": 50,
-   "py": "",
-   "pyi": "",
+   "py": "v2ex",
+   "pyi": "V",
    "tags": [
     "需代理"
    ]
@@ -33381,8 +33381,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "xmpp",
+   "pyi": "X",
    "tags": [
     "中文",
     "免费"
@@ -33403,8 +33403,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "archlinux",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -33425,8 +33425,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "emailencryption",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -33447,8 +33447,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "ublockorigin",
+   "pyi": "U",
    "tags": [
     "开源"
    ],
@@ -33468,8 +33468,8 @@
    "risk": [],
    "status": "ok",
    "weight": 62,
-   "py": "",
-   "pyi": "",
+   "py": "ubuntu",
+   "pyi": "U",
    "tags": [
     "中文",
     "免费"
@@ -33489,8 +33489,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "europeanalternatives",
+   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -33510,8 +33510,8 @@
    "risk": [],
    "status": "ok",
    "weight": 72,
-   "py": "",
-   "pyi": "",
+   "py": "alternativeto",
+   "pyi": "A",
    "tags": [
     "中文",
     "免费"
@@ -33531,8 +33531,8 @@
    "risk": [],
    "status": "ok",
    "weight": 70,
-   "py": "",
-   "pyi": "",
+   "py": "degoogleifyinternet",
+   "pyi": "D",
    "tags": [
     "开源"
    ],
@@ -33551,8 +33551,8 @@
    "risk": [],
    "status": "ok",
    "weight": 68,
-   "py": "",
-   "pyi": "",
+   "py": "securitylist",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -33563,7 +33563,7 @@
    "id": "l0401",
    "name": "给梨加速器 & 终身免费专线加速",
    "url": "https://pan.quark.cn/s/f55d41cf6e62",
-   "desc": "给梨加速器，提供网络加速专线。夸克网盘分享。",
+   "desc": "夸克网盘是夸克推出的一款云服务产品，功能包括云存储、高清看剧、文件在线解压、PDF一键转换等。通过夸克网盘可随时随地管理和使用照片、文档、手机资料，目前支持Android、iOS、PC、iPad。",
    "cat": "在线工具",
    "sub": "实用工具",
    "icon": "icons/l0401.png",
@@ -33613,8 +33613,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "deepernetwork",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -33635,8 +33635,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "hopr",
+   "pyi": "H",
    "tags": [
     "开源"
    ],
@@ -33656,8 +33656,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "kelvpn",
+   "pyi": "K",
    "tags": [
     "中文",
     "免费"
@@ -33678,8 +33678,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "mysteriumvpn",
+   "pyi": "M",
    "tags": [
     "中文",
     "免费"
@@ -33700,8 +33700,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "nymvpn",
+   "pyi": "N",
    "tags": [
     "开源"
    ],
@@ -33721,8 +33721,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "orchidvpn",
+   "pyi": "O",
    "tags": [
     "中文",
     "免费"
@@ -33743,8 +33743,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "safingprivacynetwork",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -33765,8 +33765,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "sentinel",
+   "pyi": "S",
    "tags": [
     "中文",
     "免费"
@@ -33787,8 +33787,8 @@
    "risk": [],
    "status": "ok",
    "weight": 58,
-   "py": "",
-   "pyi": "",
+   "py": "tachyonvpn",
+   "pyi": "T",
    "tags": [
     "中文",
     "免费"
@@ -33808,8 +33808,8 @@
    "risk": [],
    "status": "ok",
    "weight": 66,
-   "py": "",
-   "pyi": "",
+   "py": "detectradar",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -33829,8 +33829,8 @@
    "risk": [],
    "status": "ok",
    "weight": 66,
-   "py": "",
-   "pyi": "",
+   "py": "netcoffee",
+   "pyi": "N",
    "tags": [
     "中文",
     "免费"
@@ -33850,8 +33850,8 @@
    "risk": [],
    "status": "ok",
    "weight": 66,
-   "py": "",
-   "pyi": "",
+   "py": "dnsleaktest",
+   "pyi": "D",
    "tags": [
     "中文",
     "免费"
@@ -33871,8 +33871,8 @@
    "risk": [],
    "status": "ok",
    "weight": 66,
-   "py": "",
-   "pyi": "",
+   "py": "ipsb",
+   "pyi": "I",
    "tags": [
     "中文",
     "免费"
@@ -33962,8 +33962,8 @@
     "英文",
     "AI"
    ],
-   "py": "",
-   "pyi": ""
+   "py": "perchance",
+   "pyi": "P"
   },
   {
    "id": "l1128",

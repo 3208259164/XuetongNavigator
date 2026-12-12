@@ -260,6 +260,17 @@
     } catch (err) { return esc(s); }
   }
 
+  /* 子序列匹配：needle 的每个字符按序出现在 hay 里即可（不要求连续）。
+     用于首字母模糊搜索，如 "wj" 命中 pyi="wapj" 的「吾爱破解」。 */
+  function isSubseq(hay, needle) {
+    var i = 0, j = 0;
+    while (i < hay.length && j < needle.length) {
+      if (hay.charAt(i) === needle.charAt(j)) j++;
+      i++;
+    }
+    return j === needle.length;
+  }
+
   function scoreOf(it, q) {
     var terms = expandTerms(q);
     var best = 0;
@@ -288,6 +299,13 @@
         if (sb === q) { s += 36; p = true; }
         if (ct.indexOf(t) > -1) s += 20;
         if (sb.indexOf(t) > -1) s += 10;
+        // 首字母跳字匹配（p 仍为 false 说明实体字段都没命中）：
+        // 只在输入是 ≥2 位纯字母、且该条有 pyi 时启用，分数压低到 16，排在全拼/首字母之后
+        if (!p && /^[a-z]{2,}$/.test(t) && it.pyi) {
+          var pyiL = String(it.pyi).toLowerCase();
+          // 首字母必须对得上（用户按首字母搜时，第一个字基本是记得的），再做跳字匹配
+          if (pyiL.charAt(0) === t.charAt(0) && isSubseq(pyiL, t)) { s += 16; p = true; }
+        }
       }
       // 同义词扩展出来的词只把分数打对折，让它排后面；
       // 但命中资格仍然保留 —— 实测直接取消资格会让「AI 工具」这类词组查询归零
@@ -696,7 +714,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20261212c';
+  var DATA_VER = '20261212d';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
