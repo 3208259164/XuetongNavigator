@@ -21,6 +21,10 @@ HEALTH = os.path.join(ROOT, 'data', 'health.json')
 JUNK_SUBS = {'首页', '顶部', '已失效'}
 MOJIBAKE = re.compile(r'[ÃÂåãâäçæ]{2,}|ï¼|å¯¹|æ·±')
 
+# 平台营销模板：从网盘分享页整段抄来的宣传语，和资源本身无关。
+# 典型形如「夸克网盘是夸克推出的一款云服务产品……」「百度网盘为您提供文件的网络备份……」
+MARKETING = re.compile(r'夸克网盘是夸克推出|百度网盘为您提供|阿里云盘是阿里巴巴|迅雷是一款下载')
+
 
 def norm_url(u):
     u = re.sub(r'^https?://', '', (u or '').strip().lower()).rstrip('/')
@@ -96,6 +100,8 @@ def main():
             crit.append({'check': '描述乱码', 'id': x['id'], 'name': x['name'], 'desc': d[:40]})
         elif len(d) < 6:
             warn.append({'check': '描述过短', 'id': x['id'], 'name': x['name'], 'desc': d})
+        elif MARKETING.search(d):
+            crit.append({'check': '描述是平台营销模板', 'id': x['id'], 'name': x['name'], 'desc': d[:40]})
 
     # 6 图标
     icon_dir = os.path.join(ROOT, 'icons')

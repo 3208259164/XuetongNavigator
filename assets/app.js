@@ -44,6 +44,39 @@
     try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(favs))); } catch (e) {}
     $('#favCount').textContent = favs.size;
   }
+  /* ---------- 收藏导出 / 导入（换设备不丢） ---------- */
+  function exportFav() {
+    var payload = { v: 1, app: 'xuetong-nav', exported: new Date().toISOString(), ids: Array.from(favs) };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = '学通收藏-' + new Date().toISOString().slice(0, 10) + '.json';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 800);
+  }
+
+  function importFav(file) {
+    var fr = new FileReader();
+    fr.onload = function () {
+      var raw;
+      try { raw = JSON.parse(fr.result); } catch (e) { alert('导入失败：不是有效的 JSON 文件'); return; }
+      var ids = Array.isArray(raw) ? raw : (raw && raw.ids) || [];
+      var valid = new Set(DATA.map(function (x) { return x.id; }));
+      var add = 0, skip = 0;
+      ids.forEach(function (id) {
+        if (!valid.has(id)) { skip++; return; }
+        if (favs.has(id)) return;
+        favs.add(id); add++;
+      });
+      saveFav();
+      render(true);
+      alert('导入完成：新增 ' + add + ' 条' + (skip ? '，' + skip + ' 条已不在库中' : '') + '，当前共 ' + favs.size + ' 条收藏');
+    };
+    fr.readAsText(file);
+  }
+
   function toggleFav(id, el) {
     if (favs.has(id)) favs.delete(id); else favs.add(id);
     saveFav();
@@ -737,6 +770,8 @@
       if (t.closest && t.closest('#themeBtn, #themeBtn2')) { toggleTheme(); return; }
       if (t.closest && t.closest('#favBtn')) { goFav(); return; }
       if (t.id === 'newBtn') { goNew(); return; }
+      if (t.closest && t.closest('#exportBtn')) { exportFav(); return; }
+      if (t.closest && t.closest('#importBtn')) { var ifEl = $('#importFile'); if (ifEl) ifEl.click(); return; }
       if (t.closest && t.closest('.sheet-x')) { closeSheet(); return; }
       if (t.id === 'sheet') { closeSheet(); return; }
       var relItem = t.closest ? t.closest('.rel-item') : null;
@@ -864,6 +899,12 @@
       if ((window.scrollY || 0) > 80) setCol(true);
     }, { passive: true });
   })();
+
+  var fileEl = $('#importFile');
+  if (fileEl) fileEl.addEventListener('change', function () {
+    if (this.files && this.files[0]) importFav(this.files[0]);
+    this.value = '';
+  });
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

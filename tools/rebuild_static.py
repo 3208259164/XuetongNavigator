@@ -263,11 +263,12 @@ def build_basic_detail(it, links, cats):
 
 
 def detail_css():
-    if 'dcss' not in _cache:
-        p = os.path.join(ROOT, 'tools', '_ref_detail.html')
-        s = open(p, encoding='utf-8').read()
-        _cache['dcss'] = re.search(r'<style>.*?</style>', s, re.S).group(0)
-    return _cache['dcss']
+    """详情页样式外链。
+
+    原实现是从 tools/_ref_detail.html 里抠出 5.8KB 的 <style> 块内联进每一页，
+    1665 个详情页就是 9.6MB 重复传输、且无法跨页缓存。现改为共享 assets/detail.css。
+    """
+    return '<link rel="stylesheet" href="../assets/detail.css">' 
 
 
 def main():

@@ -1,0 +1,74 @@
+name: Rebuild Detail Pages
+
+# 详情页样式外链化：把 s/*.html 里那段「每页完全相同」的 <style>（5828 字节）
+# 换成 <link rel="stylesheet" href="../assets/detail.css">。
+#
+# 为什么要 CI 做而不是本地跑：s/ 下有 1600+ 个已提交的 HTML，逐页改完要提交
+# 1600+ 个 blob，走 API 太慢且容易中途失败。放在 Actions 里一次 commit 更稳。
+#
+# 模板与生成器已在同一次提交里改好（tools/_ref_detail.html 去掉 style 块、
+# rebuild_static.py 的 detail_css() 改为返回 link），此后新生成的页面天然是外链。
+
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: 'true = 改完提交并推送；false = 只统计'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: 替换详情页内嵌样式
+        run: |
+          python3 - <<'PY'
+          import glob, re
+
+          LINK = '<link rel="stylesheet" href="../assets/detail.css">'
+          # 只匹配「模板里那一段」：以 .wrap{max-width:680px 开头的 style 块
+          PAT = re.compile(r'\s*<style>\s*\.wrap\{max-width:680px.*?</style>\s*', re.S)
+
+          total = hit = changed = 0
+          for f in sorted(glob.glob('s/*.html')):
+              total += 1
+              s = open(f, encoding='utf-8').read()
+              if '.wrap{max-width:680px' not in s:
+                  continue
+              hit += 1
+              s2 = PAT.sub('\n' + LINK + '\n', s, count=1)
+              if s2 != s:
+                  open(f, 'w', encoding='utf-8', newline='').write(s2)
+                  changed += 1
+          print(f'详情页 {total} 个，含共用样式 {hit} 个，已改写 {changed} 个')
+          PY
+
+      - name: 校验
+        run: |
+          python3 - <<'PY'
+          import glob
+          left = [f for f in glob.glob('s/*.html') if '.wrap{max-width:680px' in open(f, encoding='utf-8').read()]
+          print('仍内嵌共用样式的页面:', len(left))
+          if left[:5]:
+              print('示例:', left[:5])
+          if left:
+              raise SystemExit(1)
+          print('全部完成')
+          PY
+
+      - name: 提交
+        if: ${{ inputs.commit }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "没有变化，跳过"; exit 0; fi
+          git commit -m "perf: 详情页样式外链化（去掉每页 5.8KB 重复内嵌 style）[skip ci]"
+          git push
