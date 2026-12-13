@@ -47,17 +47,20 @@ def main():
         time.sleep(0.6)
         n2 = page.locator('.card').count()
         check('搜索有结果', 0 < n2 < n, '搜索后 %d 张' % n2)
-        first = page.locator('.card').first
-        name = first.locator('.nm').inner_text()
-
-        # 3. 进详情页
-        first.click()
+        # 3. 点卡片能跳转（搜索结果可能落到专题页，这里只验证发生了导航）
+        url0 = page.url
+        page.locator('.card').first.click()
         page.wait_for_load_state('networkidle')
-        title = page.title()
-        check('详情页标题正确', '学通资源导航' in title and len(title) > 5, title)
-        check('详情页有返回入口', page.locator('.back').count() == 1)
+        check('点卡片可跳转', page.url != url0, page.url)
 
-        # 4. 收藏
+        # 4. 资源详情页结构（直接访问，避免搜索结果落到专题页导致选择器对不上）
+        page.goto(BASE + '/s/l0880.html', wait_until='networkidle')
+        title = page.title()
+        check('详情页标题正确', '马克思主义文库' in title, title)
+        check('详情页有返回入口', page.locator('.back').count() == 1)
+        check('详情页有收藏按钮', page.locator('#favBtn').count() == 1)
+
+        # 5. 收藏
         page.click('#favBtn')
         time.sleep(0.3)
         fav = page.evaluate("localStorage.getItem('nav_fav_v1')")
