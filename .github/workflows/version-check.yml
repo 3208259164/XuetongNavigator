@@ -42,3 +42,7 @@ jobs:
             echo "::warning::sw.js 预缓存里没找到 topics.json，检查是否漏了"
           fi
           echo "OK ($B)"
+
+      - name: 版本串与内容哈希一致
+        # 版本号不再手工同步：改完数据或前端后运行 python3 tools/gen_version.py
+        run: python3 tools/gen_version.py --check

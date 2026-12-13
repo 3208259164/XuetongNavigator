@@ -119,12 +119,20 @@ def build_cat_page(c, links, cats):
 _cache = {}
 
 
+# 分类页最多三百多张卡片，屏幕外的先跳过渲染；contain-intrinsic-size 用 auto，
+# 记住上次渲染的真实高度，避免滚动条跳动。
+LAZY_CARDS = """
+.grid .card{content-visibility:auto;contain-intrinsic-size:auto 92px}
+@media (prefers-reduced-motion:reduce){.grid .card{animation:none!important}}
+"""
+
+
 def cat_css():
     if 'css' not in _cache:
         p = os.path.join(ROOT, 'tools', '_ref_cat.html')
         s = open(p, encoding='utf-8').read()
         _cache['css'] = re.search(r'<style>.*?</style>', s, re.S).group(0)
-    return _cache['css']
+    return _cache['css'] + LAZY_CARDS
 
 
 def cat_cf():

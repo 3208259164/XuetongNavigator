@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""浏览器冒烟测试：首页渲染、搜索、详情页、收藏、主题切换。
+
+用法：
+    python3 -m http.server 8979 &
+    python3 tools/smoke_test.py http://127.0.0.1:8979
+
+CI 里由 .github/workflows/smoke.yml 调用。失败会以非零退出码结束，并打印失败项。
+"""
+import sys
+import time
+
+from playwright.sync_api import sync_playwright
+
+BASE = sys.argv[1] if len(sys.argv) > 1 else 'http://127.0.0.1:8979'
+fails = []
+
+
+def check(name, cond, extra=''):
+    if cond:
+        print('PASS  %s' % name)
+    else:
+        print('FAIL  %s %s' % (name, extra))
+        fails.append(name)
+
+
+def main():
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        ctx = browser.new_context(viewport={'width': 390, 'height': 780}, is_mobile=True)
+        page = ctx.new_page()
+
+        errs = []
+        page.on('pageerror', lambda e: errs.append(str(e)))
+
+        # 1. 首页渲染
+        page.goto(BASE + '/index.html', wait_until='networkidle')
+        page.wait_for_selector('.card', timeout=15000)
+        time.sleep(0.6)
+        n = page.locator('.card').count()
+        check('首页卡片渲染', n > 20, '实际 %d' % n)
+        check('首页无脚本异常', not errs, str(errs[:2]))
+
+        # 2. 搜索
+        page.fill('#q', '密码')
+        time.sleep(0.6)
+        n2 = page.locator('.card').count()
+        check('搜索有结果', 0 < n2 < n, '搜索后 %d 张' % n2)
+        first = page.locator('.card').first
+        name = first.locator('.nm').inner_text()
+
+        # 3. 进详情页
+        first.click()
+        page.wait_for_load_state('networkidle')
+        title = page.title()
+        check('详情页标题正确', '学通资源导航' in title and len(title) > 5, title)
+        check('详情页有返回入口', page.locator('.back').count() == 1)
+
+        # 4. 收藏
+        page.click('#favBtn')
+        time.sleep(0.3)
+        fav = page.evaluate("localStorage.getItem('nav_fav_v1')")
+        check('收藏写入本地', bool(fav) and fav != '[]', str(fav)[:60])
+
+        # 5. 主题切换
+        page.goto(BASE + '/index.html', wait_until='networkidle')
+        page.wait_for_selector('.card', timeout=15000)
+        t0 = page.evaluate("document.documentElement.getAttribute('data-theme')")
+        btn = page.locator('#themeBtn, #themeBtn2').first
+        btn.click()
+        time.sleep(0.4)
+        t1 = page.evaluate("document.documentElement.getAttribute('data-theme')")
+        check('主题可切换', t0 != t1, '%s -> %s' % (t0, t1))
+
+        # 6. 分类页懒渲染样式已生效
+        resp = page.goto(BASE + '/c/zaixiangongju.html', wait_until='domcontentloaded')
+        css = page.content()
+        check('分类页 content-visibility 生效', 'content-visibility:auto' in css)
+
+        browser.close()
+
+    print()
+    if fails:
+        print('失败 %d 项：%s' % (len(fails), '、'.join(fails)))
+        return 1
+    print('全部通过')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

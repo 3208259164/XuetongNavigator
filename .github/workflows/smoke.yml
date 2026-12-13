@@ -1,0 +1,41 @@
+name: Smoke Test
+
+# 浏览器冒烟：首页渲染、搜索、详情页、收藏、主题、分类页懒渲染。
+# 一人维护最怕改 A 坏 B，这里用真实浏览器兜一遍。
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 安装 Playwright
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: 起本地服务并跑冒烟
+        run: |
+          python3 -m http.server 8979 --bind 127.0.0.1 &
+          sleep 2
+          python3 tools/smoke_test.py http://127.0.0.1:8979
+
+      - name: 失败时留存截图
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-shots
+          path: '*.png'
+          if-no-files-found: ignore
+          retention-days: 7
