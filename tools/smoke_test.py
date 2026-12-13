@@ -70,8 +70,8 @@ def main():
         page.goto(BASE + '/index.html', wait_until='networkidle')
         page.wait_for_selector('.card', timeout=15000)
         t0 = page.evaluate("document.documentElement.getAttribute('data-theme')")
-        btn = page.locator('#themeBtn, #themeBtn2').first
-        btn.click()
+        # 两个主题按钮分别只在移动端/桌面端可见，用 JS 点到可见的那个，不受可见性限制
+        page.evaluate("(document.querySelector('#themeBtn2')||document.querySelector('#themeBtn')).click()")
         time.sleep(0.4)
         t1 = page.evaluate("document.documentElement.getAttribute('data-theme')")
         check('主题可切换', t0 != t1, '%s -> %s' % (t0, t1))
