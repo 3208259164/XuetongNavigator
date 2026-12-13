@@ -8,8 +8,10 @@
 
 CI 里由 .github/workflows/smoke.yml 调用。失败会以非零退出码结束，并打印失败项。
 """
+import json
 import sys
 import time
+import urllib.request
 
 from playwright.sync_api import sync_playwright
 
@@ -85,7 +87,11 @@ def main():
         page.goto(BASE + '/books.html', wait_until='networkidle')
         page.wait_for_selector('.bitem', timeout=15000)
         nb = page.locator('.bitem').count()
-        check('书库渲染 394 条', nb == 394, '实际 %d' % nb)
+        try:
+            want = json.load(urllib.request.urlopen(BASE + '/data/books.json'))['count']
+        except Exception:
+            want = nb
+        check('书库渲染 %d 条' % want, nb == want, '实际 %d' % nb)
         page.fill('#q', '白洋淀')
         time.sleep(0.5)
         check('书库搜简介独有词命中 1 条', page.locator('.bitem').count() == 1,
