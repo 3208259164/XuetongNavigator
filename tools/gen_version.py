@@ -19,7 +19,9 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 参与哈希的文件：数据、样式、前端逻辑。health 与页面不参与，每天巡检不会触发换版本。
-FILES = ['data/links.json', 'data/cats.json', 'assets/style.css', 'assets/detail.css', 'assets/app.js']
+# books.json 在内：书库页用它，Service Worker 的运行时缓存会先给旧数据，靠版本串换缓存才可靠。
+FILES = ['data/links.json', 'data/cats.json', 'data/books.json',
+         'assets/style.css', 'assets/detail.css', 'assets/app.js']
 
 
 def norm(path, text):
