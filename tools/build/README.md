@@ -46,12 +46,36 @@ python3 tools/rebuild_static.py --check    # 只检查不写入
 python3 tools/rebuild_static.py --missing  # 给缺详情页的条目补基础页
 ```
 
+## 版本串与浏览器冒烟
+
+版本串不再手工同步。`tools/gen_version.py` 取 `data/links.json`、`data/cats.json`、`assets/style.css`、`assets/detail.css`、`assets/app.js` 的内容哈希前十位当版本串，一次写入三处：`index.html` 的 `app.js?v=`、`assets/app.js` 的 `DATA_VER`、`sw.js` 的 `VERSION`。
+
+不用提交号或日期，是因为那样每次 push 都会换版本，Service Worker 激活时清空全部缓存，访客次次重下 860KB 的 links.json。用内容哈希，只有数据和前端真的变了才换版本，其余时间缓存照常命中。
+
+改过上面任何一个文件，提交前跑一次：
+
+```
+python3 tools/gen_version.py          # 写入三处
+python3 tools/gen_version.py --check  # 只校验，不一致退出 1
+```
+
+漏跑的话，`.github/workflows/version-check.yml` 的最后一步版本串与内容哈希一致会报错，CI 直接红。
+
+`tools/smoke_test.py` 是浏览器冒烟，用 Playwright 跑十项断言：首页卡片渲染、首页无脚本异常、搜索有结果、点卡片可跳转、详情页标题、详情页返回入口、详情页收藏按钮、收藏写入本地、主题切换、分类页 content-visibility 生效。本地这样跑：
+
+```
+python3 -m http.server 8979 --bind 127.0.0.1 &
+python3 tools/smoke_test.py http://127.0.0.1:8979
+```
+
+每次 push 由 `.github/workflows/smoke.yml` 自动执行，失败时把截图作为构建产物留存。
+
 ## 改完数据后的固定顺序
 
 1. 改 `data/links.json`（或 books / security）
 2. `python3 tools/rebuild_static.py --missing`：补新条目的详情页、刷新分类页与 sitemap
 3. 若改的是 `longdesc.json`：重跑 `gen_pages.py` 让补充介绍进入页面
-4. 改 `assets/app.js` 顶部的 `DATA_VER`、`sw.js` 的 `VERSION`、`index.html` 里 `app.js?v=` 三处为同一个新版本串
+4. `python3 tools/gen_version.py`：按内容哈希重算版本串，一次写入 `index.html` 的 `app.js?v=`、`assets/app.js` 的 `DATA_VER`、`sw.js` 的 `VERSION` 三处
 5. 抽查详情页的 `og:url` 是否指向自身、`og:image` 是否对应分类
 
 ## 三个已经踩过的坑
@@ -60,4 +84,4 @@ python3 tools/rebuild_static.py --missing  # 给缺详情页的条目补基础�
 
 **构建脚本会覆盖手写内容**：`build_split.py` 会整页重写 `security*.html`，任何手工加在该页的内容都会丢。手写内容请放在 `about.html` 这类不由脚本生成的页面。
 
-**分类数量不会自动更新**：`rebuild_static.py` 只重建页面，`data/cats.json` 的 count 需要按 links 重算，否则分类页标题的数字对不上。
+**分类数量不会自动更新**：`rebuild_static.py` 只重建页面，`data/cats.json` 的 count 需要按 links 重算。现在已内置重算并写回；早期版本漏了这步，表现为分类页标题的数字对不上。
