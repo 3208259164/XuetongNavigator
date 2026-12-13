@@ -18,6 +18,7 @@ var SHELL = [
   'assets/app.js?v=' + VERSION,
   'data/links.json?v=' + VERSION,
   'data/cats.json?v=' + VERSION,
+  'data/books.json?v=' + VERSION,
   'data/topics.json?v=' + VERSION,
   'manifest.webmanifest',
   'icons/app-192.png',

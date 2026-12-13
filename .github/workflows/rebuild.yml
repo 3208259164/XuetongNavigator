@@ -50,6 +50,48 @@ jobs:
           print(f'详情页 {total} 个，含共用样式 {hit} 个，已改写 {changed} 个')
           PY
 
+      - name: 1b. 隐私工具页 / 隐私指南页的内嵌样式改外链
+        run: |
+          python3 - <<'PY'
+          import glob, re
+          JOBS = [
+              ("p/*.html", "../assets/tools.css"),
+              ("a/*.html", "../assets/guide.css"),
+          ]
+          for pattern, href in JOBS:
+              total = hit = changed = 0
+              for f in sorted(glob.glob(pattern)):
+                  total += 1
+                  s = open(f, encoding='utf-8').read()
+                  if '<style>' not in s:
+                      continue
+                  hit += 1
+                  link = '<link rel="stylesheet" href="%s">' % href
+                  s2 = re.sub(r'\s*<style[^>]*>.*?</style>\s*', '\n' + link + '\n', s, count=1, flags=re.S)
+                  if s2 != s:
+                      open(f, 'w', encoding='utf-8', newline='').write(s2)
+                      changed += 1
+              print(f'{pattern}: {total} 个，含内嵌样式 {hit} 个，已改写 {changed} 个')
+          PY
+
+      - name: 1c. 隐私指南页补 canonical
+        run: |
+          python3 - <<'PY'
+          import glob, re
+          SITE = "https://3208259164.github.io/XuetongNavigator"
+          n = 0
+          for f in sorted(glob.glob('a/*.html')):
+              s = open(f, encoding='utf-8').read()
+              if 'rel="canonical"' in s:
+                  continue
+              url = SITE + '/' + f
+              tag = '<link rel="canonical" href="%s">\n' % url
+              if '</head>' in s:
+                  open(f, 'w', encoding='utf-8', newline='').write(s.replace('</head>', tag + '</head>', 1))
+                  n += 1
+          print('补 canonical:', n, '页')
+          PY
+
       - name: 2. 详情页描述同步数据
         run: python3 tools/sync_detail_desc.py
 
@@ -79,6 +121,16 @@ jobs:
           print('仍含平台营销模板的详情页:', len(bad))
           if bad:
               print('示例:', bad[:5]); raise SystemExit(1)
+          left2 = [f for f in glob.glob('p/*.html') + glob.glob('a/*.html') if '<style>' in open(f, encoding='utf-8').read()]
+          print('p/a 仍含内嵌样式的页面:', len(left2))
+          if left2:
+              print('示例:', left2[:5]); raise SystemExit(1)
+
+          nocanon = [f for f in glob.glob('a/*.html') if 'rel="canonical"' not in open(f, encoding='utf-8').read()]
+          print('a/ 缺 canonical:', len(nocanon))
+          if nocanon:
+              print('示例:', nocanon[:5]); raise SystemExit(1)
+
           print('校验通过')
           PY
 
