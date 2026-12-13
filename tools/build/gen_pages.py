@@ -3,8 +3,9 @@
 import json, os, html, re, time, sys
 from urllib.parse import quote
 
-SITE = 'site'
-OUTDIR = f'{SITE}/s'
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SITE = ROOT
+OUTDIR = os.path.join(SITE, 's')
 BASE = 'https://3208259164.github.io/XuetongNavigator'
 os.makedirs(OUTDIR, exist_ok=True)
 
@@ -248,9 +249,10 @@ QQ_URL = ('https://qun.qq.com/universal-share/share?ac=1'
 def main():
     updated = d.get('updated', time.strftime('%Y-%m-%d'))
     n = 0
-    only = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
+    only_arg = sys.argv[sys.argv.index('--only') + 1] if '--only' in sys.argv else None
+    only_set = set(x for x in only_arg.split(',') if x) if only_arg else None
     for x in links:
-        if only and x['id'] != only:
+        if only_set and x['id'] not in only_set:
             continue
         cat = x['cat']
         sub = x.get('sub') or ''

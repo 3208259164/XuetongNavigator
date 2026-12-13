@@ -17,6 +17,7 @@
 import json
 import os
 import re
+import subprocess
 import sys
 import html
 from urllib.parse import quote
@@ -211,6 +212,8 @@ def detail_jsonld(it):
 
 
 
+# 已停用：详情页统一由 tools/build/gen_pages.py 生成。
+# 保留函数仅为兼容旧调用，不要再用它产出页面（缺反馈面板、长文、巡检脚本与备用入口）。
 def build_basic_detail(it, links, cats):
     cat = [c for c in cats if c['name'] == it['cat']]
     sub = it.get('sub', '')
@@ -299,6 +302,27 @@ def main():
         if name not in SLUG:
             problems.append('分类没有 slug 映射：%s' % name)
 
+    # links.json 是唯一事实源：分类与子类计数按数据重算并写回，
+    # 不再依赖人工重算（漏掉就会出现「分类页标题 1658、实际 1665」这类不一致）。
+    from collections import Counter
+    subn = Counter((x['cat'], x.get('sub', '')) for x in links)
+    cats_changed = False
+    for c in cats:
+        n = real.get(c['name'], 0)
+        if c.get('count') != n:
+            c['count'] = n
+            cats_changed = True
+        for sb in c.get('subs', []):
+            sn = subn.get((c['name'], sb['name']), 0)
+            if sb.get('count') != sn:
+                sb['count'] = sn
+                cats_changed = True
+    if cats_changed:
+        problems.append('cats.json 的分类计数与数据不一致')
+        if not check:
+            json.dump({'cats': cats}, open(os.path.join(ROOT, 'data', 'cats.json'), 'w', encoding='utf-8'),
+                      ensure_ascii=False, separators=(',', ':'))
+
     # 分类页
     for c in cats:
         p = os.path.join(ROOT, 'c', cat_slug(c['name']) + '.html')
@@ -359,10 +383,14 @@ def main():
     if missing:
         problems.append('缺详情页 %d 个：%s' % (len(missing), ', '.join(x['id'] for x in missing[:8])))
         if '--missing' in sys.argv and not check:
-            for x in missing:
-                open(os.path.join(ROOT, 's', x['id'] + '.html'), 'w', encoding='utf-8', newline='').write(
-                    build_basic_detail(x, links, cats))
-            print('已补基础详情页 %d 个' % len(missing))
+            # 详情页统一由 tools/build/gen_pages.py 生成（带反馈面板、长文、巡检脚本、备用入口）。
+            # 本脚本自带的 build_basic_detail 是精简模板，已停用，避免两种页面风格并存。
+            ids = ','.join(x['id'] for x in missing)
+            r = subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'build', 'gen_pages.py'),
+                                '--only', ids], capture_output=True, text=True)
+            print((r.stdout or '').strip() or '已调用 gen_pages.py 生成缺页 %d 个' % len(missing))
+            if r.returncode != 0:
+                print((r.stderr or '')[-800:])
 
     if problems:
         print('发现 %d 处不一致：' % len(problems))

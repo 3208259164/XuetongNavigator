@@ -48,6 +48,10 @@ def again(url):
 def check(rec):
     url = rec['url']
     code = hit(url)
+    if code == 'TIMEOUT':
+        # 单次超时先换手机 UA 再试一次：慢站偶发超时很常见，不该直接归为环境不通
+        time.sleep(2)
+        code = hit(url, UA_M, 'https://www.baidu.com/')
     kind = 'ok'
     if isinstance(code, int):
         if 200 <= code < 400:
@@ -58,6 +62,11 @@ def check(rec):
             code2 = again(url)
             if isinstance(code2, str) or 200 <= code2 < 400:
                 kind = 'ok'
+            elif isinstance(code2, int) and (code2 in BLOCK_CODES or 800 <= code2 < 900):
+                # 换手机 UA 后被拦（403/429/5xx 等）：多半是反爬，不是死链
+                kind = 'blocked'
+            elif isinstance(code2, int) and 500 <= code2 < 600:
+                kind = 'server_error'
             else:
                 kind = 'dead'
         else:

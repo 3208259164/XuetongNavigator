@@ -2,7 +2,8 @@
 """扫全站 html 生成 sitemap.xml（唯一来源，各生成脚本不再各写各的）。"""
 import os
 
-SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'site')
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SITE = ROOT
 BASE = 'https://3208259164.github.io/XuetongNavigator'
 SKIP = {'404.html', 'offline.html'}
 

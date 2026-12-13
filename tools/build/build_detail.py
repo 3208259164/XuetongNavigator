@@ -7,7 +7,7 @@ import json, os, html, sys, math
 import sec_cats
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE = os.path.join(HERE, 'site')
+SITE = os.path.dirname(os.path.dirname(HERE))
 OUT = os.path.join(SITE, 'p')
 GH_DATE = '2026-11-27'
 GIT_BASE = 'https://3208259164.github.io/XuetongNavigator'

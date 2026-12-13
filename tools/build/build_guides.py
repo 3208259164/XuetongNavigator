@@ -4,7 +4,7 @@
 import json, os, html
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE = os.path.join(HERE, 'site')
+SITE = os.path.dirname(os.path.dirname(HERE))
 BASE = 'https://3208259164.github.io/XuetongNavigator'
 SRC = {  # 站内 slug -> privacytools 原文 slug
     'threat-model': 'defining-your-threat-model',

@@ -5,7 +5,7 @@ import json, os, html, sys, re
 import sec_cats
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SITE = os.path.join(HERE, 'site')
+SITE = os.path.dirname(os.path.dirname(HERE))
 BASE = 'https://3208259164.github.io/XuetongNavigator'
 
 CSS = '''

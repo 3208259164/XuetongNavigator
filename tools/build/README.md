@@ -31,12 +31,14 @@
 | `make_sitemap.py` | `sitemap.xml`，扫描全站 html |
 | `../rebuild_static.py` | `c/` 分类页、首页静态段、sitemap 兜底重建 |
 
-## 运行前必须改的路径
+## 路径
 
-这些脚本写于目录结构为 `site/` 的时期，常量是 `SITE = 'site'`。
-现在的仓库根目录就是站点根，运行前把该常量改成 `'.'`，并把输出目录相应改为 `s/`、`c/`、`a/`、`p/`。
+所有脚本都按 `__file__` 定位仓库根目录，不需要再改常量，克隆下来直接运行。
 
-`rebuild_static.py` 已经按仓库根目录写好，可直接运行：
+详情页只有一个生成器：`tools/build/gen_pages.py`。`rebuild_static.py --missing` 会自动调用它补缺页，
+两者不要各写一套模板（旧的基础模板已停用）。
+
+`rebuild_static.py` 直接运行：
 
 ```
 python3 tools/rebuild_static.py            # 重建分类页、首页静态段、sitemap
