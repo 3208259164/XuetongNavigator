@@ -81,6 +81,17 @@ def main():
         css = page.content()
         check('分类页 content-visibility 生效', 'content-visibility:auto' in css)
 
+        # 7. 书库页：简介进入搜索并高亮
+        page.goto(BASE + '/books.html', wait_until='networkidle')
+        page.wait_for_selector('.bitem', timeout=15000)
+        nb = page.locator('.bitem').count()
+        check('书库渲染 394 条', nb == 394, '实际 %d' % nb)
+        page.fill('#q', '白洋淀')
+        time.sleep(0.5)
+        check('书库搜简介独有词命中 1 条', page.locator('.bitem').count() == 1,
+              '实际 %d' % page.locator('.bitem').count())
+        check('书库命中显示高亮片段', page.locator('.bhit mark').count() >= 1)
+
         browser.close()
 
     print()
