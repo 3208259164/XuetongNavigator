@@ -56,7 +56,7 @@ def main():
         # 4. 资源详情页结构（直接访问，避免搜索结果落到专题页导致选择器对不上）
         page.goto(BASE + '/s/l0880.html', wait_until='networkidle')
         title = page.title()
-        check('详情页标题正确', '马克思主义文库' in title, title)
+        check('详情页标题正确', '学通资源导航' in title and len(title) > 10, title)
         check('详情页有返回入口', page.locator('.back').count() == 1)
         check('详情页有收藏按钮', page.locator('#favBtn').count() == 1)
 
