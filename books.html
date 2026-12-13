@@ -38,22 +38,43 @@
 html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 .blist{display:flex;flex-direction:column;gap:8px}
 .bitem{
-  display:flex;align-items:center;gap:12px;padding:12px 14px;
+  display:flex;align-items:stretch;overflow:hidden;padding:0;
   background:var(--panel);border:1px solid var(--line);border-radius:11px;
-  text-decoration:none;color:inherit;transition:border-color .15s,transform .15s;
+  transition:border-color .15s,transform .15s;
 }
-.bitem:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line));transform:translateY(-1px)}
-.bitem:active{transform:scale(.99)}
-.bnum{width:28px;flex:none;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums}
+.bitem:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line))}
+.bitem.open{border-bottom-color:transparent;border-radius:11px 11px 0 0}
+
+/* 左侧序号：单独一块按钮，点它只展开信息卡，不跳转 */
+.bnum{
+  width:46px;flex:none;display:flex;align-items:center;justify-content:center;
+  font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;
+  background:transparent;border:0;border-right:1px solid var(--line);
+  cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;
+  transition:background .15s,color .15s;
+}
+.bnum:hover,.bnum:focus-visible{background:var(--panel-2);color:var(--brand)}
+.bnum[aria-expanded="true"]{color:var(--brand);background:var(--panel-2)}
+.bnum::after{content:"";position:absolute}          /* 仅占位，不画东西 */
+.bsub.bdesc .kv{display:flex;gap:10px;font-size:12.5px;line-height:1.6;margin-bottom:7px}
+.bsub.bdesc .kv b{flex:none;width:2.6em;color:var(--faint);font-weight:400}
+.bsub.bdesc .kv span{flex:1;min-width:0;color:var(--text);word-break:break-word}
+.bsub.bdesc .kv span.none{color:var(--faint)}
+.bsub.bdesc .bgo{margin-top:4px}
+
+/* 右侧：整块可点，直接跳转 */
+.bmain{
+  flex:1;min-width:0;display:flex;align-items:center;gap:12px;
+  padding:12px 14px;text-decoration:none;color:inherit;
+  -webkit-tap-highlight-color:transparent;
+}
+.bmain:active{background:var(--panel-2)}
 .binfo{flex:1;min-width:0}
 .bt{font-size:14px;font-weight:550;line-height:1.35;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bm{font-size:11.5px;color:var(--faint);margin-top:3px;display:flex;gap:8px;align-items:center}
 .bfmt{font-size:10px;padding:1px 6px;border-radius:4px;background:var(--panel-2);color:var(--sub);text-transform:uppercase}
 .barrow{color:var(--faint);font-size:14px;flex:none}
 .bempty{padding:60px 0;text-align:center;color:var(--faint);font-size:13px}
-.bfolder{cursor:pointer}
-.bfolder.open{border-radius:11px 11px 0 0;border-bottom-color:transparent}
-.bitem.bfolder:hover{transform:none}
 .bpath{display:block;font-size:11px;color:var(--faint);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .barrow.open{transform:rotate(180deg)}
 .bsub{margin:-8px 0 0;padding:12px 14px 14px;background:var(--panel-2);border:1px solid var(--line);border-top:0;border-radius:0 0 11px 11px}
@@ -132,33 +153,45 @@ html[data-theme="dark"] .bgo{color:#0e1116}
     if(!arr.length){$('#list').innerHTML='<div class="bempty">没有匹配的书目</div>';return}
     $('#list').innerHTML=arr.map(function(b,i){
       var n=String(i+1).padStart(2,'0');
-      if(b.fmt==='folder'){
-        // 只有一个文件的文件夹：点一次直接跳转，不再展开
-        if((b.count||0)<=1){
-          return '<a class="bitem" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
-            '<span class="bnum">'+n+'</span>'+
-            '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
-            '<span class="bm"><span>'+esc(b.tag)+'</span><span class="bfmt">'+(b.count||1)+' 本 · 需下载</span></span>'+
-            '<span class="bpath">'+esc((b.path||[]).join(' / '))+'</span></span>'+
-            '<span class="barrow">&#8599;</span></a>';
-        }
-        var op=!!state.open[b.id];
-        var sub=op?('<div class="bsub"><ol>'+(b.items||[]).map(function(it){
-            return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
-          }).join('')+'</ol><a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开网盘，按上面的路径逐层点进去</a></div>'):'';
-        return '<div class="bitem bfolder'+(op?' open':'')+'" data-fid="'+esc(b.id)+'">'+
-          '<span class="bnum">'+n+'</span>'+
-          '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
-          '<span class="bm"><span>'+esc(b.tag)+'</span><span class="bfmt">'+b.count+' 本 · 需下载</span></span>'+
-          '<span class="bpath">'+esc((b.path||[]).join(' / '))+'</span></span>'+
-          '<span class="barrow'+(op?' open':'')+'">&#9662;</span></div>'+sub;
-      }
-      return '<a class="bitem" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
-        '<span class="bnum">'+n+'</span>'+
+      var isF=b.fmt==='folder';
+      var op=!!state.open[b.id];
+
+      // ── 左：序号按钮（只展开信息卡） ──
+      var num='<button class="bnum" type="button" data-exp="'+esc(b.id)+'" '+
+              'aria-expanded="'+(op?'true':'false')+'" '+
+              'aria-label="'+(op?'收起':'展开')+'《'+esc(b.title)+'》的信息">'+n+'</button>';
+
+      // ── 右：整块跳转 ──
+      var meta = isF
+        ? '<span>'+esc(b.tag)+'</span><span class="bfmt">'+(b.count||1)+' 本 · 需下载</span>'
+        : '<span>'+esc(b.author)+'</span><span>'+esc(b.tag)+'</span><span class="bfmt">'+esc(b.fmt)+'</span>';
+      var path = (isF && b.path && b.path.length)
+        ? '<span class="bpath">'+esc(b.path.join(' / '))+'</span>' : '';
+      var main='<a class="bmain" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
         '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
-        '<span class="bm"><span>'+esc(b.author)+'</span><span>'+esc(b.tag)+'</span>'+
-        '<span class="bfmt">'+esc(b.fmt)+'</span></span></span>'+
+        '<span class="bm">'+meta+'</span>'+path+'</span>'+
         '<span class="barrow">&#8599;</span></a>';
+
+      // ── 卡片 ──
+      var card='';
+      if(op){
+        if(isF){
+          card='<div class="bsub bdesc"><ol>'+(b.items||[]).map(function(it){
+            return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
+          }).join('')+'</ol><a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开网盘，按路径逐层点进去</a></div>';
+        }else{
+          var rows='';
+          rows+='<div class="kv"><b>作者</b><span>'+esc(b.author||'—')+'</span></div>';
+          rows+='<div class="kv"><b>分类</b><span>'+esc(b.group||'—')+(b.tag?' · '+esc(b.tag):'')+'</span></div>';
+          rows+='<div class="kv"><b>格式</b><span>'+esc(String(b.fmt||'—').toUpperCase())+'</span></div>';
+          rows+='<div class="kv"><b>简介</b><span'+(b.desc?'':' class="none"')+'>'+
+                (b.desc?esc(b.desc):'暂无简介')+'</span></div>';
+          card='<div class="bsub bdesc">'+rows+
+               '<a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开这本书</a></div>';
+        }
+      }
+
+      return '<div class="bitem'+(op?' open':'')+'">'+num+main+'</div>'+card;
     }).join('');
   }
 
@@ -174,8 +207,15 @@ html[data-theme="dark"] .bgo{color:#0e1116}
   function bind(){
     document.addEventListener('click',function(e){
       if(!e.target.closest) return;
-      var f=e.target.closest('.bfolder');
-      if(f){var id=f.getAttribute('data-fid');state.open[id]=!state.open[id];render();return}
+      // 左侧序号：只展开/收起信息卡，绝不触发跳转
+      var num=e.target.closest('.bnum');
+      if(num){
+        e.preventDefault(); e.stopPropagation();
+        var id=num.getAttribute('data-exp');
+        state.open[id]=!state.open[id];
+        render();
+        return;
+      }
       var b=e.target.closest('#groups button');
       if(b){state.group=b.getAttribute('data-g');renderGroups();render();}
     });
