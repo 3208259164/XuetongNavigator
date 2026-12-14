@@ -134,6 +134,9 @@ jobs:
           print('校验通过')
           PY
 
+      - name: 同步版本串
+        run: python3 tools/gen_version.py
+
       - name: 提交
         if: ${{ inputs.commit }}
         run: |

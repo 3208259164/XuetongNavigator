@@ -546,11 +546,12 @@
   }
   /* ---------- 首页：巡检说明 ---------- */
   function healthLine() {
-    if (!HEALTH || !HEALTH.summary) return '';
-    var g = HEALTH.summary, ok = g.ok || 0, tot = HEALTH.checked || 0;
-    var d = String(HEALTH.checked_at || '').slice(5, 10);
+    if (!HEALTH || !HEALTH.r) return '';
+    var r = HEALTH.r, ok = 0, tot = 0, k;
+    for (k in r) { if (!Object.prototype.hasOwnProperty.call(r, k)) continue; tot++; if (r[k] === 'ok') ok++; }
+    var d = String(HEALTH.at || '').slice(5, 10);
     if (!tot) return '';
-    return ' · ' + d + ' 巡检 ' + ok + '/' + tot + ' 条可直连';
+    return ' · ' + d + ' 海外节点巡检 ' + ok + '/' + tot + ' 可达';
   }
 
   function renderSections() {
@@ -714,7 +715,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '8fe87c9dc1';
+  var DATA_VER = '06811938af';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -863,7 +864,7 @@
       fetch('data/links.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
       fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
       // 场景入口与巡检摘要：都是可选增强，取不到不影响主流程
-      fetch('data/health.json?v=' + DATA_VER, { cache: 'default' })
+      fetch('data/health-lite.json?v=' + DATA_VER, { cache: 'default' })
         .then(function (r) { return r.json(); }).catch(function () { return null; }),
       // 专题文章索引（网络安全 22 篇、隐私指南 22 篇）：只用于搜索，取不到不影响主流程
       fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })

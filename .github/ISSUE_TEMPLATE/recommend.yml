@@ -1,0 +1,68 @@
+name: 推荐资源
+description: 推荐一个值得收录的网站、工具或书
+title: "[推荐] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先在站内搜索一下，确认还没有收录。审核通过后会写进数据并重新生成页面，不是提交就立刻上线。
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      placeholder: 例如：某文献检索站
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 网址
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: desc
+    attributes:
+      label: 一句话描述
+      description: 说清它是什么、适合谁，尽量不超过两行
+      placeholder: 免费的中文论文检索站，覆盖理工科
+    validations:
+      required: true
+  - type: dropdown
+    id: cat
+    attributes:
+      label: 建议分类
+      options:
+        - 推荐
+        - 马列经典
+        - 图书馆与文献
+        - 安全与开源
+        - AI 工具
+        - 学术科研
+        - 编程开发
+        - 资源搜索
+        - 网盘资源
+        - 在线工具
+        - 学习资料
+        - 素材设计
+        - 地球与宇宙
+        - 软件应用
+        - 浏览器扩展
+        - 系统与镜像
+        - 影视
+        - 动漫漫画
+        - 古籍文史
+        - 音乐音频
+        - 游戏
+        - 社区资讯
+        - 其他
+    validations:
+      required: false
+  - type: textarea
+    id: note
+    attributes:
+      label: 补充说明
+      description: 可写免费与否、要不要登录、是否需要代理，以及你推荐它的理由
+      placeholder: 免费、无需登录、国内可直接打开
+    validations:
+      required: false
