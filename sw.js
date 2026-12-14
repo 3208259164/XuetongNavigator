@@ -20,6 +20,7 @@ var SHELL = [
   'data/cats.json?v=' + VERSION,
   'data/books.json?v=' + VERSION,
   'data/topics.json?v=' + VERSION,
+  'data/linkers.json',
   'manifest.webmanifest',
   'icons/app-192.png',
   'icons/app-512.png'

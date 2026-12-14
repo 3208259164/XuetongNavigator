@@ -1,0 +1,466 @@
+{
+ "updated": "2026-12-14",
+ "tools": {
+  "xuetong": {
+   "name": "学通导航",
+   "kind": "安卓 App",
+   "license": "AGPL-3.0",
+   "free": true,
+   "url": "https://github.com/3208259164/XuetongNavigatorApp/releases",
+   "tags": [
+    "内置解析",
+    "免费",
+    "开源"
+   ],
+   "desc": "内置云析内核，网盘与视频解析、在线预览、多线程下载都在应用内完成，链接不经过第三方。"
+  },
+  "ytdlp": {
+   "name": "yt-dlp",
+   "kind": "命令行",
+   "license": "Unlicense",
+   "free": true,
+   "url": "https://github.com/yt-dlp/yt-dlp",
+   "tags": [
+    "开源",
+    "活跃",
+    "支持上千站"
+   ],
+   "desc": "最活跃的视频下载工具，命令行为主，配合图形界面也能用。"
+  },
+  "cobalt": {
+   "name": "cobalt",
+   "kind": "网页",
+   "license": "MIT",
+   "free": true,
+   "url": "https://cobalt.tools",
+   "tags": [
+    "开源",
+    "无广告",
+    "要验证"
+   ],
+   "desc": "开源解析引擎，无广告无追踪。进去先过一次人机验证。"
+  },
+  "aria2": {
+   "name": "aria2",
+   "kind": "命令行",
+   "license": "GPL-2.0",
+   "free": true,
+   "url": "https://github.com/aria2/aria2",
+   "tags": [
+    "开源",
+    "多线程",
+    "磁力"
+   ],
+   "desc": "命令行下载器，直链、磁力、BT 都支持，常被其他工具当内核。"
+  },
+  "motrix": {
+   "name": "Motrix",
+   "kind": "桌面",
+   "license": "MIT",
+   "free": true,
+   "url": "https://motrix.app",
+   "tags": [
+    "开源",
+    "图形界面"
+   ],
+   "desc": "aria2 的图形界面版，Windows / macOS / Linux 都能用。"
+  },
+  "qb": {
+   "name": "qBittorrent",
+   "kind": "桌面/安卓",
+   "license": "GPL-2.0",
+   "free": true,
+   "url": "https://www.qbittorrent.org",
+   "tags": [
+    "开源",
+    "无广告",
+    "磁力"
+   ],
+   "desc": "老牌 BT 客户端，界面干净，没有捆绑。"
+  },
+  "alist": {
+   "name": "Alist",
+   "kind": "自建",
+   "license": "AGPL-3.0",
+   "free": true,
+   "url": "https://alist.nn.ci",
+   "tags": [
+    "开源",
+    "挂自己账号"
+   ],
+   "desc": "把多个网盘挂到一个界面里管理，走的是你自己的账号，不碰别人的分享链接。"
+  },
+  "seal": {
+   "name": "Seal",
+   "kind": "安卓 App",
+   "license": "GPL-3.0",
+   "free": true,
+   "url": "https://github.com/JunkFood02/Seal",
+   "tags": [
+    "开源",
+    "基于 yt-dlp"
+   ],
+   "desc": "安卓端的视频下载器，界面是 yt-dlp 的图形外壳。"
+  },
+  "bigjpg": {
+   "name": "Bigjpg",
+   "kind": "网页",
+   "license": "商业",
+   "free": true,
+   "url": "https://bigjpg.com",
+   "tags": [
+    "免费额度",
+    "AI 放大"
+   ],
+   "desc": "AI 图片放大，免费版有次数限制。"
+  },
+  "waifu2x": {
+   "name": "waifu2x",
+   "kind": "网页/本地",
+   "license": "MIT",
+   "free": true,
+   "url": "https://waifu2x.udp.jp",
+   "tags": [
+    "开源",
+    "无广告"
+   ],
+   "desc": "降噪与放大，二次元图片效果更好，也有本地版。"
+  }
+ },
+ "platforms": [
+  {
+   "id": "youtube",
+   "name": "YouTube",
+   "match": [
+    "youtube.com",
+    "youtu.be",
+    "youtube-nocookie.com"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong",
+    "cobalt",
+    "ytdlp"
+   ],
+   "note": "部分通道被封，解析失败时换个入口试。",
+   "proxy": true
+  },
+  {
+   "id": "bilibili",
+   "name": "哔哩哔哩",
+   "match": [
+    "bilibili.com",
+    "b23.tv",
+    "bili2233.cn"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong",
+    "ytdlp"
+   ],
+   "note": "高清画质是音视频分轨的，下载后需要合轨。会员内容要登录。"
+  },
+  {
+   "id": "douyin",
+   "name": "抖音",
+   "match": [
+    "douyin.com",
+    "iesdouyin.com"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "移动端复制出的短链也能识别。"
+  },
+  {
+   "id": "tiktok",
+   "name": "TikTok",
+   "match": [
+    "tiktok.com"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong",
+    "cobalt"
+   ],
+   "note": "需要代理。",
+   "proxy": true
+  },
+  {
+   "id": "xiaohongshu",
+   "name": "小红书",
+   "match": [
+    "xiaohongshu.com",
+    "xhslink.com"
+   ],
+   "kind": "视频/图文",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "未登录只能取公开内容，登录后可解析更多。",
+   "login": true
+  },
+  {
+   "id": "weibo",
+   "name": "微博",
+   "match": [
+    "weibo.com",
+    "weibo.cn"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong",
+    "ytdlp"
+   ],
+   "note": "部分视频需要登录。"
+  },
+  {
+   "id": "kuaishou",
+   "name": "快手",
+   "match": [
+    "kuaishou.com",
+    "gifshow.com"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "移动端分享链接可直接贴。"
+  },
+  {
+   "id": "x",
+   "name": "X（推特）",
+   "match": [
+    "twitter.com",
+    "x.com",
+    "t.co"
+   ],
+   "kind": "视频",
+   "tools": [
+    "cobalt",
+    "ytdlp"
+   ],
+   "note": "需要代理。",
+   "proxy": true
+  },
+  {
+   "id": "instagram",
+   "name": "Instagram",
+   "match": [
+    "instagram.com"
+   ],
+   "kind": "视频/图片",
+   "tools": [
+    "cobalt",
+    "ytdlp"
+   ],
+   "note": "需要代理，部分内容需登录。",
+   "proxy": true
+  },
+  {
+   "id": "pixiv",
+   "name": "Pixiv",
+   "match": [
+    "pixiv.net"
+   ],
+   "kind": "插画",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "未登录只能取部分公开作品，粘贴浏览器 Cookie 后可取全部。",
+   "proxy": true
+  },
+  {
+   "id": "acfun",
+   "name": "AcFun",
+   "match": [
+    "acfun.cn"
+   ],
+   "kind": "视频",
+   "tools": [
+    "xuetong",
+    "ytdlp"
+   ],
+   "note": "普通视频直接解析。"
+  },
+  {
+   "id": "quark",
+   "name": "夸克网盘",
+   "match": [
+    "pan.quark.cn",
+    "quark.cn"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong",
+    "alist"
+   ],
+   "note": "分享链接需要转存到自己账号再下载；用 Alist 挂自己账号可以直连。"
+  },
+  {
+   "id": "baidu",
+   "name": "百度网盘",
+   "match": [
+    "pan.baidu.com",
+    "yun.baidu.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong",
+    "alist"
+   ],
+   "note": "非会员有速度限制，Alist 挂自己账号后可以走自己的带宽。"
+  },
+  {
+   "id": "aliyun",
+   "name": "阿里云盘",
+   "match": [
+    "alipan.com",
+    "aliyundrive.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong",
+    "alist"
+   ],
+   "note": "分享需要先转存。"
+  },
+  {
+   "id": "pan115",
+   "name": "115",
+   "match": [
+    "115.com",
+    "115cdn.com",
+    "anxia.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong",
+    "alist"
+   ],
+   "note": "单文件上限 5GB。"
+  },
+  {
+   "id": "pan123",
+   "name": "123 云盘",
+   "match": [
+    "123pan.com",
+    "123684.com",
+    "123865.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong",
+    "alist"
+   ],
+   "note": "免费额度有限。"
+  },
+  {
+   "id": "xunlei",
+   "name": "迅雷网盘",
+   "match": [
+    "pan.xunlei.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "也可以用迅雷客户端直接打开分享链接。"
+  },
+  {
+   "id": "lanzou",
+   "name": "蓝奏云",
+   "match": [
+    "lanzou.com",
+    "lanzoui.com",
+    "lanzoux.com",
+    "lanzouy.com",
+    "ilanzou.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "小文件居多，浏览器直接下也行；密码在分享页上。"
+  },
+  {
+   "id": "guangya",
+   "name": "光鸭云盘",
+   "match": [
+    "guangyapan.com"
+   ],
+   "kind": "网盘",
+   "tools": [
+    "xuetong"
+   ],
+   "note": "分享链接直接解析。"
+  },
+  {
+   "id": "magnet",
+   "name": "磁力链接",
+   "match": [
+    "magnet:"
+   ],
+   "kind": "磁力",
+   "tools": [
+    "qb",
+    "aria2",
+    "motrix"
+   ],
+   "note": "磁力不是网站，用 BT 客户端直接打开；做种少的速度会慢。"
+  },
+  {
+   "id": "github",
+   "name": "GitHub",
+   "match": [
+    "github.com"
+   ],
+   "kind": "代码/文件",
+   "tools": [
+    "aria2"
+   ],
+   "note": "Release 里的文件国内下载慢，可以加镜像前缀；仓库页面也能直接下 zip。"
+  }
+ ],
+ "direct": {
+  "exts": [
+   "mp4",
+   "m3u8",
+   "flv",
+   "mkv",
+   "mp3",
+   "m4a",
+   "zip",
+   "rar",
+   "7z",
+   "pdf",
+   "epub",
+   "apk"
+  ],
+  "tools": [
+   "aria2",
+   "motrix"
+  ],
+  "note": "直链用下载器接管，比浏览器稳，也能续传。"
+ },
+ "fallback": {
+  "note": "没认出来。可以先看域名属于哪类：视频站多半能用 yt-dlp 或学通导航；网盘链接看上面那几条；实在不确定就搜索引擎搜站名加「解析」。"
+ },
+ "images": {
+  "exts": [
+   "jpg",
+   "jpeg",
+   "png",
+   "webp",
+   "gif",
+   "bmp",
+   "avif"
+  ],
+  "tools": [
+   "bigjpg",
+   "waifu2x"
+  ],
+  "note": "图片链接可以直接交给放大工具，不用先下载。"
+ }
+}
