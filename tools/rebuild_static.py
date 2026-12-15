@@ -56,9 +56,18 @@ def cat_slug(name):
 
 
 def card(it, prefix=''):
-    return ('<a class="card" href="%ss/%s.html" data-id="%s"><span class="ico-box"><img src="%sicons/%s.png" '
-            'alt="" loading="lazy"></span><span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'
-            % (prefix, it['id'], it['id'], prefix, it['id'], esc(it['name']), esc(it['desc'])))
+    ic = it.get('icon')
+    if ic:
+        ico = '<img src="%s%s" alt="" loading="lazy">' % (prefix, esc(ic))
+    else:
+        initial = (it.get('name') or '?').strip()[:1].upper()
+        hue = 0
+        for ch in it.get('name') or '':
+            hue = (hue * 31 + ord(ch)) % 360
+        ico = '<span style="color:hsl(%d,62%%,52%%)">%s</span>' % (hue, esc(initial))
+    return ('<a class="card" href="%ss/%s.html" data-id="%s"><span class="ico-box">%s</span>'
+            '<span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'
+            % (prefix, it['id'], it['id'], ico, esc(it['name']), esc(it['desc'])))
 
 
 # ── 1. 分类页
