@@ -1,5 +1,5 @@
 {
- "count": 3012,
+ "count": 3017,
  "updated": "2026-12-15",
  "cats": [
   "推荐",
@@ -62045,6 +62045,111 @@
    "py": "coffeelinqianyu",
    "pyi": "clqy",
    "tags": []
+  },
+  {
+   "id": "l3013",
+   "name": "FMHY",
+   "url": "https://fmhy.net/",
+   "desc": "国外最大的免费资源导航，上万条影视、软件、阅读与工具链接",
+   "cat": "资源搜索",
+   "sub": "网址导航",
+   "icon": "",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 88,
+   "py": "fmhy",
+   "pyi": "f",
+   "tags": [
+    "英文",
+    "免费"
+   ]
+  },
+  {
+   "id": "l3014",
+   "name": "FMHY 中文版",
+   "url": "https://lsjchm2025.github.io/fmhy-cn/",
+   "desc": "FMHY 的中文版，每天同步上游并补入影视、网盘、电子书等中文条目",
+   "cat": "资源搜索",
+   "sub": "网址导航",
+   "icon": "",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 80,
+   "py": "fmhyzhongwenban",
+   "pyi": "fzwb",
+   "tags": [
+    "中文",
+    "免费"
+   ]
+  },
+  {
+   "id": "l3015",
+   "name": "中文开放网站资源目录",
+   "url": "https://ifanqiang.com",
+   "desc": "收录 1500 多个中文开放网站的资源目录，覆盖新闻、论坛、博客、播客与学术站点",
+   "cat": "资源搜索",
+   "sub": "网址导航",
+   "icon": "",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 80,
+   "py": "zhongwenkaifangwangzhanziyuanmulu",
+   "pyi": "zwkfwzzyml",
+   "tags": [
+    "中文",
+    "免费"
+   ]
+  },
+  {
+   "id": "l3016",
+   "name": "free-for-dev",
+   "url": "https://free-for.dev/",
+   "desc": "开发者可用的免费云服务与工具清单，按类别整理并注明免费额度",
+   "cat": "编程开发",
+   "sub": "开发工具",
+   "icon": "",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 76,
+   "py": "freefordev",
+   "pyi": "f",
+   "tags": [
+    "英文",
+    "免费"
+   ]
+  },
+  {
+   "id": "l3017",
+   "name": "发现导航",
+   "url": "https://nav3.cn/",
+   "desc": "开源导航站，按三级分类收录常用网站",
+   "cat": "资源搜索",
+   "sub": "网址导航",
+   "icon": "",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 70,
+   "py": "faxiandaohang",
+   "pyi": "fxdh",
+   "tags": [
+    "中文",
+    "免费"
+   ]
   }
  ]
 }
