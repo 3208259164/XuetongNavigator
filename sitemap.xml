@@ -4,11 +4,9 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/advanced-encryption.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/android-open-source.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/cloud-encryption.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/a/computer-basics.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/data-breach.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/declutter-data.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/emergency-plan.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/a/env-vars.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/file-integrity.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/firewall-guide.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/keep-to-notes.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -18,7 +16,6 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/phone-anonymity.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/privacy-service-audit.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/privacy-sexy.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/a/screen.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/threat-model.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-2fa.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-browsers.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
@@ -26,11 +23,33 @@
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-encrypted-email.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-password-managers.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/a/tool-vpn.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://3208259164.github.io/XuetongNavigator/a/vibecoding.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/about.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/beginner.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/fq/index.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/missing/index.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/index.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/about.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/license.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-command-line.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-course-shell.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-data-wrangling.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-debugging-profiling.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-editors.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-metaprogramming.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-potpourri.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-qa.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-security.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-shell-tools.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2020-version-control.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-agentic-coding.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-beyond-code.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-code-quality.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-command-line-environment.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-course-shell.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-debugging-profiling.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-development-environment.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-shipping-code.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://3208259164.github.io/XuetongNavigator/semester/2026-version-control.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/missing/preamble.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/missing/first-things-first.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://3208259164.github.io/XuetongNavigator/missing/computer-and-its-components.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
