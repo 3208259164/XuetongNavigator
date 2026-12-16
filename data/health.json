@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1665,
+ "checked": 1652,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -1780,13 +1780,6 @@
    "url": "https://www.pandashi8.com/?from=xiaozhongjishu",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0336",
-   "name": "米字型资源网",
-   "url": "https://mizixing.com",
-   "result": "ok",
-   "http": 202
   },
   {
    "id": "l0331",
@@ -3938,13 +3931,6 @@
    "http": 200
   },
   {
-   "id": "l0740",
-   "name": "EveryHexCodes",
-   "url": "https://www.everyhex.codes",
-   "result": "blocked",
-   "http": 403
-  },
-  {
    "id": "l0803",
    "name": "Foter",
    "url": "https://foter.com",
@@ -4386,13 +4372,6 @@
    "http": 200
   },
   {
-   "id": "l0513",
-   "name": "DIY斗图",
-   "url": "https://www.diydoutu.com",
-   "result": "ok",
-   "http": 404
-  },
-  {
    "id": "l0758",
    "name": "Yesicon",
    "url": "https://yesicon.app",
@@ -4459,13 +4438,6 @@
    "id": "l0259",
    "name": "壁纸湖",
    "url": "https://bizihu.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0233",
-   "name": "壁纸汇",
-   "url": "https://www.bizhihui.com",
    "result": "ok",
    "http": 200
   },
@@ -4916,13 +4888,6 @@
    "url": "https://ruancang.net",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0859",
-   "name": "蓝鲨",
-   "url": "https://www.lan-sha.com",
-   "result": "blocked",
-   "http": 503
   },
   {
    "id": "l0710",
@@ -5415,13 +5380,6 @@
    "http": 403
   },
   {
-   "id": "l0304",
-   "name": "太乙电影",
-   "url": "https://ww96.taiee.xyz",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0382",
    "name": "低端影视",
    "url": "https://www.ddys.ooo",
@@ -5562,13 +5520,6 @@
    "http": 200
   },
   {
-   "id": "l0312",
-   "name": "歪比巴卜",
-   "url": "https://wbbb1.com",
-   "result": "blocked",
-   "http": 403
-  },
-  {
    "id": "l0690",
    "name": "爱奇艺纪录片频道",
    "url": "https://www.iqiyi.com/jilupian",
@@ -5595,13 +5546,6 @@
    "url": "https://gaze.red",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0317",
-   "name": "毒舌电影",
-   "url": "https://www.dushe1.app",
-   "result": "blocked",
-   "http": 850
   },
   {
    "id": "l0314",
@@ -5714,13 +5658,6 @@
    "url": "https://wangfeimao.ggonav.com/",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0824",
-   "name": "网飞猫",
-   "url": "https://www.ncat22.com",
-   "result": "blocked",
-   "http": 850
   },
   {
    "id": "l0315",
@@ -6097,13 +6034,6 @@
    "id": "l0265",
    "name": "能个人定制的番剧更新时间表",
    "url": "https://fanjihua.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0364",
-   "name": "西瓜卡通",
-   "url": "https://www.cnxgct.com",
    "result": "ok",
    "http": 200
   },
@@ -9573,13 +9503,6 @@
    "http": 200
   },
   {
-   "id": "s-ap-vnote",
-   "name": "VNote",
-   "url": "https://app.vnote.fun/en_us",
-   "result": "env",
-   "http": "ConnectionError"
-  },
-  {
    "id": "s-ap-mailcow",
    "name": "mailcow",
    "url": "https://mailcow.email",
@@ -11309,13 +11232,6 @@
    "http": 429
   },
   {
-   "id": "s-tachyon-vpn",
-   "name": "Tachyon VPN",
-   "url": "https://tachyon.eco/",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l1158",
    "name": "DPLA 美国公共数字图书馆",
    "url": "https://dp.la",
@@ -11363,13 +11279,6 @@
    "url": "https://jellykit.site/zh/",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l1174",
-   "name": "Sci-Hub",
-   "url": "https://sci-hub.se/",
-   "result": "env",
-   "http": "ConnectionError"
   },
   {
    "id": "l1160",

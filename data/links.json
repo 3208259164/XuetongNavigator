@@ -1,6 +1,6 @@
 {
- "count": 5511,
- "updated": "2026-12-15",
+ "count": 5475,
+ "updated": "2026-12-16",
  "cats": [
   "推荐",
   "马列经典",
@@ -5471,30 +5471,6 @@
    "weight": 78,
    "py": "duanjuziyuanwang",
    "pyi": "djzyw",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0336",
-   "name": "米字型资源网",
-   "url": "https://mizixing.com",
-   "desc": "夸克、迅雷为主的网盘资源网站",
-   "cat": "网盘资源",
-   "sub": "视频",
-   "icon": "icons/l0336.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "网盘资源",
-    "待替换"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "mizixingziyuanwang",
-   "pyi": "mzxzyw",
    "tags": [
     "中文",
     "免费"
@@ -11906,27 +11882,6 @@
    ]
   },
   {
-   "id": "l0513",
-   "name": "DIY斗图",
-   "url": "https://www.diydoutu.com",
-   "desc": "让你站在斗图之巅",
-   "cat": "素材设计",
-   "sub": "表情包下载",
-   "icon": "icons/l0513.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 68,
-   "py": "doutu",
-   "pyi": "dt",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0511",
    "name": "EmojiClick",
    "url": "https://emojis.click/zh",
@@ -11984,27 +11939,6 @@
    "weight": 68,
    "py": "biaoqingku",
    "pyi": "bqk",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0740",
-   "name": "EveryHexCodes",
-   "url": "https://www.everyhex.codes",
-   "desc": "一个展示所有可能的十六进制颜色代码（#000000 到 #FFFFFF）及其对应颜色的可视化网站。",
-   "cat": "素材设计",
-   "sub": "免费素材",
-   "icon": "icons/l0740.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 68,
-   "py": "everyhexcodes",
-   "pyi": "E",
    "tags": [
     "中文",
     "免费"
@@ -13367,27 +13301,6 @@
    "weight": 68,
    "py": "dituwo",
    "pyi": "dtw",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0233",
-   "name": "壁纸汇",
-   "url": "https://www.bizhihui.com",
-   "desc": "提供4K/8K手机和电脑壁纸的网站",
-   "cat": "素材设计",
-   "sub": "壁纸",
-   "icon": "icons/l0233.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 68,
-   "py": "bizhihui",
-   "pyi": "bzh",
    "tags": [
     "中文",
     "免费"
@@ -14828,29 +14741,6 @@
    "pyi": "xtm",
    "tags": [
     "AI"
-   ]
-  },
-  {
-   "id": "l0859",
-   "name": "蓝鲨",
-   "url": "https://www.lan-sha.com",
-   "desc": "这是一个专注分享各种破解软...",
-   "cat": "软件应用",
-   "sub": "Windows软件下载",
-   "icon": "icons/l0859.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [
-    "盗版破解"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "lansha",
-   "pyi": "ls",
-   "tags": [
-    "中文",
-    "免费"
    ]
   },
   {
@@ -16412,28 +16302,6 @@
    ]
   },
   {
-   "id": "l0304",
-   "name": "太乙电影",
-   "url": "https://ww96.taiee.xyz",
-   "desc": "提供免费、高清全网影视资源的网站",
-   "cat": "影视",
-   "sub": "在线影视",
-   "icon": "icons/l0304.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "taiyidianying",
-   "pyi": "tydy",
-   "tags": [
-    "免费"
-   ]
-  },
-  {
    "id": "l0445",
    "name": "奈飞工厂 奈飞在线看",
    "url": "https://netflixgc.2rdh.com/",
@@ -16700,51 +16568,6 @@
    "py": "laikandianbo",
    "pyi": "lkdb",
    "tags": [
-    "免费"
-   ]
-  },
-  {
-   "id": "l0312",
-   "name": "歪比巴卜",
-   "url": "https://wbbb1.com",
-   "desc": "免费的高清追剧网站",
-   "cat": "影视",
-   "sub": "在线影视",
-   "icon": "icons/l0312.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "waibibabo",
-   "pyi": "wbbb",
-   "tags": [
-    "免费"
-   ]
-  },
-  {
-   "id": "l0317",
-   "name": "毒舌电影",
-   "url": "https://www.dushe1.app",
-   "desc": "提供全网高清影视剧的综合网站",
-   "cat": "影视",
-   "sub": "在线影视",
-   "icon": "icons/l0317.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "dushedianying",
-   "pyi": "dsdy",
-   "tags": [
-    "中文",
     "免费"
    ]
   },
@@ -17195,29 +17018,6 @@
    "weight": 62,
    "py": "lvseyingshi",
    "pyi": "lsys",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0824",
-   "name": "网飞猫",
-   "url": "https://www.ncat22.com",
-   "desc": "一个汇聚海量影视资源的在线平台，提供电影、剧集、动漫、综艺等多样化内容。",
-   "cat": "影视",
-   "sub": "免费影视",
-   "icon": "icons/l0824.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "wangfeimao",
-   "pyi": "wfm",
    "tags": [
     "中文",
     "免费"
@@ -18400,29 +18200,6 @@
    "weight": 60,
    "py": "miganjihua",
    "pyi": "mgjh",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0364",
-   "name": "西瓜卡通",
-   "url": "https://www.cnxgct.com",
-   "desc": "4K超清日番、国番、美番在线观看的动漫网站",
-   "cat": "动漫漫画",
-   "sub": "在线动漫",
-   "icon": "icons/l0364.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 60,
-   "py": "xiguakatong",
-   "pyi": "xgkt",
    "tags": [
     "中文",
     "免费"
@@ -29298,27 +29075,6 @@
    "detail": "p/ap-obsidian.html"
   },
   {
-   "id": "s-ap-vnote",
-   "name": "VNote",
-   "url": "https://app.vnote.fun/en_us",
-   "desc": "用 Qt 写的免费开源笔记应用，专注于让 Markdown 写起来舒服。笔记直接以纯文本文件的形式存在本地系统里。",
-   "cat": "在线工具",
-   "sub": "笔记与知识库",
-   "icon": "icons/s-ap-vnote.png",
-   "src": [
-    "sec"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 40,
-   "py": "vnote",
-   "pyi": "V",
-   "tags": [
-    "开源"
-   ],
-   "detail": "p/ap-vnote.html"
-  },
-  {
    "id": "s-ap-poznote",
    "name": "Poznote",
    "url": "https://poznote.com",
@@ -33609,28 +33365,6 @@
    "detail": "p/sentinel.html"
   },
   {
-   "id": "s-tachyon-vpn",
-   "name": "Tachyon VPN",
-   "url": "https://tachyon.eco/",
-   "desc": "建立在分布式节点网络上的客户端，节点数量有限，覆盖与速度不宜按商业服务预期",
-   "cat": "安全与开源",
-   "sub": "分布式网络",
-   "icon": "icons/s-tachyon-vpn.png",
-   "src": [
-    "privacytools"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 58,
-   "py": "tachyonvpn",
-   "pyi": "T",
-   "tags": [
-    "中文",
-    "免费"
-   ],
-   "detail": "p/tachyon-vpn.html"
-  },
-  {
    "id": "l1118",
    "name": "DetectRadar",
    "url": "https://detectradar.com/",
@@ -34720,27 +34454,6 @@
    "weight": 88,
    "py": "wolframalpha",
    "pyi": "wfa",
-   "tags": [
-    "免费",
-    "英文"
-   ]
-  },
-  {
-   "id": "l1174",
-   "name": "Sci-Hub",
-   "url": "https://sci-hub.se/",
-   "desc": "输入 DOI 或论文链接取全文，打不开时换镜像域名",
-   "cat": "学术科研",
-   "sub": "论文库",
-   "icon": "icons/l1174.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 87,
-   "py": "scihub",
-   "pyi": "sh",
    "tags": [
     "免费",
     "英文"
@@ -77940,26 +77653,6 @@
    ]
   },
   {
-   "id": "l3810",
-   "name": "可可影视",
-   "url": "https://www.kkys14.com/",
-   "desc": "有电影、电视剧、综艺、动漫、短剧",
-   "cat": "影视",
-   "sub": "综合影视",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "kekeyingshi",
-   "pyi": "kkys",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l3811",
    "name": "看片狂人",
    "url": "https://www.kpkuang.us/",
@@ -88980,26 +88673,6 @@
    ]
   },
   {
-   "id": "l4470",
-   "name": "SD资源",
-   "url": "http://www.sdziyuan.cn/",
-   "desc": "AI 图片相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 图片",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sdziyuan",
-   "pyi": "szy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4471",
    "name": "700+ Nanobanana Pro 提示词",
    "url": "https://www.aiwind.org/",
@@ -89020,26 +88693,6 @@
    ]
   },
   {
-   "id": "l4472",
-   "name": "NovelAI魔导书",
-   "url": "https://thereisnospon.github.io/NovelAiTag/",
-   "desc": "AI 图片相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 图片",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "novelaimodaoshu",
-   "pyi": "nmds",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4473",
    "name": "Ai画廊 - AI关键词生成器",
    "url": "https://www.aigallery.top/",
@@ -89055,46 +88708,6 @@
    "weight": 55,
    "py": "aihualangaiguanjiancishengchengqi",
    "pyi": "ahlagjcscq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4474",
-   "name": "片绘",
-   "url": "https://community.hua-der.com/artwork",
-   "desc": "AI 图片相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 图片",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "pianhui",
-   "pyi": "ph",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4475",
-   "name": "AI FUN",
-   "url": "https://aitags.fun/",
-   "desc": "AI 图片相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 图片",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "aifun",
-   "pyi": "a",
    "tags": [
     "中文"
    ]
@@ -89135,26 +88748,6 @@
    "weight": 55,
    "py": "aicreator",
    "pyi": "a",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4478",
-   "name": "Kalos",
-   "url": "https://lib.kalos.art/",
-   "desc": "AI 图片相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 图片",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "kalos",
-   "pyi": "k",
    "tags": [
     "中文"
    ]
@@ -93280,26 +92873,6 @@
    ]
   },
   {
-   "id": "l4853",
-   "name": "Evernote 印象笔记国际版",
-   "url": "https://win.desktop.evernote.com/builds/Evernote-latest.exe/",
-   "desc": "笔记相关站点",
-   "cat": "软件应用",
-   "sub": "笔记",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "evernoteyinxiangbijiguojiban",
-   "pyi": "eyxbjgjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4855",
    "name": "OneNote谷歌版",
    "url": "https://www.malavida.com/en/soft/onenote/android/",
@@ -93415,26 +92988,6 @@
    "weight": 55,
    "py": "kaoshibao",
    "pyi": "ksb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4863",
-   "name": "家长会出题",
-   "url": "https://a.app.qq.com/o/simple.jsp?pkgname=com.hascity.hui.t",
-   "desc": "考试系统相关站点",
-   "cat": "软件应用",
-   "sub": "考试系统",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiazhanghuichuti",
-   "pyi": "jzhct",
    "tags": [
     "中文"
    ]
@@ -95840,26 +95393,6 @@
    ]
   },
   {
-   "id": "l5019",
-   "name": "2023年有哪些值得购买的头戴式耳机？－知乎@鬼斧神工119",
-   "url": "http://xn--119-qc2fl65ahy3a7s3c/",
-   "desc": "硬件相关相关站点",
-   "cat": "软件应用",
-   "sub": "硬件相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023nianyounaxiezhidegoumaidetoudaishierjizhihuguifushengong119",
-   "pyi": "2nynxzdgmdtdsejzhgfsg1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5021",
    "name": "2023年蓝牙耳机推荐－知乎@三鱼先生",
    "url": "https://zhuanlan.zhihu.com/p/164615128",
@@ -98100,26 +97633,6 @@
    ]
   },
   {
-   "id": "l5226",
-   "name": "词根词缀字典",
-   "url": "https://www.dicts.cn/dictword20181/download.html",
-   "desc": "学习／健身相关站点",
-   "cat": "软件应用",
-   "sub": "学习／健身",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "cigencizhuizidian",
-   "pyi": "cgczzd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5233",
    "name": "Quizlet 6.2.3 高级版",
    "url": "https://axu.lanzoui.com/idLW8v1j5wd",
@@ -99400,26 +98913,6 @@
    ]
   },
   {
-   "id": "l5373",
-   "name": "鹏客软件免费专区",
-   "url": "https://www.peck.cool/%E5%85%8D%E8%B4%B9%20%E4%B8%93%E5%8C%BA%20%F0%9F%94%93",
-   "desc": "IPA资源／iOS自签相关站点",
-   "cat": "软件应用",
-   "sub": "IPA资源／iOS自签",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "pengkeruanjianmianfeizhuanqu",
-   "pyi": "pkrjmfzq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5374",
    "name": "优创云盘",
    "url": "https://pan.ios98.com/",
@@ -99775,26 +99268,6 @@
    "weight": 55,
    "py": "sideloadly7tianyiqian",
    "pyi": "styq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5394",
-   "name": "轻松签",
-   "url": "https://esign.p12zs.cn/",
-   "desc": "IPA资源／iOS自签相关站点",
-   "cat": "软件应用",
-   "sub": "IPA资源／iOS自签",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "qingsongqian",
-   "pyi": "qsq",
    "tags": [
     "中文"
    ]
@@ -102340,26 +101813,6 @@
    ]
   },
   {
-   "id": "l5532",
-   "name": "Khagwal 3D（复古3D图标）",
-   "url": "https://3d.khagwal.co/",
-   "desc": "设计／影视后期相关站点",
-   "cat": "其他",
-   "sub": "设计／影视后期",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "khagwal3dfugu3dtubiao",
-   "pyi": "kfg3tb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5533",
    "name": "3D icons（黑金3D图表库）",
    "url": "https://3dicons.co/",
@@ -102780,26 +102233,6 @@
    ]
   },
   {
-   "id": "l5554",
-   "name": "淘声网（聚合型搜索）",
-   "url": "https://www.tosound.com/",
-   "desc": "设计／影视后期相关站点",
-   "cat": "其他",
-   "sub": "设计／影视后期",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "taoshengwangjuhexingsousuo",
-   "pyi": "tswjhxss",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5555",
    "name": "Freesound－注册后所有音频都可免费下载－商用需署名并附上链接",
    "url": "https://freesound.org/",
@@ -102895,26 +102328,6 @@
    "weight": 55,
    "py": "prosoundeffects27wyinxiaobumianfeidanyinweikeyishitingsuoyiyekekaowangyexiutanxiazai",
    "pyi": "pyxbmfdywkystsyykkwyxtxz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5560",
-   "name": "耳聆网－注意使用许可",
-   "url": "https://www.ear0.com/",
-   "desc": "设计／影视后期相关站点",
-   "cat": "其他",
-   "sub": "设计／影视后期",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "erlingwangzhuyishiyongxuke",
-   "pyi": "elwzysyxk",
    "tags": [
     "中文"
    ]
@@ -103300,26 +102713,6 @@
    ]
   },
   {
-   "id": "l5580",
-   "name": "Colorize Black and White Photos－黑白色调图片生成器",
-   "url": "https://demos.algorithmia.com/colorize-photos",
-   "desc": "设计／影视后期相关站点",
-   "cat": "其他",
-   "sub": "设计／影视后期",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "colorizeblackandwhitephotosheibaisediaotupianshengchengqi",
-   "pyi": "chbsdtpscq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5581",
    "name": "Vector Halftone Maker - 矢量半色调图片生成器",
    "url": "https://xoihazard.com/tools/halftone/",
@@ -103595,26 +102988,6 @@
    "weight": 55,
    "py": "addogxinmeitirenguanggaorendewangzhidaohang",
    "pyi": "axmtrggrdwzdh",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5597",
-   "name": "塘主总监文案创作系统工作站",
-   "url": "https://zan.useidea.com/",
-   "desc": "实用导航相关站点",
-   "cat": "其他",
-   "sub": "实用导航",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "tangzhuzongjianwenanchuangzuoxitonggongzuozhan",
-   "pyi": "tzzjwaczxtgzz",
    "tags": [
     "中文"
    ]
@@ -104075,26 +103448,6 @@
    "weight": 55,
    "py": "smsbuszhichizhifubaofukuan3qichong",
    "pyi": "szczfbfk3qc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5622",
-   "name": "Luchibb（支持支付宝付款）",
-   "url": "https://cloud.luchibb.com/product/phoneVerification/books/%E9%A6%99%E6%B8%AF/index",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "luchibbzhichizhifubaofukuan",
-   "pyi": "lzczfbfk",
    "tags": [
     "中文"
    ]
@@ -105015,26 +104368,6 @@
    "weight": 55,
    "py": "loljulebupaihangbang",
    "pyi": "ljlbphb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5670",
-   "name": "玩加电竞",
-   "url": "http://www.wanplus.com/kog/ranking",
-   "desc": "榜单相关站点",
-   "cat": "其他",
-   "sub": "榜单",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wanjiadianjing",
-   "pyi": "wjdj",
    "tags": [
     "中文"
    ]
@@ -109860,26 +109193,6 @@
    ]
   },
   {
-   "id": "l5926",
-   "name": "公开真题库－公务员、事业单位、教师资格、软考等考试题库",
-   "url": "https://gwy.gkzhenti.cn/",
-   "desc": "题库／历年真题相关站点",
-   "cat": "学习资料",
-   "sub": "题库／历年真题",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gongkaizhentikugongwuyuanshiyedanweijiaoshizigeruankaodengkaoshitiku",
-   "pyi": "gkztkgwysydwjszgrkdkstk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5927",
    "name": "考试酷－百万试卷／百万试题各行各业非常全面",
    "url": "https://www.examcoo.com/index/ku",
@@ -110035,26 +109348,6 @@
    "weight": 55,
    "py": "yuwenbeikedashixiaochugaozhongzhi",
    "pyi": "ywbkdsxcgzz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5935",
-   "name": "办公资源网（小初高）",
-   "url": "https://www.bangongziyuan.com/pptkj/?zhljj01",
-   "desc": "免费课件／教案相关站点",
-   "cat": "学习资料",
-   "sub": "免费课件／教案",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "bangongziyuanwangxiaochugao",
-   "pyi": "bgzywxcg",
    "tags": [
     "中文"
    ]
@@ -110495,26 +109788,6 @@
    "weight": 55,
    "py": "zhongwenxiezuojiaoduiqinghuaaijiaodui",
    "pyi": "zwxzjdqhajd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5959",
-   "name": "英语作文批改评分－微软爱写作",
-   "url": "https://aimwriting.mtutor.engkoo.com/",
-   "desc": "写作校对相关站点",
-   "cat": "学习资料",
-   "sub": "写作校对",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "yingyuzuowenpigaipingfenweiruanaixiezuo",
-   "pyi": "yyzwpgpfwraxz",
    "tags": [
     "中文"
    ]
@@ -111815,26 +111088,6 @@
    "weight": 55,
    "py": "mukewangmianfeike",
    "pyi": "mkwmfk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l6026",
-   "name": "doyoudo免费课程",
-   "url": "http://doyoudo.com/free",
-   "desc": "学软件相关站点",
-   "cat": "学习资料",
-   "sub": "学软件",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "doyoudomianfeikecheng",
-   "pyi": "dmfkc",
    "tags": [
     "中文"
    ]
