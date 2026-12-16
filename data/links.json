@@ -1,5 +1,5 @@
 {
- "count": 4854,
+ "count": 4876,
  "updated": "2026-12-17",
  "cats": [
   "推荐",
@@ -19044,6 +19044,27 @@
    ]
   },
   {
+   "id": "l0645",
+   "name": "福利资源网",
+   "url": "https://heeee.com",
+   "desc": "福利资源网，收录于其他分类。",
+   "cat": "其他",
+   "sub": "综合",
+   "icon": "icons/l0645.png",
+   "src": [
+    "xzjs"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 10,
+   "py": "fuliziyuanwang",
+   "pyi": "flzyw",
+   "tags": [
+    "中文",
+    "免费"
+   ]
+  },
+  {
    "id": "l0695",
    "name": "科普中国",
    "url": "https://www.kepuchina.cn",
@@ -21054,6 +21075,27 @@
    "detail": "p/transmission.html"
   },
   {
+   "id": "s-loop-habit-tracker",
+   "name": "Loop Habit Tracker",
+   "url": "https://play.google.com/store/apps/details?id=org.isoron.uhabits",
+   "desc": "无广告、开源、数据只在本机，背后有一大批长期用户，对一个这么简单的应用来说是很高的信任。另一面是它只做一件事：习惯打卡的连续天数和图表，不去当计划表或日记本，目标定得很重的人迟早会觉得不够用。这份专注正是它的吸引力：想在安卓上清爽地记习惯、不要账号、不被推销，选它；需要把提醒挂在一整套任务系统上的，另找别家。",
+   "cat": "软件应用",
+   "sub": "健康与健身",
+   "icon": "icons/s-loop-habit-tracker.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "loophabittracker",
+   "pyi": "L",
+   "tags": [
+    "开源"
+   ],
+   "detail": "p/loop-habit-tracker.html"
+  },
+  {
    "id": "s-photoprism",
    "name": "PhotoPrism",
    "url": "https://photoprism.app",
@@ -21357,6 +21399,27 @@
     "免费"
    ],
    "detail": "p/workrave.html"
+  },
+  {
+   "id": "s-feeder",
+   "name": "Feeder",
+   "url": "https://play.google.com/store/apps/details?id=com.nononsenseapps.feeder.play",
+   "desc": "Feeder 是安卓上省心的 RSS 选择：开源、在 F-Droid 上，直接在设备上读订阅，不需要账号，也没有同步服务盯着你读什么。它只做安卓，刻意简单，别指望跨平台同步或功能堆满的高阶阅读器。安卓用户想要一个私密、不要账号的订阅阅读器、别的都不要，它把这件事做得好。",
+   "cat": "在线工具",
+   "sub": "RSS 阅读器",
+   "icon": "icons/s-feeder.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "feeder",
+   "pyi": "F",
+   "tags": [
+    "开源"
+   ],
+   "detail": "p/feeder.html"
   },
   {
    "id": "s-tuta",
@@ -21838,6 +21901,28 @@
     "免费"
    ],
    "detail": "p/vikunja.html"
+  },
+  {
+   "id": "s-simple-keyboard",
+   "name": "Simple Keyboard",
+   "url": "https://play.google.com/store/apps/details?id=rkr.simplekeyboard.inputmethod",
+   "desc": "极简是全部卖点，而且贯彻到底：没有表情、没有滑行输入、没有拼写检查、没有网络。唯一要求就是打字、什么都不回连的人，它是最干净的选择。另一面也明显：依赖手势输入或预测的人会觉得它空到烦。就因为它做得少才选它。",
+   "cat": "软件应用",
+   "sub": "输入法",
+   "icon": "icons/s-simple-keyboard.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "simplekeyboard",
+   "pyi": "S",
+   "tags": [
+    "中文",
+    "免费"
+   ],
+   "detail": "p/simple-keyboard.html"
   },
   {
    "id": "s-monero-gui-wallet",
@@ -22447,6 +22532,28 @@
     "免费"
    ],
    "detail": "p/pfsense.html"
+  },
+  {
+   "id": "s-anysoftkeyboard",
+   "name": "AnySoftKeyboard",
+   "url": "https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard",
+   "desc": "长期存在、Apache 许可、在 F-Droid 上且不含谷歌二进制，这正是你对隐私键盘想要的：没有遥测、没有云、没有需要联网的理由。语言支持靠单独的附加包而不是内置，所以配置比主流键盘麻烦。预测和手势的打磨也明显落后 Gboard。正在去谷歌化、也能接受打字体验不那么顺的人，它是个扎实默认。",
+   "cat": "软件应用",
+   "sub": "输入法",
+   "icon": "icons/s-anysoftkeyboard.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "anysoftkeyboard",
+   "pyi": "A",
+   "tags": [
+    "中文",
+    "免费"
+   ],
+   "detail": "p/anysoftkeyboard.html"
   },
   {
    "id": "s-collabora",
@@ -23581,6 +23688,27 @@
    "detail": "p/ricochet-refresh.html"
   },
   {
+   "id": "s-indic-keyboard",
+   "name": "Indic Keyboard",
+   "url": "https://play.google.com/store/apps/details?id=org.smc.inputmethod.indic",
+   "desc": "定位小众，也因此真有用：23 种语言、54 种布局，面向主流隐私键盘处理得差或干脆不管的印度系文字。用这些语言打字、又想远离云键盘，它填的是别处补不好的真实空缺。不在它目标文字范围内的所有人，没什么理由选它而不选更通用的开源键盘。特定任务的对的工具。",
+   "cat": "软件应用",
+   "sub": "输入法",
+   "icon": "icons/s-indic-keyboard.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "indickeyboard",
+   "pyi": "I",
+   "tags": [
+    "开源"
+   ],
+   "detail": "p/indic-keyboard.html"
+  },
+  {
    "id": "s-simplytranslate-mobile",
    "name": "SimplyTranslate Mobile",
    "url": "https://f-droid.org/packages/com.simplytranslate_mobile",
@@ -23971,6 +24099,28 @@
     "开源"
    ],
    "detail": "p/apple-health.html"
+  },
+  {
+   "id": "s-autosleep",
+   "name": "AutoSleep",
+   "url": "https://apps.apple.com/us/app/id1164801111",
+   "desc": "通过 Apple Watch 自动追踪睡眠，数据处理完全在本地，注重隐私。",
+   "cat": "软件应用",
+   "sub": "健康与健身",
+   "icon": "icons/s-autosleep.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "autosleep",
+   "pyi": "A",
+   "tags": [
+    "中文",
+    "免费"
+   ],
+   "detail": "p/autosleep.html"
   },
   {
    "id": "s-translatelocally",
@@ -24774,6 +24924,27 @@
     "免费"
    ],
    "detail": "p/fedora-atomic.html"
+  },
+  {
+   "id": "s-heartwatch",
+   "name": "HeartWatch",
+   "url": "https://apps.apple.com/us/app/id1062745479",
+   "desc": "闭源、只做 iOS，所以无追踪、无第三方代码、不上传这些说法靠的是开发者的信誉而不是可查验的代码。在这些限制之内，它是个专注的方式，把你 Apple Watch 采集的一切读出来，而不必有个分析 SDK 在旁边盯着。想要比 Apple 健康更丰富的心率和健身洞察，也宁可信一个小额付费应用而不是免费带广告的，它值得。可验证的隐私是你的门槛，闭源应用过不了。",
+   "cat": "软件应用",
+   "sub": "健康与健身",
+   "icon": "icons/s-heartwatch.png",
+   "src": [
+    "sec"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 40,
+   "py": "heartwatch",
+   "pyi": "H",
+   "tags": [
+    "中文"
+   ],
+   "detail": "p/heartwatch.html"
   },
   {
    "id": "s-gitlab",
@@ -82962,6 +83133,26 @@
    ]
   },
   {
+   "id": "l4315",
+   "name": "草料二维码生成器",
+   "url": "https://cli.im/",
+   "desc": "二维码生成相关站点",
+   "cat": "在线工具",
+   "sub": "二维码生成",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "caoliaoerweimashengchengqi",
+   "pyi": "clewmscq",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
    "id": "l4316",
    "name": "二维彩虹",
    "url": "https://www.erweicaihong.cn/",
@@ -87002,6 +87193,46 @@
    ]
   },
   {
+   "id": "l4626",
+   "name": "Foxok浏览器（￥6）支持油猴脚本",
+   "url": "https://apps.apple.com/cn/app/id1491605477",
+   "desc": "浏览器相关相关站点",
+   "cat": "软件应用",
+   "sub": "浏览器相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "foxokliulanqi6zhichiyouhoujiaoben",
+   "pyi": "fllq6zcyhjb",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l4627",
+   "name": "Focus浏览器（含内购）支持油猴脚本",
+   "url": "https://apps.apple.com/cn/app/id1631941898",
+   "desc": "浏览器相关相关站点",
+   "cat": "软件应用",
+   "sub": "浏览器相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "focusliulanqihanneigouzhichiyouhoujiaoben",
+   "pyi": "fllqhngzcyhjb",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
    "id": "l4629",
    "name": "X浏览器（支持安装脚本）",
    "url": "https://www.xbext.com/",
@@ -87077,6 +87308,26 @@
    "weight": 55,
    "py": "huhouliulanqiwuhuiyuanban",
    "pyi": "hhllqwhyb",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l4635",
+   "name": "亚瑟浏览器（含内购）投屏+下载最强浏览器",
+   "url": "https://apps.apple.com/cn/app/id1551893305",
+   "desc": "浏览器相关相关站点",
+   "cat": "软件应用",
+   "sub": "浏览器相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "yaseliulanqihanneigoutoupingxiazaizuiqiangliulanqi",
+   "pyi": "ysllqhngtpxzzqllq",
    "tags": [
     "中文"
    ]
@@ -87682,6 +87933,26 @@
    ]
   },
   {
+   "id": "l4694",
+   "name": "Purelibro",
+   "url": "https://apps.apple.com/cn/app/id1546612448",
+   "desc": "文档相关相关站点",
+   "cat": "软件应用",
+   "sub": "文档相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "purelibro",
+   "pyi": "p",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
    "id": "l4696",
    "name": "Gaaiho 文电通 PDF阅读器",
    "url": "https://store.gaaiho.cn/download/central.aspx",
@@ -87697,6 +87968,66 @@
    "weight": 55,
    "py": "gaaihowendiantongpdfyueduqi",
    "pyi": "gwdtpydq",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l4755",
+   "name": "SenPlayer（支持视频截图）",
+   "url": "https://apps.apple.com/cn/app/id6443975850",
+   "desc": "音视频相关相关站点",
+   "cat": "软件应用",
+   "sub": "音视频相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "senplayerzhichishipinjietu",
+   "pyi": "szcspjt",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l4756",
+   "name": "nPlayer（￥30.00）",
+   "url": "https://apps.apple.com/cn/app/id1116905928",
+   "desc": "音视频相关相关站点",
+   "cat": "软件应用",
+   "sub": "音视频相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "nplayer3000",
+   "pyi": "n",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l4757",
+   "name": "Aplayer（￥18.00）",
+   "url": "https://apps.apple.com/cn/app/id395680819",
+   "desc": "音视频相关相关站点",
+   "cat": "软件应用",
+   "sub": "音视频相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "aplayer1800",
+   "pyi": "a",
    "tags": [
     "中文"
    ]
@@ -90342,6 +90673,46 @@
    ]
   },
   {
+   "id": "l5249",
+   "name": "课程表（支持Widget）",
+   "url": "https://apps.apple.com/cn/app/id916497066",
+   "desc": "学习／健身相关站点",
+   "cat": "软件应用",
+   "sub": "学习／健身",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "kechengbiaozhichiwidget",
+   "pyi": "kcbzcw",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l5253",
+   "name": "一键抠图",
+   "url": "https://apps.apple.com/cn/app/id1631498311",
+   "desc": "图片相关相关站点",
+   "cat": "软件应用",
+   "sub": "图片相关",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "yijiankoutu",
+   "pyi": "yjkt",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
    "id": "l5266",
    "name": "Facetune",
    "url": "https://www.malavida.com/en/soft/facetune/android/",
@@ -90382,6 +90753,46 @@
    ]
   },
   {
+   "id": "l5285",
+   "name": "猫头鹰文件（支持SMB3）",
+   "url": "https://apps.apple.com/cn/app/id1638657012",
+   "desc": "文件管理／解压缩相关站点",
+   "cat": "软件应用",
+   "sub": "文件管理／解压缩",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "maotouyingwenjianzhichismb3",
+   "pyi": "mtywjzcs",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l5286",
+   "name": "FE文件管理器（支持SMB3）",
+   "url": "https://apps.apple.com/cn/app/id499470113",
+   "desc": "文件管理／解压缩相关站点",
+   "cat": "软件应用",
+   "sub": "文件管理／解压缩",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "fewenjianguanliqizhichismb3",
+   "pyi": "fwjglqzcs",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
    "id": "l5294",
    "name": "开屏跳过",
    "url": "https://touchhelper.zfdang.com/",
@@ -90417,6 +90828,46 @@
    "weight": 55,
    "py": "gkd",
    "pyi": "g",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l5297",
+   "name": "Stay（￥38）",
+   "url": "https://apps.apple.com/cn/app/id1591620171",
+   "desc": "屏蔽广告／跳过广告相关站点",
+   "cat": "软件应用",
+   "sub": "屏蔽广告／跳过广告",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "stay38",
+   "pyi": "s",
+   "tags": [
+    "中文"
+   ]
+  },
+  {
+   "id": "l5298",
+   "name": "Addons（￥28）",
+   "url": "https://apps.apple.com/cn/app/id6446811843",
+   "desc": "屏蔽广告／跳过广告相关站点",
+   "cat": "软件应用",
+   "sub": "屏蔽广告／跳过广告",
+   "icon": "",
+   "src": [
+    "axutongxue"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 55,
+   "py": "addons28",
+   "pyi": "a",
    "tags": [
     "中文"
    ]

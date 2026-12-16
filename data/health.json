@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1529,
+ "checked": 1537,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -10712,6 +10712,62 @@
    "url": "https://wiki.ubuntu.com/UncomplicatedFirewall",
    "result": "env",
    "http": "TIMEOUT"
+  },
+  {
+   "id": "s-loop-habit-tracker",
+   "name": "Loop Habit Tracker",
+   "url": "https://play.google.com/store/apps/details?id=org.isoron.uhabits",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "s-feeder",
+   "name": "Feeder",
+   "url": "https://play.google.com/store/apps/details?id=com.nononsenseapps.feeder.play",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "s-simple-keyboard",
+   "name": "Simple Keyboard",
+   "url": "https://play.google.com/store/apps/details?id=rkr.simplekeyboard.inputmethod",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "s-anysoftkeyboard",
+   "name": "AnySoftKeyboard",
+   "url": "https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "l0645",
+   "name": "福利资源网",
+   "url": "https://heeee.com",
+   "result": "env",
+   "http": "TIMEOUT"
+  },
+  {
+   "id": "s-indic-keyboard",
+   "name": "Indic Keyboard",
+   "url": "https://play.google.com/store/apps/details?id=org.smc.inputmethod.indic",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "s-autosleep",
+   "name": "AutoSleep",
+   "url": "https://apps.apple.com/us/app/id1164801111",
+   "result": "ok",
+   "http": 200
+  },
+  {
+   "id": "s-heartwatch",
+   "name": "HeartWatch",
+   "url": "https://apps.apple.com/us/app/id1062745479",
+   "result": "ok",
+   "http": 200
   }
  ]
 }
