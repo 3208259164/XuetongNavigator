@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1559,
+ "checked": 1529,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -1579,25 +1579,11 @@
    "http": 200
   },
   {
-   "id": "l0872",
-   "name": "盘搜吧·云盘资源",
-   "url": "https://www.panso678.com/?from=xiaozhongjishu",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0226",
    "name": "短剧查查网",
    "url": "https://duanjuchacha.com",
    "result": "env",
    "http": "SSLError"
-  },
-  {
-   "id": "l0231",
-   "name": "天天短剧库",
-   "url": "https://kdocs.cn/l/cqRbhqazOZHP",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0222",
@@ -1614,23 +1600,9 @@
    "http": 200
   },
   {
-   "id": "l0875",
-   "name": "网盘资源搜索",
-   "url": "https://www.pandashi8.com/?from=xiaozhongjishu",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0331",
    "name": "盘搜",
    "url": "https://so.252035.xyz",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0927",
-   "name": "聚盘搜",
-   "url": "https://www.panso567.com/?from=xiaozhongjishu",
    "result": "ok",
    "http": 200
   },
@@ -2013,13 +1985,6 @@
    "http": 200
   },
   {
-   "id": "l0877",
-   "name": "AI简历神器-UP简历",
-   "url": "https://upcv.tech/home?invite=INV19U3D35X",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0674",
    "name": "ico图标在线生成",
    "url": "https://www.ico51.cn",
@@ -2163,13 +2128,6 @@
    "id": "l0610",
    "name": "iPhone 参数大全",
    "url": "https://kylebing.cn/tools/iphone",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0142",
-   "name": "iterms – 写/审/改合同",
-   "url": "https://ai.iterms.com/chat?utm_source=aitool&amp;utm_medium=11&amp;utm_campaign=new_user",
    "result": "ok",
    "http": 200
   },
@@ -2377,13 +2335,6 @@
    "http": 200
   },
   {
-   "id": "l0139",
-   "name": "TRAE-AI 开发工程师",
-   "url": "https://www.trae.cn/sem/?utm_source=advertising&amp;utm_medium=yinghezhinan_ug_cpa&amp;utm_term=hw_trae_yinghezhinan",
-   "result": "blocked",
-   "http": 403
-  },
-  {
    "id": "l0069",
    "name": "Removebg",
    "url": "https://www.remove.bg/zh",
@@ -2461,13 +2412,6 @@
    "http": 200
   },
   {
-   "id": "l0620",
-   "name": "免费AI Excel公式生成器",
-   "url": "https://wand.tools/zh-CN",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0677",
    "name": "图片在线压缩",
    "url": "https://compressimage.io",
@@ -2506,13 +2450,6 @@
    "id": "l0578",
    "name": "小天短视频在线工具",
    "url": "https://www.xtdowner.com/index",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0573",
-   "name": "小红书去水印图片视频下载",
-   "url": "https://www.xhs-download.online/?from=xiaozhongjishu.com",
    "result": "ok",
    "http": 200
   },
@@ -2618,20 +2555,6 @@
    "id": "l0036",
    "name": "小鹿PDF",
    "url": "https://deerpdf.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0134",
-   "name": "办公小浣熊",
-   "url": "https://xiaohuanxiong.com/work/home?utm_source=blmay50",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0673",
-   "name": "朋友圈集赞生成器",
-   "url": "https://akarin.dev/WechatMomentScreenshot",
    "result": "ok",
    "http": 200
   },
@@ -2797,13 +2720,6 @@
    "http": 200
   },
   {
-   "id": "l0126",
-   "name": "讯飞翻译",
-   "url": "https://www.iflytranslate.com/?from=XFFY2017",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0023",
    "name": "计算器3000",
    "url": "https://jsq3000.com",
@@ -2902,13 +2818,6 @@
    "http": 200
   },
   {
-   "id": "l0873",
-   "name": "GPT官网国内直连",
-   "url": "https://www.chatwo.cn/list/#/register?inviter=PUW386",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0870",
    "name": "高校人才网",
    "url": "http://www.gaoxiaojob.com",
@@ -2975,13 +2884,6 @@
    "id": "l0922",
    "name": "MAGAZINELIB",
    "url": "https://magazinelib.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0874",
-   "name": "免翻GPT-Image-2",
-   "url": "https://www.katuai.cn/?from=xiaozhongjishu",
    "result": "ok",
    "http": 200
   },
@@ -3075,13 +2977,6 @@
    "url": "https://www.zhishikoo.com",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0394",
-   "name": "Paperpal – 英文论文写作助手",
-   "url": "https://paperpal.cn/?utm_source=yinghezhinan&amp;utm_medium=Banner&amp;utm_campaign=Banner",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0938",
@@ -4288,13 +4183,6 @@
    "http": 200
   },
   {
-   "id": "l0713",
-   "name": "Adobe全家桶下载",
-   "url": "https://www.yuque.com/books/share/0a375170-2bf9-460b-b0e2-a34134e384c1",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0681",
    "name": "WinNew",
    "url": "https://winnew.cn",
@@ -5002,13 +4890,6 @@
    "http": 200
   },
   {
-   "id": "l0307",
-   "name": "找剧",
-   "url": "https://zhaoju1.com/?utm_source=WZYY-yinghezhinan",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0309",
    "name": "拾光影视",
    "url": "https://tv.time1080.xyz",
@@ -5625,13 +5506,6 @@
    "http": 200
   },
   {
-   "id": "l1004",
-   "name": "动漫 4K 实时资源库",
-   "url": "https://www.kdocs.cn/l/cjmzHNuUU7kg",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0559",
    "name": "高清MP4",
    "url": "https://mp4fan.org",
@@ -5784,20 +5658,6 @@
    "url": "https://fangkong.cc",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0390",
-   "name": "堆友 – 无损放大图片",
-   "url": "https://d.design/?from=ab8",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0832",
-   "name": "歌曲宝",
-   "url": "https://www.gequbao.com/?from=www.xiaozhongjishu.com",
-   "result": "blocked",
-   "http": 403
   },
   {
    "id": "l0168",
@@ -6234,13 +6094,6 @@
    "http": 200
   },
   {
-   "id": "l0506",
-   "name": "Schoai",
-   "url": "https://schoai.cn/?invite_code=XZJS",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0087",
    "name": "机地游戏",
    "url": "https://www.jidiyouxi.com",
@@ -6545,13 +6398,6 @@
    "id": "s-mastodon",
    "name": "Mastodon",
    "url": "https://joinmastodon.org",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0271",
-   "name": "莆田潮牌鞋服–工厂货源",
-   "url": "https://xie.yixuev.com/?yinghe",
    "result": "ok",
    "http": 200
   },
@@ -7074,13 +6920,6 @@
    "http": 200
   },
   {
-   "id": "s-loop-habit-tracker",
-   "name": "Loop Habit Tracker",
-   "url": "https://play.google.com/store/apps/details?id=org.isoron.uhabits",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "s-lemmy",
    "name": "Lemmy",
    "url": "https://join-lemmy.org/instances",
@@ -7175,13 +7014,6 @@
    "id": "s-workrave",
    "name": "Workrave",
    "url": "https://workrave.org",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-feeder",
-   "name": "Feeder",
-   "url": "https://play.google.com/store/apps/details?id=com.nononsenseapps.feeder.play",
    "result": "ok",
    "http": 200
   },
@@ -7350,13 +7182,6 @@
    "id": "s-neomutt",
    "name": "NeoMutt",
    "url": "https://neomutt.org",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-simple-keyboard",
-   "name": "Simple Keyboard",
-   "url": "https://play.google.com/store/apps/details?id=rkr.simplekeyboard.inputmethod",
    "result": "ok",
    "http": 200
   },
@@ -7546,13 +7371,6 @@
    "id": "s-gopass",
    "name": "gopass",
    "url": "https://www.gopass.pw",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-anysoftkeyboard",
-   "name": "AnySoftKeyboard",
-   "url": "https://play.google.com/store/apps/details?id=com.menny.android.anysoftkeyboard",
    "result": "ok",
    "http": 200
   },
@@ -7788,13 +7606,6 @@
    "http": 200
   },
   {
-   "id": "l0645",
-   "name": "福利资源网",
-   "url": "https://heeee.com",
-   "result": "env",
-   "http": "TIMEOUT"
-  },
-  {
    "id": "s-iobroker",
    "name": "ioBroker",
    "url": "https://www.iobroker.net",
@@ -7917,13 +7728,6 @@
    "id": "s-euki",
    "name": "Euki",
    "url": "https://eukiapp.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-indic-keyboard",
-   "name": "Indic Keyboard",
-   "url": "https://play.google.com/store/apps/details?id=org.smc.inputmethod.indic",
    "result": "ok",
    "http": 200
   },
@@ -8099,13 +7903,6 @@
    "id": "s-bahnhof-cloud",
    "name": "Bahnhof Cloud",
    "url": "https://bahnhof.cloud/en",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-autosleep",
-   "name": "AutoSleep",
-   "url": "https://apps.apple.com/us/app/id1164801111",
    "result": "ok",
    "http": 200
   },
@@ -8358,13 +8155,6 @@
    "id": "s-edge",
    "name": "Edge",
    "url": "https://edge.app",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-heartwatch",
-   "name": "HeartWatch",
-   "url": "https://apps.apple.com/us/app/id1062745479",
    "result": "ok",
    "http": 200
   },
