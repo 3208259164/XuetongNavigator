@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1652,
+ "checked": 1559,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -1397,34 +1397,6 @@
    "http": 200
   },
   {
-   "id": "l0417",
-   "name": "0-10岁幼儿英语启蒙动画片",
-   "url": "https://pan.quark.cn/s/80ba9cc74393",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0414",
-   "name": "37门外语小语种零基础学习",
-   "url": "https://pan.quark.cn/s/41379b1b1b5e",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0409",
-   "name": "100部+经典老电影修复版合集",
-   "url": "https://pan.baidu.com/s/12pCaZOjaH0OCgMGQZK2Y_Q?pwd=yfy4",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0405",
-   "name": "30+热门经典漫画合集·火影·海贼等",
-   "url": "https://pan.baidu.com/s/112RulnZbcRWfFpVHdYYIQg?pwd=y9fj",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0533",
    "name": "八千网址导航",
    "url": "https://www.8kmm.com",
@@ -1435,13 +1407,6 @@
    "id": "l0350",
    "name": "A控屋",
    "url": "https://akongwu.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0427",
-   "name": "4K·8K·超清·壁纸合集29G",
-   "url": "https://pan.baidu.com/s/1gZ0fcLh_6bjZhaSpRZs7Lg?pwd=qwrg",
    "result": "ok",
    "http": 200
   },
@@ -1460,13 +1425,6 @@
    "http": 200
   },
   {
-   "id": "l0410",
-   "name": "60部最适合学习英语电影(中英字幕)",
-   "url": "https://pan.baidu.com/s/1I9r-dLQT65BUNq7678vjDg?pwd=y7av",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0344",
    "name": "GGPan",
    "url": "https://ggpan.com",
@@ -1481,39 +1439,11 @@
    "http": 200
   },
   {
-   "id": "l0422",
-   "name": "DJ·串烧·粤语·车载·音乐",
-   "url": "https://pan.xunlei.com/s/VP3f4XVE9Aal4TB0WPM6EkfTA1?pwd=svuv",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0425",
-   "name": "890+部经典传统相声合集",
-   "url": "https://pan.baidu.com/s/1fDfnt2oKXTjMTvC1MVUIwA?pwd=62th",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0207",
    "name": "502book",
    "url": "https://502book.com",
    "result": "env",
    "http": "TIMEOUT"
-  },
-  {
-   "id": "l0411",
-   "name": "NBA历年经典比赛集合",
-   "url": "https://pan.xunlei.com/s/VP3f4cr7h6T4WThh_m6sXsl6A1?pwd=u2sq",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0415",
-   "name": "B站高质量付费课合集 (全) 夸克",
-   "url": "https://pan.quark.cn/s/631e479acd90",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0332",
@@ -1544,30 +1474,9 @@
    "http": 403
   },
   {
-   "id": "l0407",
-   "name": "人生必看纪录片500+合集",
-   "url": "https://pan.quark.cn/s/13429ba0f372",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0343",
    "name": "团长资源",
    "url": "https://trex.tzfile.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0404",
-   "name": "Zlibrary·安娜·千万书库·APP下载",
-   "url": "https://pan.quark.cn/s/e9fae4259281",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0421",
-   "name": "700本世界名著英汉双语版",
-   "url": "https://pan.baidu.com/s/1-amgfJJ8NBjrFh9tIESb4A?pwd=gejs",
    "result": "ok",
    "http": 200
   },
@@ -1600,13 +1509,6 @@
    "http": 200
   },
   {
-   "id": "l0419",
-   "name": "古籍·国学·绝版书·考古·资料",
-   "url": "https://pan.xunlei.com/s/VP3f48c-5o5CDmtfg0_l_Fu2A1?pwd=cgwj",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0333",
    "name": "宅男网盘",
    "url": "https://v.time1080.xyz",
@@ -1628,27 +1530,6 @@
    "http": 200
   },
   {
-   "id": "l0420",
-   "name": "天涯神贴·电子书·听书·公开课",
-   "url": "https://pan.xunlei.com/s/VP3f3Q6JGvuM14O3-pn7VHqSA1?pwd=mbem",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0418",
-   "name": "当代人的齐民要术《高性价比人生指南》 夸克",
-   "url": "https://pan.quark.cn/s/5fd2655aa81d",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0403",
-   "name": "影视动漫漫画小说·安卓IOS·APP合集",
-   "url": "https://pan.quark.cn/s/5cfe4c2dee1b",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0338",
    "name": "库库光影",
    "url": "https://m.kzzy.fun",
@@ -1659,13 +1540,6 @@
    "id": "l0380",
    "name": "海绵小站",
    "url": "https://www.hmxz.org",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0416",
-   "name": "抖音付费视频课合集 夸克",
-   "url": "https://pan.quark.cn/s/735cc683215c",
    "result": "ok",
    "http": 200
   },
@@ -1691,23 +1565,9 @@
    "http": 200
   },
   {
-   "id": "l0426",
-   "name": "戏曲·相声·评书音频合集",
-   "url": "https://pan.baidu.com/s/1BpC_TfKnATVB2ZHIKxaI8w?pwd=rumj",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0928",
    "name": "盘友圈",
    "url": "https://panyq.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0406",
-   "name": "植物单机·端游·Switch游戏&模拟器",
-   "url": "https://pan.quark.cn/s/1e1e4f1bf254",
    "result": "ok",
    "http": 200
   },
@@ -1722,20 +1582,6 @@
    "id": "l0872",
    "name": "盘搜吧·云盘资源",
    "url": "https://www.panso678.com/?from=xiaozhongjishu",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0412",
-   "name": "日韩女团·综艺视频·演唱会",
-   "url": "https://pan.xunlei.com/s/VP3f4mehfypxC1JRZRMH40yYA1?pwd=3whx",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0408",
-   "name": "电影美剧电视剧豆瓣Top250",
-   "url": "https://pan.xunlei.com/s/VOxVUlqkG1ZlukHdp4DqeBNsA1?pwd=iy7c",
    "result": "ok",
    "http": 200
   },
@@ -1768,13 +1614,6 @@
    "http": 200
   },
   {
-   "id": "l0424",
-   "name": "白噪音助眠视频直播合集",
-   "url": "https://pan.baidu.com/s/153JM_haMBzUU8ePh9h21CA?pwd=kb59",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0875",
    "name": "网盘资源搜索",
    "url": "https://www.pandashi8.com/?from=xiaozhongjishu",
@@ -1796,23 +1635,9 @@
    "http": 200
   },
   {
-   "id": "l0428",
-   "name": "红闲抖淘拼·店铺·带货·副业",
-   "url": "https://pan.xunlei.com/s/VP3f3tztrtNEsH8ttGyRSq1iA1?pwd=w3r3",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0353",
    "name": "追新番",
    "url": "https://www.fanxinzhui.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0423",
-   "name": "粤语老歌香港怀旧歌曲合集",
-   "url": "https://pan.baidu.com/s/1ITdoHj4W-sfC9KEYYt13hg?pwd=p9ub",
    "result": "ok",
    "http": 200
   },
@@ -1845,44 +1670,9 @@
    "http": 200
   },
   {
-   "id": "l1005",
-   "name": "B站充电视频合集 一",
-   "url": "https://pan.quark.cn/s/ae340c00310f",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l1007",
-   "name": "B站充电视频合集 三",
-   "url": "https://pan.quark.cn/s/74535d4a875a",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l1006",
-   "name": "B站充电视频合集 二",
-   "url": "https://pan.quark.cn/s/b6cc3ba876d1",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l1009",
-   "name": "B站充电视频合集 五",
-   "url": "https://pan.quark.cn/s/051f39432cc3",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0501",
    "name": "[翻] ChatPDF",
    "url": "https://www.chatpdf.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0413",
-   "name": "TED演讲视频+文稿（精选）",
-   "url": "https://pan.xunlei.com/s/VOzQCOQJz1b4VwXv7anMUdudA1?pwd=2hyk",
    "result": "ok",
    "http": 200
   },
@@ -1908,23 +1698,9 @@
    "http": 200
   },
   {
-   "id": "l1010",
-   "name": "B站充电视频合集 六",
-   "url": "https://pan.quark.cn/s/b1a56d0c7715",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0149",
    "name": "AI一键换脸",
    "url": "https://imgai.ai/zh",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l1008",
-   "name": "B站充电视频合集 四",
-   "url": "https://pan.quark.cn/s/0a5db3164a8b",
    "result": "ok",
    "http": 200
   },
@@ -2188,13 +1964,6 @@
    "http": "SSLError"
   },
   {
-   "id": "l0131",
-   "name": "AniShort",
-   "url": "https://anishort.cgref.cn/s/59ngrmgkr2",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0680",
    "name": "FixMyPhoto",
    "url": "https://www.fixmyphoto.ai",
@@ -2275,13 +2044,6 @@
    "id": "l0575",
    "name": "GreenVideo",
    "url": "https://greenvideo.cc",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0144",
-   "name": "Laper",
-   "url": "https://laper.cgref.cn/s/59ngv85nr2",
    "result": "ok",
    "http": 200
   },
@@ -2401,13 +2163,6 @@
    "id": "l0610",
    "name": "iPhone 参数大全",
    "url": "https://kylebing.cn/tools/iphone",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0122",
-   "name": "Loomy",
-   "url": "https://loomy.cgref.cn/web",
    "result": "ok",
    "http": 200
   },
@@ -2580,25 +2335,11 @@
    "http": 200
   },
   {
-   "id": "l0140",
-   "name": "SpeedAI",
-   "url": "https://speedai.cgref.cn/s/31le0mokoq",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0622",
    "name": "临时邮箱",
    "url": "https://www.linshi-email.com",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0128",
-   "name": "LibTV视频创作",
-   "url": "https://libtv.cgref.cn/s/l3mnzlleo1",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0003",
@@ -2702,13 +2443,6 @@
    "id": "l0024",
    "name": "Z2H字帖",
    "url": "https://z2h.cn",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0127",
-   "name": "PixPix",
-   "url": "https://pixpix.cgref.cn/s/rpex8o3n90",
    "result": "ok",
    "http": 200
   },
@@ -2902,13 +2636,6 @@
    "http": 200
   },
   {
-   "id": "l0130",
-   "name": "updream",
-   "url": "https://updream.cgref.cn/s/41evwogkv8",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0053",
    "name": "求原图",
    "url": "https://ynvan.com",
@@ -2965,13 +2692,6 @@
    "http": 200
   },
   {
-   "id": "l0124",
-   "name": "创编一体的Agent",
-   "url": "https://seko.cgref.cn/s/50k9g58ng6",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0066",
    "name": "科技微讯图片拼接",
    "url": "https://kejiweixun.com/tools/merge-images",
@@ -2984,13 +2704,6 @@
    "url": "https://mdgjx.com",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0391",
-   "name": "流星Ai",
-   "url": "https://xingliu.cgref.cn/s/qyk4lv8e87",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0025",
@@ -3077,13 +2790,6 @@
    "http": 200
   },
   {
-   "id": "l0151",
-   "name": "火山引擎",
-   "url": "https://volcengine.cgref.cn/s/p3kq8xwkol",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0869",
    "name": "电鸭社区",
    "url": "https://eleduck.com",
@@ -3101,13 +2807,6 @@
    "id": "l0023",
    "name": "计算器3000",
    "url": "https://jsq3000.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0150",
-   "name": "白日梦 – 生成视频、动漫片",
-   "url": "https://aibrm.cgref.cn/s/vzdkjmok1r",
    "result": "ok",
    "http": 200
   },
@@ -3140,13 +2839,6 @@
    "http": "TIMEOUT"
   },
   {
-   "id": "l0147",
-   "name": "爱派 – 本地Manus",
-   "url": "https://aipyaipy.cgref.cn/s/6j7n607n1g",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0031",
    "name": "食用手册",
    "url": "https://cook.yunyoujun.cn",
@@ -3175,23 +2867,9 @@
    "http": 200
   },
   {
-   "id": "l0141",
-   "name": "讯飞绘文 – 选题、配图、成文",
-   "url": "https://turbodesk.cgref.cn/s/59ngpq4nr2",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0878",
    "name": "超强PDF编辑器",
    "url": "https://www.updf.cn/?channel=flora-23113&amp;utm_source=xzjishuku&amp;utm_medium=web-xiaozhong&amp;utm_campaign=fchr202609",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0138",
-   "name": "码上飞 – 开发应用",
-   "url": "https://codeflying.cgref.cn/s/920eppqew1",
    "result": "ok",
    "http": 200
   },
@@ -3208,13 +2886,6 @@
    "url": "https://poe.com",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0152",
-   "name": "讯飞智作",
-   "url": "https://xfzhizuo.cgref.cn/s/o1zn5v2kqm",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0397",
@@ -3259,23 +2930,9 @@
    "http": 403
   },
   {
-   "id": "l0153",
-   "name": "超级简历",
-   "url": "https://wondercv.cgref.cn/s/6j7n64me1g",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0392",
    "name": "讯飞星辰MaaS",
    "url": "https://maas.xfyun.cn/modelSquare?ch=maas-lm-5X9t",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0489",
-   "name": "37门小语种全套自学精品资料 夸克",
-   "url": "https://pan.quark.cn/s/8c5a78763c5f",
    "result": "ok",
    "http": 200
   },
@@ -3308,30 +2965,9 @@
    "http": 200
   },
   {
-   "id": "l0486",
-   "name": "AI大模型应用+行业报告合集 夸克",
-   "url": "https://pan.quark.cn/s/a12bc7ad017e",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0495",
    "name": "天工大模型",
    "url": "https://tiangong.kunlun.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0485",
-   "name": "ChinaTextbook 电子教材合集 夸克",
-   "url": "https://pan.quark.cn/s/4bef0d13d8d0",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0137",
-   "name": "蛙蛙Ai写作",
-   "url": "https://wawawriter.cgref.cn/s/omkl0ywk4d",
    "result": "ok",
    "http": 200
   },
@@ -3346,13 +2982,6 @@
    "id": "l0874",
    "name": "免翻GPT-Image-2",
    "url": "https://www.katuai.cn/?from=xiaozhongjishu",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0396",
-   "name": "龙虾Ai云端助手",
-   "url": "https://astron-claw.cgref.cn/s/ydqndqre2z",
    "result": "ok",
    "http": 200
   },
@@ -3374,13 +3003,6 @@
    "id": "l0913",
    "name": "TypeLit",
    "url": "https://www.typelit.io",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0487",
-   "name": "keep运动健身教程合集 夸克",
-   "url": "https://pan.quark.cn/s/0eb3a159acf6",
    "result": "ok",
    "http": 200
   },
@@ -3458,13 +3080,6 @@
    "id": "l0394",
    "name": "Paperpal – 英文论文写作助手",
    "url": "https://paperpal.cn/?utm_source=yinghezhinan&amp;utm_medium=Banner&amp;utm_campaign=Banner",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0154",
-   "name": "音述Ai",
-   "url": "https://yinshu.cgref.cn/s/6jgemxonmy",
    "result": "ok",
    "http": 200
   },
@@ -3574,13 +3189,6 @@
    "http": 200
   },
   {
-   "id": "l0399",
-   "name": "夸百迅网盘扩容&不限速教程",
-   "url": "https://pan.quark.cn/s/ed5e9ce64d54",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0919",
    "name": "声同小语种",
    "url": "http://www.somdom.com",
@@ -3672,13 +3280,6 @@
    "http": 200
   },
   {
-   "id": "l0490",
-   "name": "编程开发付费课程合集大全 夸克",
-   "url": "https://pan.quark.cn/s/3d1e853a5702",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0510",
    "name": "洛谷",
    "url": "https://www.luogu.com.cn",
@@ -3733,13 +3334,6 @@
    "url": "http://open.sina.com.cn",
    "result": "server_error",
    "http": 502
-  },
-  {
-   "id": "l0488",
-   "name": "股票投资/理财教程精选 夸克",
-   "url": "https://pan.quark.cn/s/9027d01cdccb",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0698",
@@ -4638,13 +4232,6 @@
    "http": 200
   },
   {
-   "id": "l0483",
-   "name": "Adobe 全家桶资源合集 夸克",
-   "url": "https://pan.quark.cn/s/53a40ab26c61",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0712",
    "name": "MAC小站",
    "url": "https://macxz.top",
@@ -4715,30 +4302,9 @@
    "http": 200
   },
   {
-   "id": "l0478",
-   "name": "TikTok安卓版 (全球版&亚洲版) 夸克",
-   "url": "https://pan.quark.cn/s/c69fca05a0ab",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0482",
-   "name": "windows系统下载工具 夸克",
-   "url": "https://pan.quark.cn/s/ecba859d914f",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0860",
    "name": "Localization",
    "url": "http://www.th-sjy.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0484",
-   "name": "WPS Office 资源合集 夸克",
-   "url": "https://pan.quark.cn/s/ec1847c17776",
    "result": "ok",
    "http": 200
   },
@@ -4757,27 +4323,6 @@
    "http": 200
   },
   {
-   "id": "l0481",
-   "name": "剪映全平台解锁版 (Win/Mac/安卓/iOS) 夸克",
-   "url": "https://pan.quark.cn/s/7dc6f371fa22",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0475",
-   "name": "吾爱破解精品软件合集 夸克",
-   "url": "https://pan.quark.cn/s/84aa4d5d58a6",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0477",
-   "name": "哔哩哔哩大会员版 (去广告·解锁大会员·4K) 夸克",
-   "url": "https://pan.quark.cn/s/4127a2c3e74e",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0643",
    "name": "剪映-爆款剪辑软件",
    "url": "https://lf3-package.vlabstatic.com/obj/faceu-packages/installer/jianying_jianyingpro_xzjs_1.2.18_installer.exe",
@@ -4788,13 +4333,6 @@
    "id": "l0907",
    "name": "小众软件",
    "url": "https://www.appinn.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0479",
-   "name": "喜马拉雅 (解锁VIP会员) 夸克",
-   "url": "https://pan.quark.cn/s/1c121752964b",
    "result": "ok",
    "http": 200
   },
@@ -4904,20 +4442,6 @@
    "http": 403
   },
   {
-   "id": "l0480",
-   "name": "百度网盘 (纯净版·解锁会员) 夸克",
-   "url": "https://pan.quark.cn/s/2c0197c6cc7a",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0476",
-   "name": "笔趣阁黑色版 夸克",
-   "url": "https://pan.quark.cn/s/de6891198891",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l1087",
    "name": "Edge 加载项",
    "url": "https://microsoftedge.microsoft.com/addons/",
@@ -5009,13 +4533,6 @@
    "http": 200
   },
   {
-   "id": "l0015",
-   "name": "电影侠",
-   "url": "https://wwaoc.lanzoub.com/dianyingxia",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0013",
    "name": "追剧、直播、小说漫画、音乐为一体的追剧APP",
    "url": "https://nq666.net",
@@ -5026,13 +4543,6 @@
    "id": "l1093",
    "name": "脚本猫",
    "url": "https://scriptcat.org/",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0014",
-   "name": "闪剧",
-   "url": "https://wwaoc.lanzoub.com/shanju-app",
    "result": "ok",
    "http": 200
   },
@@ -6066,13 +5576,6 @@
    "http": 200
   },
   {
-   "id": "l0466",
-   "name": "10万首音乐歌曲全类目合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6lXUAjV1C-Oax7dP9l6KA1?pwd=smtw",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0213",
    "name": "GD音乐台",
    "url": "https://music.gdstudio.org",
@@ -6206,13 +5709,6 @@
    "http": 200
   },
   {
-   "id": "l0464",
-   "name": "U盘无损音质车载音乐 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ03IITF6camJibe4KodYYA1?pwd=4jqu",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0170",
    "name": "凤梨音乐",
    "url": "https://www.flmp3.pro",
@@ -6230,27 +5726,6 @@
    "id": "l0843",
    "name": "在线架子鼓",
    "url": "https://www.sequencer64.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0472",
-   "name": "刀郎全部无损单曲合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ0dSYAjV1C-Oax7dP5BjoA1?pwd=gt2g",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0473",
-   "name": "凤凰传奇无损单曲合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ0tQmhQVfWfBKdyaD-OXaA1?pwd=7m42",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0469",
-   "name": "华语乐坛5000首无损歌曲大合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6zktS48pj1UpE5UlYS61A1?pwd=q9vy",
    "result": "ok",
    "http": 200
   },
@@ -6300,13 +5775,6 @@
    "id": "l0164",
    "name": "我爱无损音乐网",
    "url": "http://www.52wusun.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0470",
-   "name": "串烧舞曲大合集(单首1小时左右) 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ7Jr5QNWyE8hqC3Ephor9A1?pwd=6xus",
    "result": "ok",
    "http": 200
   },
@@ -6367,13 +5835,6 @@
    "http": 200
   },
   {
-   "id": "l0467",
-   "name": "最新精整无损音乐专题896GB 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6qVtkzdKuMYT5hKyl4ynA1?pwd=danp",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0176",
    "name": "漫音社",
    "url": "https://www.acgjc.com",
@@ -6384,13 +5845,6 @@
    "id": "l0167",
    "name": "溜声音乐",
    "url": "http://www.6sing.top",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0378",
-   "name": "柠檬音乐",
-   "url": "https://wwaoc.lanzoub.com/nmyy",
    "result": "ok",
    "http": 200
   },
@@ -6407,13 +5861,6 @@
    "url": "https://xmwav.net",
    "result": "blocked",
    "http": 444
-  },
-  {
-   "id": "l0471",
-   "name": "抖音热歌排行榜620首 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ7Rj9pT6x1PCNGbLk-q1lA1?pwd=8d8f",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0844",
@@ -6454,13 +5901,6 @@
    "id": "l0163",
    "name": "糖果无损",
    "url": "https://www.tgws.cc",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0474",
-   "name": "周杰伦无损专辑+单曲 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ1fLaUQ--SjetWw7Eln2AA1?pwd=aqs9",
    "result": "ok",
    "http": 200
   },
@@ -6528,13 +5968,6 @@
    "http": 200
   },
   {
-   "id": "l0465",
-   "name": "网易云黑胶VIP歌曲 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ08nRI8XO1LJ7bAIuGTTtA1?pwd=ug5h",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0169",
    "name": "音乐坊",
    "url": "https://yyfang.top",
@@ -6566,13 +5999,6 @@
    "id": "l0078",
    "name": "Flash保存计划",
    "url": "https://flash.homes",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0459",
-   "name": "FC/MD/SFC家用机游戏集 夸克",
-   "url": "https://pan.quark.cn/s/e784c4bb4c29",
    "result": "ok",
    "http": 200
   },
@@ -6661,13 +6087,6 @@
    "http": 200
   },
   {
-   "id": "l0468",
-   "name": "华语经典流行老歌1900首合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6vHKZy8T7jdl4Lm5WfnQA1?pwd=8jrv",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0103",
    "name": "XDGAME",
    "url": "https://xdgame.io",
@@ -6685,13 +6104,6 @@
    "id": "l0081",
    "name": "Y8游戏",
    "url": "https://zh.y8.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0457",
-   "name": "PC端游白嫖中文游戏大全 夸克",
-   "url": "https://pan.quark.cn/s/25d81c4f6102",
    "result": "ok",
    "http": 200
   },
@@ -6720,20 +6132,6 @@
    "id": "l0177",
    "name": "MusicEnc",
    "url": "https://www.musicenc.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0461",
-   "name": "PSV/PSP/GBA精品中文集 夸克",
-   "url": "https://pan.quark.cn/s/2624d0491201",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0456",
-   "name": "Switch游戏大库+模拟器 夸克",
-   "url": "https://pan.quark.cn/s/a40c40419171",
    "result": "ok",
    "http": 200
   },
@@ -6801,13 +6199,6 @@
    "http": 200
   },
   {
-   "id": "l0460",
-   "name": "任天堂3DS/WSC掌机合集 夸克",
-   "url": "https://pan.quark.cn/s/09a6557c0c76",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0108",
    "name": "梨子乐游戏",
    "url": "https://lzlgo.com",
@@ -6853,13 +6244,6 @@
    "id": "l0087",
    "name": "机地游戏",
    "url": "https://www.jidiyouxi.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0462",
-   "name": "帝国时代 历代全版本合集 夸克",
-   "url": "https://pan.quark.cn/s/1ecbbf617e5b",
    "result": "ok",
    "http": 200
   },
@@ -6946,13 +6330,6 @@
    "url": "https://www.v2ex.com",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0458",
-   "name": "红警/帝国/植物大战单机集 夸克",
-   "url": "https://pan.quark.cn/s/e58d70bd45c3",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0865",
@@ -9713,13 +9090,6 @@
    "http": 200
   },
   {
-   "id": "s-ap-smspool",
-   "name": "SMSPool",
-   "url": "https://www.smspool.net",
-   "result": "blocked",
-   "http": 403
-  },
-  {
    "id": "s-ap-silent-link",
    "name": "Silent.link",
    "url": "https://silent.link",
@@ -9737,13 +9107,6 @@
    "id": "s-ap-jmp-chat",
    "name": "Jmp.chat",
    "url": "https://jmp.chat",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "s-ap-monerosms",
-   "name": "MoneroSMS",
-   "url": "https://monerosms.com",
    "result": "ok",
    "http": 200
   },
@@ -10952,13 +10315,6 @@
    "http": 200
   },
   {
-   "id": "l0402",
-   "name": "全球短信验证接码 & Claude注册教程",
-   "url": "https://herosms.2rdh.com/",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l1127",
    "name": "Perchance",
    "url": "https://perchance.org/welcome",
@@ -11242,13 +10598,6 @@
    "id": "l1155",
    "name": "Open Library 开放图书馆",
    "url": "https://openlibrary.org",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0401",
-   "name": "给梨加速器 & 终身免费专线加速",
-   "url": "https://pan.quark.cn/s/f55d41cf6e62",
    "result": "ok",
    "http": 200
   },

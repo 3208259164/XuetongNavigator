@@ -1,5 +1,5 @@
 {
- "count": 5475,
+ "count": 5102,
  "updated": "2026-12-16",
  "cats": [
   "推荐",
@@ -4282,176 +4282,6 @@
    ]
   },
   {
-   "id": "l0417",
-   "name": "0-10岁幼儿英语启蒙动画片",
-   "url": "https://pan.quark.cn/s/80ba9cc74393",
-   "desc": "面向 0-10 岁幼儿的英语启蒙动画合集。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0417.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "suiyoueryingyuqimengdonghuapian",
-   "pyi": "syeyyqmdhp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0409",
-   "name": "100部+经典老电影修复版合集",
-   "url": "https://pan.baidu.com/s/12pCaZOjaH0OCgMGQZK2Y_Q?pwd=yfy4",
-   "desc": "收录 100 余部经典老电影的修复版本。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0409.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "bujingdianlaodianyingxiufubanheji",
-   "pyi": "bjdldyxfbhj",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0405",
-   "name": "30+热门经典漫画合集·火影·海贼等",
-   "url": "https://pan.baidu.com/s/112RulnZbcRWfFpVHdYYIQg?pwd=y9fj",
-   "desc": "收录 30 余部热门经典漫画，含《火影忍者》《海贼王》等。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0405.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "remenjingdianmanhuahejihuoyinghaizeideng",
-   "pyi": "rmjdmhhjhyhzd",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0414",
-   "name": "37门外语小语种零基础学习",
-   "url": "https://pan.quark.cn/s/41379b1b1b5e",
-   "desc": "37 门外语的小语种零基础学习资料。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0414.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "menwaiyuxiaoyuzhonglingjichuxuexi",
-   "pyi": "mwyxyzljcxx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0427",
-   "name": "4K·8K·超清·壁纸合集29G",
-   "url": "https://pan.baidu.com/s/1gZ0fcLh_6bjZhaSpRZs7Lg?pwd=qwrg",
-   "desc": "4K／8K 超高清壁纸合集，约 29GB。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0427.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "chaoqingbizhiheji",
-   "pyi": "cqbzhj",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0410",
-   "name": "60部最适合学习英语电影(中英字幕)",
-   "url": "https://pan.baidu.com/s/1I9r-dLQT65BUNq7678vjDg?pwd=y7av",
-   "desc": "60 部适合英语学习的电影，配中英字幕。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0410.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "buzuishihexuexiyingyudianyingzhongyingzi",
-   "pyi": "bzshxxyydyzyzm",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0421",
-   "name": "700本世界名著英汉双语版",
-   "url": "https://pan.baidu.com/s/1-amgfJJ8NBjrFh9tIESb4A?pwd=gejs",
-   "desc": "700 本世界名著的英汉双语版本。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0421.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "benshijiemingzhuyinghanshuangyuban",
-   "pyi": "bsjmzyhsyb",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0425",
-   "name": "890+部经典传统相声合集",
-   "url": "https://pan.baidu.com/s/1fDfnt2oKXTjMTvC1MVUIwA?pwd=62th",
-   "desc": "收录 890 余部经典传统相声音频。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0425.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "bujingdianchuantongxiangshengheji",
-   "pyi": "bjdctxshj",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
    "id": "l0350",
    "name": "A控屋",
    "url": "https://akongwu.com",
@@ -4469,49 +4299,6 @@
    "weight": 78,
    "py": "kongwu",
    "pyi": "kw",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0415",
-   "name": "B站高质量付费课合集 (全) 夸克",
-   "url": "https://pan.quark.cn/s/631e479acd90",
-   "desc": "哔哩哔哩平台的付费课程合集。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0415.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "zhangaozhiliangfufeikehejiquankuake",
-   "pyi": "zgzlffkhjqkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0422",
-   "name": "DJ·串烧·粤语·车载·音乐",
-   "url": "https://pan.xunlei.com/s/VP3f4XVE9Aal4TB0WPM6EkfTA1?pwd=svuv",
-   "desc": "DJ·串烧·粤语·车载·音乐，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0422.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "chuanshaoyueyuchezaiyinyue",
-   "pyi": "csyyczyy",
    "tags": [
     "中文",
     "免费"
@@ -4587,27 +4374,6 @@
    ]
   },
   {
-   "id": "l0411",
-   "name": "NBA历年经典比赛集合",
-   "url": "https://pan.xunlei.com/s/VP3f4cr7h6T4WThh_m6sXsl6A1?pwd=u2sq",
-   "desc": "NBA历年经典比赛集合，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0411.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "linianjingdianbisaijihe",
-   "pyi": "lnjdbsjh",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0334",
    "name": "Showpaw",
    "url": "https://www.showpaw.xyz",
@@ -4626,27 +4392,6 @@
    "weight": 78,
    "py": "showpaw",
    "pyi": "S",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0413",
-   "name": "TED演讲视频+文稿（精选）",
-   "url": "https://pan.xunlei.com/s/VOzQCOQJz1b4VwXv7anMUdudA1?pwd=2hyk",
-   "desc": "TED演讲视频+文稿（精选），收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0413.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "yanjiangshipinwengaojingxuan",
-   "pyi": "yjspwgjx",
    "tags": [
     "中文",
     "免费"
@@ -4673,46 +4418,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0404",
-   "name": "Zlibrary·安娜·千万书库·APP下载",
-   "url": "https://pan.quark.cn/s/e9fae4259281",
-   "desc": "Z-Library、安娜的档案等电子书库的客户端，含千万级书库入口。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0404.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "annaqianwanshukuxiazai",
-   "pyi": "anqwskxz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0407",
-   "name": "人生必看纪录片500+合集",
-   "url": "https://pan.quark.cn/s/13429ba0f372",
-   "desc": "500 余部纪录片合集。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0407.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "renshengbikanjilupianheji",
-   "pyi": "rsbkjlphj",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -4809,27 +4514,6 @@
    ]
   },
   {
-   "id": "l0419",
-   "name": "古籍·国学·绝版书·考古·资料",
-   "url": "https://pan.xunlei.com/s/VP3f48c-5o5CDmtfg0_l_Fu2A1?pwd=cgwj",
-   "desc": "古籍·国学·绝版书·考古·资料，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0419.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "gujiguoxuejuebanshukaoguziliao",
-   "pyi": "gjgxjbskgzl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0932",
    "name": "喵狸盘搜",
    "url": "https://www.alipansou.com",
@@ -4895,27 +4579,6 @@
    "pyi": "ttdjk",
    "tags": [
     "中文"
-   ]
-  },
-  {
-   "id": "l0420",
-   "name": "天涯神贴·电子书·听书·公开课",
-   "url": "https://pan.xunlei.com/s/VP3f3Q6JGvuM14O3-pn7VHqSA1?pwd=mbem",
-   "desc": "天涯神贴·电子书·听书·公开课，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0420.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "tianyashentiedianzishutingshugongkaike",
-   "pyi": "tystdzstsgkk",
-   "tags": [
-    "中文",
-    "免费"
    ]
   },
   {
@@ -5033,71 +4696,6 @@
    ]
   },
   {
-   "id": "l0418",
-   "name": "当代人的齐民要术《高性价比人生指南》 夸克",
-   "url": "https://pan.quark.cn/s/5fd2655aa81d",
-   "desc": "《高性价比人生指南》电子书。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0418.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "dangdairendeqiminyaoshugaoxingjiabirensh",
-   "pyi": "ddrdqmysgxjbrsznkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0403",
-   "name": "影视动漫漫画小说·安卓IOS·APP合集",
-   "url": "https://pan.quark.cn/s/5cfe4c2dee1b",
-   "desc": "影视、动漫、漫画、小说类 App 合集，含安卓与 iOS 版本。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0403.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "yingshidongmanmanhuaxiaoshuoanzhuoheji",
-   "pyi": "ysdmmhxsazhj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0426",
-   "name": "戏曲·相声·评书音频合集",
-   "url": "https://pan.baidu.com/s/1BpC_TfKnATVB2ZHIKxaI8w?pwd=rumj",
-   "desc": "戏曲、相声、评书类音频合集。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0426.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "xiquxiangshengpingshuyinpinheji",
-   "pyi": "xqxspsyphj",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
    "id": "l0228",
    "name": "我能搜",
    "url": "https://www.wnsearch.top",
@@ -5118,28 +4716,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0416",
-   "name": "抖音付费视频课合集 夸克",
-   "url": "https://pan.quark.cn/s/735cc683215c",
-   "desc": "抖音平台的付费视频课程合集。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0416.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "douyinfufeishipinkehejikuake",
-   "pyi": "dyffspkhjkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -5166,27 +4742,6 @@
    ]
   },
   {
-   "id": "l0412",
-   "name": "日韩女团·综艺视频·演唱会",
-   "url": "https://pan.xunlei.com/s/VP3f4mehfypxC1JRZRMH40yYA1?pwd=3whx",
-   "desc": "日韩女团·综艺视频·演唱会，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0412.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "rihannvtuanzongyishipinyanchanghui",
-   "pyi": "rhntzyspych",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0931",
    "name": "易搜",
    "url": "https://yiso.fun",
@@ -5207,26 +4762,6 @@
    "pyi": "ys",
    "tags": [
     "免费"
-   ]
-  },
-  {
-   "id": "l0406",
-   "name": "植物单机·端游·Switch游戏&模拟器",
-   "url": "https://pan.quark.cn/s/1e1e4f1bf254",
-   "desc": "《植物大战僵尸》等单机游戏、端游与 Switch 游戏，附模拟器。夸克网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0406.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "zhiwudanjiduanyouyouximoniqi",
-   "pyi": "zwdjdyyxmnq",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -5273,50 +4808,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0408",
-   "name": "电影美剧电视剧豆瓣Top250",
-   "url": "https://pan.xunlei.com/s/VOxVUlqkG1ZlukHdp4DqeBNsA1?pwd=iy7c",
-   "desc": "电影美剧电视剧豆瓣Top250，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0408.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "dianyingmeijudianshijudouban",
-   "pyi": "dymjdsjdb",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0424",
-   "name": "白噪音助眠视频直播合集",
-   "url": "https://pan.baidu.com/s/153JM_haMBzUU8ePh9h21CA?pwd=kb59",
-   "desc": "白噪音与助眠类视频、直播素材合集。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0424.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "baizaoyinzhumianshipinzhiboheji",
-   "pyi": "bzyzmspzbhj",
-   "tags": [
-    "免费",
-    "需登录"
    ]
   },
   {
@@ -5477,48 +4968,6 @@
    ]
   },
   {
-   "id": "l0423",
-   "name": "粤语老歌香港怀旧歌曲合集",
-   "url": "https://pan.baidu.com/s/1ITdoHj4W-sfC9KEYYt13hg?pwd=p9ub",
-   "desc": "粤语老歌与香港怀旧金曲合集。百度网盘分享。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0423.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "yueyulaogexiangganghuaijiugequheji",
-   "pyi": "yylgxghjgqhj",
-   "tags": [
-    "免费",
-    "需登录"
-   ]
-  },
-  {
-   "id": "l0428",
-   "name": "红闲抖淘拼·店铺·带货·副业",
-   "url": "https://pan.xunlei.com/s/VP3f3tztrtNEsH8ttGyRSq1iA1?pwd=w3r3",
-   "desc": "红闲抖淘拼·店铺·带货·副业，收录于网盘资源分类。",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0428.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "hongxiandoutaopindianpudaihuofuye",
-   "pyi": "hxdtpdpdhfy",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0875",
    "name": "网盘资源搜索",
    "url": "https://www.pandashi8.com/?from=xiaozhongjishu",
@@ -5655,126 +5104,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l1005",
-   "name": "B站充电视频合集 一",
-   "url": "https://pan.quark.cn/s/ae340c00310f",
-   "desc": "B站充电专属视频网盘合集 一",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1005.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejiyi",
-   "pyi": "zcdsphjy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l1007",
-   "name": "B站充电视频合集 三",
-   "url": "https://pan.quark.cn/s/74535d4a875a",
-   "desc": "B站充电专属视频网盘合集 三",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1007.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejisan",
-   "pyi": "zcdsphjs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l1006",
-   "name": "B站充电视频合集 二",
-   "url": "https://pan.quark.cn/s/b6cc3ba876d1",
-   "desc": "B站充电专属视频网盘合集 二",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1006.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejier",
-   "pyi": "zcdsphje",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l1009",
-   "name": "B站充电视频合集 五",
-   "url": "https://pan.quark.cn/s/051f39432cc3",
-   "desc": "B站充电专属视频网盘合集 五",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1009.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejiwu",
-   "pyi": "zcdsphjw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l1010",
-   "name": "B站充电视频合集 六",
-   "url": "https://pan.quark.cn/s/b1a56d0c7715",
-   "desc": "B站充电专属视频网盘合集 六",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1010.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejiliu",
-   "pyi": "zcdsphjl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l1008",
-   "name": "B站充电视频合集 四",
-   "url": "https://pan.quark.cn/s/0a5db3164a8b",
-   "desc": "B站充电专属视频网盘合集 四",
-   "cat": "网盘资源",
-   "sub": "视频合集",
-   "icon": "icons/l1008.png",
-   "src": [
-    "manual"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "zhanchongdianshipinhejisi",
-   "pyi": "zcdsphjs",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -6047,26 +5376,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0131",
-   "name": "AniShort",
-   "url": "https://anishort.cgref.cn/s/59ngrmgkr2",
-   "desc": "短剧博主必须AI神器",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0131.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "anishort",
-   "pyi": "A",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -6921,46 +6230,6 @@
    ]
   },
   {
-   "id": "l0144",
-   "name": "Laper",
-   "url": "https://laper.cgref.cn/s/59ngv85nr2",
-   "desc": "Ai剧本助理",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0144.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "laper",
-   "pyi": "L",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0128",
-   "name": "LibTV视频创作",
-   "url": "https://libtv.cgref.cn/s/l3mnzlleo1",
-   "desc": "面向人与Agent的AI视频创作平台",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0128.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "shipinchuangzuo",
-   "pyi": "spcz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0037",
    "name": "Look Scanned",
    "url": "https://lookscanned.io/scan",
@@ -6979,27 +6248,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0122",
-   "name": "Loomy",
-   "url": "https://loomy.cgref.cn/web",
-   "desc": "科大讯飞自研桌面 AI 助手，日常办公、规划日程、创作内容都好用，受众广好转化",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0122.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "loomy",
-   "pyi": "L",
-   "tags": [
-    "中文",
-    "AI"
    ]
   },
   {
@@ -7334,26 +6582,6 @@
    ]
   },
   {
-   "id": "l0127",
-   "name": "PixPix",
-   "url": "https://pixpix.cgref.cn/s/rpex8o3n90",
-   "desc": "套图、精选、复刻、模特穿戴",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0127.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "pixpix",
-   "pyi": "P",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0812",
    "name": "PngHero",
    "url": "https://pnghero.com",
@@ -7582,26 +6810,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0140",
-   "name": "SpeedAI",
-   "url": "https://speedai.cgref.cn/s/31le0mokoq",
-   "desc": "专业的AIGC检测、降重降AI平台",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0140.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "speedai",
-   "pyi": "S",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -7922,26 +7130,6 @@
    ]
   },
   {
-   "id": "l0130",
-   "name": "updream",
-   "url": "https://updream.cgref.cn/s/41evwogkv8",
-   "desc": "updream是哔哩哔哩自研的AI视频创作产品",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0130.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "updream",
-   "pyi": "U",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0024",
    "name": "Z2H字帖",
    "url": "https://z2h.cn",
@@ -8211,26 +7399,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0124",
-   "name": "创编一体的Agent",
-   "url": "https://seko.cgref.cn/s/50k9g58ng6",
-   "desc": "创编一体的Agent",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0124.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "chuangbianyitide",
-   "pyi": "cbytd",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -8969,26 +8137,6 @@
    ]
   },
   {
-   "id": "l0391",
-   "name": "流星Ai",
-   "url": "https://xingliu.cgref.cn/s/qyk4lv8e87",
-   "desc": "低门槛输出专业级创意",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0391.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "liuxing",
-   "pyi": "lx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0052",
    "name": "清笔记",
    "url": "https://www.qbiji.com",
@@ -9010,26 +8158,6 @@
    ]
   },
   {
-   "id": "l0151",
-   "name": "火山引擎",
-   "url": "https://volcengine.cgref.cn/s/p3kq8xwkol",
-   "desc": "字节跳动旗下",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0151.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "huoshanyinqing",
-   "pyi": "hsyq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0148",
    "name": "爱图表",
    "url": "https://aitubiao.com",
@@ -9048,26 +8176,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0147",
-   "name": "爱派 – 本地Manus",
-   "url": "https://aipyaipy.cgref.cn/s/6j7n607n1g",
-   "desc": "AI牛马智能体工厂",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0147.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "aipaibendi",
-   "pyi": "apbd",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -9113,28 +8221,6 @@
    ]
   },
   {
-   "id": "l0150",
-   "name": "白日梦 – 生成视频、动漫片",
-   "url": "https://aibrm.cgref.cn/s/vzdkjmok1r",
-   "desc": "支持Nano Banana，可生成50分钟的视频",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0150.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 75,
-   "py": "bairimengshengchengshipindongmanpian",
-   "pyi": "brmscspdmp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0662",
    "name": "知犀",
    "url": "https://www.zhixi.com",
@@ -9152,26 +8238,6 @@
    "pyi": "zx",
    "tags": [
     "免费"
-   ]
-  },
-  {
-   "id": "l0138",
-   "name": "码上飞 – 开发应用",
-   "url": "https://codeflying.cgref.cn/s/920eppqew1",
-   "desc": "一句话生成小程序、APP、H5网页应用",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0138.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "mashangfeikaifayingyong",
-   "pyi": "msfkfyy",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -9388,26 +8454,6 @@
    ]
   },
   {
-   "id": "l0137",
-   "name": "蛙蛙Ai写作",
-   "url": "https://wawawriter.cgref.cn/s/omkl0ywk4d",
-   "desc": "AI小说写作助手：写小说、拆书、小说转剧本",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0137.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "wawaxiezuo",
-   "pyi": "wwxz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0023",
    "name": "计算器3000",
    "url": "https://jsq3000.com",
@@ -9447,46 +8493,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0152",
-   "name": "讯飞智作",
-   "url": "https://xfzhizuo.cgref.cn/s/o1zn5v2kqm",
-   "desc": "AI虚拟人主播,AI视频制作,数字人配音合成,短视频配音等一站式配音服务。",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0152.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "xunfeizhizuo",
-   "pyi": "xfzz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0141",
-   "name": "讯飞绘文 – 选题、配图、成文",
-   "url": "https://turbodesk.cgref.cn/s/59ngpq4nr2",
-   "desc": "内容运营必备的一站式创作助手",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0141.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "xunfeihuiwenxuantipeituchengwen",
-   "pyi": "xfhwxtptcw",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -9594,27 +8600,6 @@
    ]
   },
   {
-   "id": "l0153",
-   "name": "超级简历",
-   "url": "https://wondercv.cgref.cn/s/6j7n64me1g",
-   "desc": "求职写简历，AI 帮你 3 分钟搞定",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0153.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "chaojijianli",
-   "pyi": "cjjl",
-   "tags": [
-    "中文",
-    "AI"
-   ]
-  },
-  {
    "id": "l0650",
    "name": "趣作图",
    "url": "https://quzuotu.com/home",
@@ -9672,26 +8657,6 @@
    "pyi": "tp",
    "tags": [
     "免费"
-   ]
-  },
-  {
-   "id": "l0154",
-   "name": "音述Ai",
-   "url": "https://yinshu.cgref.cn/s/6jgemxonmy",
-   "desc": "在线AI写歌",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0154.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "yinshu",
-   "pyi": "ys",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -9774,27 +8739,6 @@
    "pyi": "ldsttb",
    "tags": [
     "中文"
-   ]
-  },
-  {
-   "id": "l0396",
-   "name": "龙虾Ai云端助手",
-   "url": "https://astron-claw.cgref.cn/s/ydqndqre2z",
-   "desc": "讯飞星辰AstronClaw：你的云端 AI 助手，全天候在线服务",
-   "cat": "在线工具",
-   "sub": "AI助手",
-   "icon": "icons/l0396.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 75,
-   "py": "longxiayunduanzhushou",
-   "pyi": "lxydzs",
-   "tags": [
-    "中文",
-    "AI"
    ]
   },
   {
@@ -9981,28 +8925,6 @@
    ]
   },
   {
-   "id": "l0489",
-   "name": "37门小语种全套自学精品资料 夸克",
-   "url": "https://pan.quark.cn/s/8c5a78763c5f",
-   "desc": "37 门小语种的全套自学资料。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0489.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "menxiaoyuzhongquantaozixuejingpinziliaok",
-   "pyi": "mxyzqtzxjpzlkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0920",
    "name": "50Language",
    "url": "https://www.goethe-verlag.com/book2/ZH",
@@ -10021,51 +8943,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0486",
-   "name": "AI大模型应用+行业报告合集 夸克",
-   "url": "https://pan.quark.cn/s/a12bc7ad017e",
-   "desc": "AI 大模型应用案例与行业研究报告合集。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0486.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "damoxingyingyonghangyebaogaohejikuake",
-   "pyi": "dmxyyhybghjkk",
-   "tags": [
-    "中文",
-    "AI"
-   ]
-  },
-  {
-   "id": "l0485",
-   "name": "ChinaTextbook 电子教材合集 夸克",
-   "url": "https://pan.quark.cn/s/4bef0d13d8d0",
-   "desc": "ChinaTextbook 项目的电子教材合集。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0485.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "dianzijiaocaihejikuake",
-   "pyi": "dzjchjkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -10166,28 +9043,6 @@
    "weight": 72,
    "py": "justlaws",
    "pyi": "J",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0487",
-   "name": "keep运动健身教程合集 夸克",
-   "url": "https://pan.quark.cn/s/0eb3a159acf6",
-   "desc": "Keep 平台的运动健身教程合集。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0487.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "yundongjianshenjiaochenghejikuake",
-   "pyi": "ydjsjchjkk",
    "tags": [
     "中文"
    ]
@@ -10850,28 +9705,6 @@
    ]
   },
   {
-   "id": "l0399",
-   "name": "夸百迅网盘扩容&不限速教程",
-   "url": "https://pan.quark.cn/s/ed5e9ce64d54",
-   "desc": "夸克、百度、迅雷网盘的扩容与提速教程。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0399.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "kuabaixunwangpankuorongbuxiansujiaocheng",
-   "pyi": "kbxwpkrbxsjc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0895",
    "name": "好知网",
    "url": "http://www.howzhi.com",
@@ -11157,28 +9990,6 @@
    ]
   },
   {
-   "id": "l0490",
-   "name": "编程开发付费课程合集大全 夸克",
-   "url": "https://pan.quark.cn/s/3d1e853a5702",
-   "desc": "编程开发方向的付费课程合集。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0490.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "bianchengkaifafufeikechenghejidaquankuak",
-   "pyi": "bckfffkchjdqkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0944",
    "name": "网易云课堂",
    "url": "https://study.163.com",
@@ -11218,28 +10029,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0488",
-   "name": "股票投资/理财教程精选 夸克",
-   "url": "https://pan.quark.cn/s/9027d01cdccb",
-   "desc": "股票投资与理财类教程精选。夸克网盘分享。",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0488.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 72,
-   "py": "gupiaotouzilicaijiaochengjingxuankuake",
-   "pyi": "gptzlcjcjxkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -13887,29 +12676,6 @@
    ]
   },
   {
-   "id": "l0483",
-   "name": "Adobe 全家桶资源合集 夸克",
-   "url": "https://pan.quark.cn/s/53a40ab26c61",
-   "desc": "Adobe 系列软件资源合集。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0483.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "盗版破解",
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "adobe",
-   "pyi": "adobe",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0713",
    "name": "Adobe全家桶下载",
    "url": "https://www.yuque.com/books/share/0a375170-2bf9-460b-b0e2-a34134e384c1",
@@ -14185,50 +12951,6 @@
    ]
   },
   {
-   "id": "l0478",
-   "name": "TikTok安卓版 (全球版&亚洲版) 夸克",
-   "url": "https://pan.quark.cn/s/c69fca05a0ab",
-   "desc": "TikTok 安卓客户端，含全球版与亚洲版。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0478.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "anzhuobanquanqiubanyazhoubankuake",
-   "pyi": "azbqqbyzbkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0482",
-   "name": "windows系统下载工具 夸克",
-   "url": "https://pan.quark.cn/s/ecba859d914f",
-   "desc": "Windows 系统镜像下载工具合集。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0482.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "xitongxiazaigongjukuake",
-   "pyi": "xtxzgjkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0681",
    "name": "WinNew",
    "url": "https://winnew.cn",
@@ -14248,29 +12970,6 @@
     "中文",
     "免费",
     "开源"
-   ]
-  },
-  {
-   "id": "l0484",
-   "name": "WPS Office 资源合集 夸克",
-   "url": "https://pan.quark.cn/s/ec1847c17776",
-   "desc": "WPS Office 相关软件资源合集。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0484.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "盗版破解",
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "wps",
-   "pyi": "wps",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -14333,95 +13032,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0481",
-   "name": "剪映全平台解锁版 (Win/Mac/安卓/iOS) 夸克",
-   "url": "https://pan.quark.cn/s/7dc6f371fa22",
-   "desc": "剪映客户端，覆盖 Windows、macOS、安卓与 iOS 平台。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0481.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "jianyingquanpingtaijiesuobananzhuokuake",
-   "pyi": "jyqptjsbazkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0475",
-   "name": "吾爱破解精品软件合集 夸克",
-   "url": "https://pan.quark.cn/s/84aa4d5d58a6",
-   "desc": "吾爱破解论坛整理的精品软件合集。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0475.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "盗版破解",
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "wuaipojie",
-   "pyi": "wapj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0477",
-   "name": "哔哩哔哩大会员版 (去广告·解锁大会员·4K) 夸克",
-   "url": "https://pan.quark.cn/s/4127a2c3e74e",
-   "desc": "哔哩哔哩第三方客户端，支持去广告与 4K 播放。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0477.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "bilibilidahuiyuanbanquguanggaojiesuodahu",
-   "pyi": "blbldhybqggjsdhykk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0479",
-   "name": "喜马拉雅 (解锁VIP会员) 夸克",
-   "url": "https://pan.quark.cn/s/1c121752964b",
-   "desc": "喜马拉雅音频客户端修改版。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0479.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "ximalayajiesuohuiyuankuake",
-   "pyi": "xmlyjshykk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -14636,51 +13246,6 @@
    ]
   },
   {
-   "id": "l0015",
-   "name": "电影侠",
-   "url": "https://wwaoc.lanzoub.com/dianyingxia",
-   "desc": "可可影视的纯净版、无广告APP",
-   "cat": "软件应用",
-   "sub": "影视APP客户端",
-   "icon": "icons/l0015.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "dianyingxia",
-   "pyi": "dyx",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0480",
-   "name": "百度网盘 (纯净版·解锁会员) 夸克",
-   "url": "https://pan.quark.cn/s/2c0197c6cc7a",
-   "desc": "百度网盘客户端纯净版。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0480.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "baiduwangpanchunjingbanjiesuohuiyuankuak",
-   "pyi": "bdwpcjbjshykk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0863",
    "name": "盒子部落",
    "url": "https://www.hezibuluo.com",
@@ -14699,28 +13264,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0476",
-   "name": "笔趣阁黑色版 夸克",
-   "url": "https://pan.quark.cn/s/de6891198891",
-   "desc": "笔趣阁小说阅读客户端黑色主题版。夸克网盘分享。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0476.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "biqugeheisebankuake",
-   "pyi": "bqghsbkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -14826,29 +13369,6 @@
    "weight": 65,
    "py": "zhuijuzhiboxiaoshuomanhuayinyueweiyitide",
    "pyi": "zjzbxsmhyywytdzj",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0014",
-   "name": "闪剧",
-   "url": "https://wwaoc.lanzoub.com/shanju-app",
-   "desc": "支持电视直播的追剧软件",
-   "cat": "软件应用",
-   "sub": "影视APP客户端",
-   "icon": "icons/l0014.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "shanju",
-   "pyi": "sj",
    "tags": [
     "中文",
     "免费"
@@ -18392,29 +16912,6 @@
    "pyi": "hd"
   },
   {
-   "id": "l0466",
-   "name": "10万首音乐歌曲全类目合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6lXUAjV1C-Oax7dP9l6KA1?pwd=smtw",
-   "desc": "10万首音乐歌曲全类目合集 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0466.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "wanshouyinyuegeququanleimuhejixunlei",
-   "pyi": "wsyygqqlmhjxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0175",
    "name": "24Bit无损音乐",
    "url": "https://www.24bit.net",
@@ -18706,29 +17203,6 @@
    ]
   },
   {
-   "id": "l0464",
-   "name": "U盘无损音质车载音乐 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ03IITF6camJibe4KodYYA1?pwd=4jqu",
-   "desc": "U盘无损音质车载音乐 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0464.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "panwusunyinzhichezaiyinyuexunlei",
-   "pyi": "pwsyzczyyxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0839",
    "name": "Zvu4no",
    "url": "https://zvu4no.org",
@@ -18744,29 +17218,6 @@
    "weight": 58,
    "py": "zvu4no",
    "pyi": "Z",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0470",
-   "name": "串烧舞曲大合集(单首1小时左右) 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ7Jr5QNWyE8hqC3Ephor9A1?pwd=6xus",
-   "desc": "串烧舞曲大合集(单首1小时左右) 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0470.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "chuanshaowuqudahejidanshouxiaoshizuoyoux",
-   "pyi": "cswqdhjdsxszyxl",
    "tags": [
     "中文",
     "免费"
@@ -18814,29 +17265,6 @@
    ]
   },
   {
-   "id": "l0473",
-   "name": "凤凰传奇无损单曲合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ0tQmhQVfWfBKdyaD-OXaA1?pwd=7m42",
-   "desc": "凤凰传奇无损单曲合集 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0473.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "fenghuangchuanqiwusundanquhejixunlei",
-   "pyi": "fhcqwsdqhjxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0170",
    "name": "凤梨音乐",
    "url": "https://www.flmp3.pro",
@@ -18860,29 +17288,6 @@
    ]
   },
   {
-   "id": "l0472",
-   "name": "刀郎全部无损单曲合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ0dSYAjV1C-Oax7dP5BjoA1?pwd=gt2g",
-   "desc": "刀郎全部无损单曲合集 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0472.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "daolangquanbuwusundanquhejixunlei",
-   "pyi": "dlqbwsdqhjxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0386",
    "name": "力音无损音乐",
    "url": "http://www.livepoo.cn",
@@ -18898,75 +17303,6 @@
    "weight": 58,
    "py": "liyinwusunyinyue",
    "pyi": "lywsyy",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0469",
-   "name": "华语乐坛5000首无损歌曲大合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6zktS48pj1UpE5UlYS61A1?pwd=q9vy",
-   "desc": "华语乐坛5000首无损歌曲大合集 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0469.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "huayuyuetanshouwusungequdahejixunlei",
-   "pyi": "hyytswsgqdhjxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0468",
-   "name": "华语经典流行老歌1900首合集 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6vHKZy8T7jdl4Lm5WfnQA1?pwd=8jrv",
-   "desc": "华语经典流行老歌1900首合集 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0468.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "huayujingdianliuxinglaogeshouhejixunlei",
-   "pyi": "hyjdlxlgshjxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0474",
-   "name": "周杰伦无损专辑+单曲 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ1fLaUQ--SjetWw7Eln2AA1?pwd=aqs9",
-   "desc": "周杰伦无损专辑+单曲 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0474.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "zhoujielunwusunzhuanjidanquxunlei",
-   "pyi": "zjlwszjdqxl",
    "tags": [
     "中文",
     "免费"
@@ -19120,29 +17456,6 @@
    ]
   },
   {
-   "id": "l0471",
-   "name": "抖音热歌排行榜620首 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ7Rj9pT6x1PCNGbLk-q1lA1?pwd=8d8f",
-   "desc": "抖音热歌排行榜620首 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0471.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "douyinregepaihangbangshouxunlei",
-   "pyi": "dyrgphbsxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0589",
    "name": "放屁音乐网",
    "url": "https://www.fangpi.net",
@@ -19230,29 +17543,6 @@
    ]
   },
   {
-   "id": "l0467",
-   "name": "最新精整无损音乐专题896GB 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ6qVtkzdKuMYT5hKyl4ynA1?pwd=danp",
-   "desc": "最新精整无损音乐专题896GB 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0467.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "zuixinjingzhengwusunyinyuezhuantixunlei",
-   "pyi": "zxjzwsyyztxl",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0174",
    "name": "极光无损音乐",
    "url": "https://www.jgwav.cc",
@@ -19268,27 +17558,6 @@
    "weight": 58,
    "py": "jiguangwusunyinyue",
    "pyi": "jgwsyy",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0378",
-   "name": "柠檬音乐",
-   "url": "https://wwaoc.lanzoub.com/nmyy",
-   "desc": "支持三大平台曲库的安卓听歌软件",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0378.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 58,
-   "py": "ningmengyinyue",
-   "pyi": "nmyy",
    "tags": [
     "中文",
     "免费"
@@ -19522,29 +17791,6 @@
    "weight": 58,
    "py": "tangguowusun",
    "pyi": "tgws",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0465",
-   "name": "网易云黑胶VIP歌曲 迅雷",
-   "url": "https://pan.xunlei.com/s/VOoZ08nRI8XO1LJ7bAIuGTTtA1?pwd=ug5h",
-   "desc": "网易云黑胶VIP歌曲 迅雷，收录于音乐音频分类。",
-   "cat": "音乐音频",
-   "sub": "音乐",
-   "icon": "icons/l0465.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 58,
-   "py": "wangyiyunheijiaogequxunlei",
-   "pyi": "wyyhjgqxl",
    "tags": [
     "中文",
     "免费"
@@ -19883,28 +18129,6 @@
    ]
   },
   {
-   "id": "l0459",
-   "name": "FC/MD/SFC家用机游戏集 夸克",
-   "url": "https://pan.quark.cn/s/e784c4bb4c29",
-   "desc": "FC、MD、SFC 等家用机平台的经典游戏合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0459.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiayongjiyouxijikuake",
-   "pyi": "jyjyxjkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0099",
    "name": "FC图库",
    "url": "https://fcpic.nesbbs.com/game.html",
@@ -20112,28 +18336,6 @@
    ]
   },
   {
-   "id": "l0457",
-   "name": "PC端游白嫖中文游戏大全 夸克",
-   "url": "https://pan.quark.cn/s/25d81c4f6102",
-   "desc": "PC 端中文单机游戏合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0457.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "duanyoubaipiaozhongwenyouxidaquankuake",
-   "pyi": "dybpzwyxdqkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0090",
    "name": "PC纯净游戏网",
    "url": "https://www.pcyouxiwang.com",
@@ -20196,28 +18398,6 @@
    ]
   },
   {
-   "id": "l0461",
-   "name": "PSV/PSP/GBA精品中文集 夸克",
-   "url": "https://pan.quark.cn/s/2624d0491201",
-   "desc": "PSV、PSP、GBA 掌机平台的中文游戏合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0461.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "jingpinzhongwenjikuake",
-   "pyi": "jpzwjkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0506",
    "name": "Schoai",
    "url": "https://schoai.cn/?invite_code=XZJS",
@@ -20256,28 +18436,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0456",
-   "name": "Switch游戏大库+模拟器 夸克",
-   "url": "https://pan.quark.cn/s/a40c40419171",
-   "desc": "Switch 游戏合集，附模拟器。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0456.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "youxidakumoniqikuake",
-   "pyi": "yxdkmnqkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -20405,28 +18563,6 @@
    "tags": [
     "中文",
     "免费"
-   ]
-  },
-  {
-   "id": "l0460",
-   "name": "任天堂3DS/WSC掌机合集 夸克",
-   "url": "https://pan.quark.cn/s/09a6557c0c76",
-   "desc": "任天堂 3DS 与 WSC 掌机游戏合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0460.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "rentiantangzhangjihejikuake",
-   "pyi": "rttzjhjkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -20636,28 +18772,6 @@
    ]
   },
   {
-   "id": "l0462",
-   "name": "帝国时代 历代全版本合集 夸克",
-   "url": "https://pan.quark.cn/s/1ecbbf617e5b",
-   "desc": "《帝国时代》系列历代全版本合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0462.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "diguoshidailidaiquanbanbenhejikuake",
-   "pyi": "dgsdldqbbhjkk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0056",
    "name": "抖音视频文案提取",
    "url": "https://www.dousnap.com",
@@ -20846,28 +18960,6 @@
    "pyi": "lxw",
    "tags": [
     "需登录"
-   ]
-  },
-  {
-   "id": "l0458",
-   "name": "红警/帝国/植物大战单机集 夸克",
-   "url": "https://pan.quark.cn/s/e58d70bd45c3",
-   "desc": "《红色警戒》《帝国时代》《植物大战僵尸》等单机游戏合集。夸克网盘分享。",
-   "cat": "游戏",
-   "sub": "游戏下载",
-   "icon": "icons/l0458.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 55,
-   "py": "hongjingdiguozhiwudazhandanjijikuake",
-   "pyi": "hjdgzwdzdjjkk",
-   "tags": [
-    "中文"
    ]
   },
   {
@@ -29664,28 +27756,6 @@
    "detail": "p/ap-localcdn.html"
   },
   {
-   "id": "s-ap-smspool",
-   "name": "SMSPool",
-   "url": "https://www.smspool.net",
-   "desc": "不想随便给出自己的手机号，就用一次性非 VoIP 号码保护在线身份。覆盖 50 多个国家、300 多项服务。",
-   "cat": "安全与开源",
-   "sub": "隐私实务",
-   "icon": "icons/s-ap-smspool.png",
-   "src": [
-    "sec"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 40,
-   "py": "smspool",
-   "pyi": "S",
-   "tags": [
-    "中文",
-    "免费"
-   ],
-   "detail": "p/ap-smspool.html"
-  },
-  {
    "id": "s-ap-silent-link",
    "name": "Silent.link",
    "url": "https://silent.link",
@@ -29727,28 +27797,6 @@
     "免费"
    ],
    "detail": "p/ap-jmp-chat.html"
-  },
-  {
-   "id": "s-ap-monerosms",
-   "name": "MoneroSMS",
-   "url": "https://monerosms.com",
-   "desc": "可以激活账号的匿名短信服务，通过网页、命令行或邮件使用。每月 3.6 美元起，截至 2022 年仍处测试阶段。",
-   "cat": "安全与开源",
-   "sub": "隐私实务",
-   "icon": "icons/s-ap-monerosms.png",
-   "src": [
-    "sec"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 40,
-   "py": "monerosms",
-   "pyi": "M",
-   "tags": [
-    "中文",
-    "免费"
-   ],
-   "detail": "p/ap-monerosms.html"
   },
   {
    "id": "s-ap-pikasim",
@@ -33149,46 +31197,6 @@
     "免费"
    ],
    "icon": "icons/l1117.png"
-  },
-  {
-   "id": "l0401",
-   "name": "给梨加速器 & 终身免费专线加速",
-   "url": "https://pan.quark.cn/s/f55d41cf6e62",
-   "desc": "给梨加速器，提供网络加速专线。夸克网盘分享。",
-   "cat": "在线工具",
-   "sub": "实用工具",
-   "icon": "icons/l0401.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 10,
-   "py": "geilijiasuqizhongshenmianfeizhuanxianjia",
-   "pyi": "gljsqzsmfzxjs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l0402",
-   "name": "全球短信验证接码 & Claude注册教程",
-   "url": "https://herosms.2rdh.com/",
-   "desc": "HeroSMS 官方使用指南：2026年首选接码平台。支持 ChatGPT、Claude、Google、TikTok 注册，提供全球 180+ ",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "icons/l0402.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "quanqiuduanxinyanzhengjiemazhucejiaochen",
-   "pyi": "qqdxyzjmzcjc",
-   "tags": [
-    "AI"
-   ]
   },
   {
    "id": "s-deeper-network",
@@ -76668,66 +74676,6 @@
    ]
   },
   {
-   "id": "l3761",
-   "name": "sms24",
-   "url": "https://www.sms24.me",
-   "desc": "FMHY 推荐的 SMS Verification Sites 站点",
-   "cat": "网盘资源",
-   "sub": "云存储",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "sms24",
-   "pyi": "s",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
-   "id": "l3762",
-   "name": "receive-sms",
-   "url": "https://receive-sms.cc",
-   "desc": "FMHY 推荐的 SMS Verification Sites 站点",
-   "cat": "网盘资源",
-   "sub": "云存储",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "receivesms",
-   "pyi": "r",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
-   "id": "l3763",
-   "name": "⁠SMSOnline",
-   "url": "https://www.smsonline.cloud",
-   "desc": "FMHY 推荐的 SMS Verification Sites 站点",
-   "cat": "网盘资源",
-   "sub": "云存储",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "smsonline",
-   "pyi": "s",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
    "id": "l3764",
    "name": "SVG Repo",
    "url": "https://www.svgrepo.com",
@@ -77993,26 +75941,6 @@
    ]
   },
   {
-   "id": "l3830",
-   "name": "人人影视17517部作品资源备份",
-   "url": "https://pan.quark.cn/s/73a2282abad4",
-   "desc": "内含磁力／ed2k／网盘链接",
-   "cat": "影视",
-   "sub": "影视下载",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "renrenyingshi17517buzuopinziyuanbeifen",
-   "pyi": "rrys1bzpzybf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l3831",
    "name": "OmoFun动漫",
    "url": "https://www.omofuns.com/",
@@ -78528,26 +76456,6 @@
    "weight": 55,
    "py": "aliyunpantvban",
    "pyi": "alyptb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l3867",
-   "name": "iOS 稳定免费看VIP影视方案",
-   "url": "https://ima.qq.com/note/share/_AwQM7SJ8w6eIp4Sa1ZhOg",
-   "desc": "影视软件相关站点",
-   "cat": "影视",
-   "sub": "影视软件",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ioswendingmianfeikanvipyingshifangan",
-   "pyi": "iwdmfkvysfa",
    "tags": [
     "中文"
    ]
@@ -85793,26 +83701,6 @@
    ]
   },
   {
-   "id": "l4319",
-   "name": "360宽带测速器",
-   "url": "https://url67.ctfile.com/f/14869667-1244595925-6dada2?p=kyon",
-   "desc": "密码：kyon",
-   "cat": "在线工具",
-   "sub": "在线网速测试",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "360kuandaicesuqi",
-   "pyi": "3kdcsq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4320",
    "name": "电信自助测速平台",
    "url": "https://speed.sc.189.cn/#/home",
@@ -87713,26 +85601,6 @@
    ]
   },
   {
-   "id": "l4421",
-   "name": "可用这个工具把以下 Agent 免费额度转成 API 实现任意调用",
-   "url": "https://ima.qq.com/note/share/_A0ZNLKK8AmeKpoRal5uOw",
-   "desc": "AI 电脑助手相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 电脑助手",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "keyongzhegegongjubayixiaagentmianfeieduzhuanchengapishixianrenyidiaoyong",
-   "pyi": "kyzggjbyxamfedzcasxrydy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4422",
    "name": "千问办公（注册送300积分／每月100积分／新用户送一个月会员）",
    "url": "https://qwenwork.cn/download?utm_source=rentuibang&utm_content=banner26",
@@ -87768,26 +85636,6 @@
    "weight": 55,
    "py": "zijietraezhucesong2000jifenmeiri100keleijijifenkezidingyimoxing",
    "pyi": "zjtzcs2jfmr1kljjfkzdymx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4424",
-   "name": "讯飞 Loomy（注册送5000积分／每日5000可不累计积分／可自定义模型）",
-   "url": "https://loomy.cgref.cn/s/jgem749emy",
-   "desc": "AI 电脑助手相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 电脑助手",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunfeiloomyzhucesong5000jifenmeiri5000kebuleijijifenkezidingyimoxing",
-   "pyi": "xflzcs5jfmr5kbljjfkzdymx",
    "tags": [
     "中文"
    ]
@@ -87968,26 +85816,6 @@
    "weight": 55,
    "py": "doubaozhuomianbandenglusong1geyuehuiyuandaxueshengsong4geyuehuiyuanbukezidingyimoxing",
    "pyi": "dbzmbdls1gyhydxss4gyhybkzdymx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4434",
-   "name": "爱派 AiPy",
-   "url": "https://aipyaipy.cgref.cn/s/920epoonw1",
-   "desc": "AI 电脑助手相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 电脑助手",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "aipaiaipy",
-   "pyi": "apa",
    "tags": [
     "中文"
    ]
@@ -88208,26 +86036,6 @@
    "weight": 55,
    "py": "kimiclawyunduan",
    "pyi": "kyd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4446",
-   "name": "Agent Space（首购特惠／没有 5 小时使用限制）",
-   "url": "https://agentspace.cgref.cn/s/50k93r9kg6",
-   "desc": "AI API 套餐相关站点",
-   "cat": "AI 工具",
-   "sub": "AI API 套餐",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "agentspaceshougoutehuimeiyou5xiaoshishiyongxianzhi",
-   "pyi": "asgthmy5xssyxz",
    "tags": [
     "中文"
    ]
@@ -88993,86 +86801,6 @@
    ]
   },
   {
-   "id": "l4497",
-   "name": "Pavo（每日免费100积分）",
-   "url": "https://pavo.cgref.cn/s/9we28o2ego",
-   "desc": "AI 视频相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 视频",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "pavomeirimianfei100jifen",
-   "pyi": "pmrmf1jf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4498",
-   "name": "商汤Seko（每日免费额度）",
-   "url": "https://seko.cgref.cn/s/dqnd835e2z",
-   "desc": "AI 视频相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 视频",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shangtangsekomeirimianfeiedu",
-   "pyi": "stsmrmfed",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4499",
-   "name": "updream（B站旗下）",
-   "url": "https://updream.cgref.cn/s/xpn8ozzezw",
-   "desc": "AI 视频相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 视频",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "updreambzhanqixia",
-   "pyi": "uzqx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4500",
-   "name": "LibTV（聚合多模型／满血不排队Seedance 2.0）",
-   "url": "https://libtv.cgref.cn/s/09we2m2ngo",
-   "desc": "AI 视频相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 视频",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "libtvjuheduomoxingmanxuebupaiduiseedance20",
-   "pyi": "ljhdmxmxbpds",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4501",
    "name": "智谱清影",
    "url": "https://chatglm.cn/video?lang=zh",
@@ -89353,46 +87081,6 @@
    ]
   },
   {
-   "id": "l4516",
-   "name": "讯飞智文",
-   "url": "https://zhiwen.cgref.cn/s/9we269xkgo",
-   "desc": "AI PPT相关站点",
-   "cat": "AI 工具",
-   "sub": "AI PPT",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunfeizhiwen",
-   "pyi": "xfzw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4517",
-   "name": "二狗PPT",
-   "url": "https://2dogppt.cgref.cn/s/p3kqmxpeol",
-   "desc": "AI PPT相关站点",
-   "cat": "AI 工具",
-   "sub": "AI PPT",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ergouppt",
-   "pyi": "egp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4518",
    "name": "PI演示文档",
    "url": "https://pi.deepvinci.tech/idea?share_token=4NTCIPTEB4XCU",
@@ -89653,26 +87341,6 @@
    ]
   },
   {
-   "id": "l4532",
-   "name": "笔灵降AI（实时适配各平台最新检测规则，AI率直降20%以内，稳过知网、维普、万方）",
-   "url": "https://ibiling.cgref.cn/s/qyk4o6pe87",
-   "desc": "AI 论文相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 论文",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "bilingjiangaishishishipeigepingtaizuixinjianceguizeaishuaizhijiang20yineiwenguozhiwangweipuwanfang",
-   "pyi": "bljassspgptzxjcgzaszj2ynwgzwwpwf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4533",
    "name": "PaperFake AI写论文：全网首家支持博士20万字的论文生成工具 ｜ 查重率、AIGC率低于20% ｜ 3分钟5万字 ｜ 真实参考文献、数据、代码、图表 ｜ 无限修改",
    "url": "https://paperfake.cn/?q=autongxue",
@@ -89688,26 +87356,6 @@
    "weight": 55,
    "py": "paperfakeaixielunwenquanwangshoujiazhichiboshi20wanzidelunwenshengchenggongjuchazhonglvaigclvdiyu203fenzhong5wanzizhenshicankaowenxianshujudaimatubiaowuxianxiugai",
    "pyi": "pxlwqwsjzcbs2wzdlwscgjczlaldy2fz5wzzsckwxsjdmtbwxxg",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4534",
-   "name": "SpeedAI（每日 5 次免费AICG检测+参与活动得 AI 降重免费 6W 字）",
-   "url": "https://speedai.cgref.cn/s/920ep94nw1",
-   "desc": "AI 论文相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 论文",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "speedaimeiri5cimianfeiaicgjiancecanyuhuodongdeaijiangzhongmianfei6wzi",
-   "pyi": "smr5cmfajccyhddajzmf6z",
    "tags": [
     "中文"
    ]
@@ -89968,26 +87616,6 @@
    "weight": 55,
    "py": "notebooklm",
    "pyi": "n",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4549",
-   "name": "腾讯 IMA",
-   "url": "https://ima.qq.com/copilot-invite-reward-token/assist/V_5sR6qGwbypC0Af96POmQ",
-   "desc": "AI 知识库相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 知识库",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "tengxunima",
-   "pyi": "txi",
    "tags": [
     "中文"
    ]
@@ -90268,46 +87896,6 @@
    "weight": 55,
    "py": "codegeex",
    "pyi": "c",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4566",
-   "name": "讯飞绘文（小红书图文）",
-   "url": "https://turbodesk.cgref.cn/s/2znrol9nr7",
-   "desc": "AI 写作相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 写作",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunfeihuiwenxiaohongshutuwen",
-   "pyi": "xfhwxhstw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4567",
-   "name": "蛙蛙写作（小说）",
-   "url": "https://wawawriter.cgref.cn/s/20epqj1kw1",
-   "desc": "AI 写作相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 写作",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wawaxiezuoxiaoshuo",
-   "pyi": "wwxzxs",
    "tags": [
     "中文"
    ]
@@ -90873,26 +88461,6 @@
    ]
   },
   {
-   "id": "l4604",
-   "name": "微备份",
-   "url": "https://url67.ctfile.com/f/14869667-1008274064-41500b?p=kyon",
-   "desc": "微信相关相关站点",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "weibeifen",
-   "pyi": "wbf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4605",
    "name": "WeChatBackupNoRoot",
    "url": "https://github.com/ZhaoXiangLu0e/WechatBackupNoRoot",
@@ -90908,66 +88476,6 @@
    "weight": 55,
    "py": "wechatbackupnoroot",
    "pyi": "w",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4606",
-   "name": "微信留痕",
-   "url": "https://url67.ctfile.com/f/14869667-1008274067-8725cc?p=kyon",
-   "desc": "微信相关相关站点",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "weixinliuhen",
-   "pyi": "wxlh",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4607",
-   "name": "微拾",
-   "url": "https://url67.ctfile.com/f/14869667-1316038930-7d7ea1?p=kyon",
-   "desc": "微信/QQ/Tim的图片/视频/文档/语音分类浏览 + 清理 + 批量导出／不支持文字聊天导出",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "weishi",
-   "pyi": "ws",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4608",
-   "name": "微信语音助手",
-   "url": "https://url67.ctfile.com/f/14869667-1008275909-155eb9?p=kyon",
-   "desc": "可把连续几个语音合并再导出",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "weixinyuyinzhushou",
-   "pyi": "wxyyzs",
    "tags": [
     "中文"
    ]
@@ -91008,26 +88516,6 @@
    "weight": 55,
    "py": "weixinpengyouquanjizan",
    "pyi": "wxpyqjz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4619",
-   "name": "真实好友",
-   "url": "https://url67.ctfile.com/f/14869667-1422285157-1a73a6?p=kyon",
-   "desc": "微信相关相关站点",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhenshihaoyou",
-   "pyi": "zshy",
    "tags": [
     "中文"
    ]
@@ -91713,26 +89201,6 @@
    ]
   },
   {
-   "id": "l4685",
-   "name": "2026最新可用WPS专业版下载地址合集",
-   "url": "https://ima.qq.com/note/share/_AwQM7CI8w6VL50bbVVnOg",
-   "desc": "文档相关相关站点",
-   "cat": "软件应用",
-   "sub": "文档相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026zuixinkeyongwpszhuanyebanxiazaidizhiheji",
-   "pyi": "2zxkywzybxzdzhj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4687",
    "name": "Calibre 便携版",
    "url": "https://calibre-ebook.com/zh_CN/download_portable",
@@ -91873,26 +89341,6 @@
    ]
   },
   {
-   "id": "l4706",
-   "name": "Icecream PDF Editor Pro",
-   "url": "https://url67.ctfile.com/f/14869667-884637732-89ce5c?p=kyon",
-   "desc": "文档相关相关站点",
-   "cat": "软件应用",
-   "sub": "文档相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "icecreampdfeditorpro",
-   "pyi": "i",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4707",
    "name": "迅捷PDF编辑＆转换套餐－正版特惠仅需￥56元永久",
    "url": "https://lizhi.shop/products/xunjie-pdf-editor?cid=ds7afku3",
@@ -91908,106 +89356,6 @@
    "weight": 55,
    "py": "xunjiepdfbianjizhuanhuantaocanzhengbantehuijinxu56yuanyongjiu",
    "pyi": "xjpbjzhtczbthjx5yyj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4740",
-   "name": "千千静听 单文件版（本地播放器）",
-   "url": "https://url67.ctfile.com/f/14869667-1008081620-2953d2?p=kyon",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "qianqianjingtingdanwenjianbanbendibofangqi",
-   "pyi": "qqjtdwjbbdbfq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4741",
-   "name": "艾奇LRC歌词制作编辑器单文件版",
-   "url": "https://url67.ctfile.com/f/14869667-1008081710-ca5947?p=kyon",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "aiqilrcgecizhizuobianjiqidanwenjianban",
-   "pyi": "aqlgczzbjqdwjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4742",
-   "name": "GoldWave 汉化单文件版",
-   "url": "https://url67.ctfile.com/f/14869667-1008081644-020f0c?p=kyon",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "goldwavehanhuadanwenjianban",
-   "pyi": "ghhdwjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4743",
-   "name": "Cubase Elements 8",
-   "url": "https://pan.baidu.com/s/1IvvPifpSUYGa0ztYYEpOCw",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "cubaseelements8",
-   "pyi": "c",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4751",
-   "name": "MPV（可长按倍速播放）",
-   "url": "https://url67.ctfile.com/f/14869667-892830234-ef3e54?p=kyon",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "mpvkezhanganbeisubofang",
-   "pyi": "mkzabsbf",
    "tags": [
     "中文"
    ]
@@ -92113,26 +89461,6 @@
    ]
   },
   {
-   "id": "l4768",
-   "name": "万兴喵影／喵影工厂／万兴神剪手特别版",
-   "url": "https://pan.quark.cn/s/d1f6ffe19fc5",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wanxingmiaoyingmiaoyinggongchangwanxingshenjianshoutebieban",
-   "pyi": "wxmymygcwxsjstbb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4769",
    "name": "万兴喵影／喵影工厂／万兴神剪手－阿虚特惠正版19月／169年",
    "url": "https://apsgo.com/store/product/filmora?id=725",
@@ -92148,26 +89476,6 @@
    "weight": 55,
    "py": "wanxingmiaoyingmiaoyinggongchangwanxingshenjianshouaxutehuizhengban19yue169nian",
    "pyi": "wxmymygcwxsjsaxthzb1y1n",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4775",
-   "name": "ShanaEncoder",
-   "url": "https://pan.quark.cn/s/7f982d8b2f88",
-   "desc": "音视频相关相关站点",
-   "cat": "软件应用",
-   "sub": "音视频相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shanaencoder",
-   "pyi": "s",
    "tags": [
     "中文"
    ]
@@ -92353,106 +89661,6 @@
    ]
   },
   {
-   "id": "l4817",
-   "name": "百度输入法 小米定制版",
-   "url": "https://axu.lanzouj.com/iBxNG08y33nc",
-   "desc": "无广告／支持森林集皮肤／鸿蒙可用",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "baidushurufaxiaomidingzhiban",
-   "pyi": "bdsrfxmdzb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4818",
-   "name": "搜狗输入法 OPPO  定制版",
-   "url": "https://axu.lanzouj.com/iTCd1091depi",
-   "desc": "输入法相关站点",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sougoushurufaoppodingzhiban",
-   "pyi": "sgsrfodzb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4819",
-   "name": "搜狗输入法 爱老师学习机定制版",
-   "url": "https://axu.lanzouj.com/iVgAb091bhdc",
-   "desc": "功能精简／无广告",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sougoushurufaailaoshixuexijidingzhiban",
-   "pyi": "sgsrfalsxxjdzb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4820",
-   "name": "讯飞输入法 谷歌版",
-   "url": "https://axu.lanzouj.com/i3s30091cnmd",
-   "desc": "剪贴板上限999",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunfeishurufagugeban",
-   "pyi": "xfsrfggb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4821",
-   "name": "Gboard",
-   "url": "https://axu.lanzouj.com/igbTJ091d3xa",
-   "desc": "输入法相关站点",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gboard",
-   "pyi": "g",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4823",
    "name": "手心输入法",
    "url": "http://urlqh.cn/mZzm5",
@@ -92468,26 +89676,6 @@
    "weight": 55,
    "py": "shouxinshurufa",
    "pyi": "sxsrf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4824",
-   "name": "搜狗输入法 去广告精简优化版",
-   "url": "https://axu.lanzouw.com/i2Sl31xi6q1g",
-   "desc": "输入法相关站点",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sougoushurufaquguanggaojingjianyouhuaban",
-   "pyi": "sgsrfqggjjyhb",
    "tags": [
     "中文"
    ]
@@ -92533,26 +89721,6 @@
    ]
   },
   {
-   "id": "l4827",
-   "name": "Google拼音2.7.25",
-   "url": "https://url67.ctfile.com/f/14869667-1008080342-cf815e?p=kyon",
-   "desc": "输入法相关站点",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "googlepinyin2725",
-   "pyi": "gpy2",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4828",
    "name": "QQ拼音输入法 4.7经典无广告版",
    "url": "https://www.mediafire.com/file/sm1vukctq9hpw76",
@@ -92593,46 +89761,6 @@
    ]
   },
   {
-   "id": "l4831",
-   "name": "小鸭五笔",
-   "url": "https://url67.ctfile.com/f/14869667-1008080399-d293e6?p=kyon",
-   "desc": "极轻巧简洁／适合不爱折腾词库的人",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoyawubi",
-   "pyi": "xywb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4832",
-   "name": "数字五笔2013",
-   "url": "https://url67.ctfile.com/f/14869667-1008080465-2df5b2?p=kyon",
-   "desc": "输入法相关站点",
-   "cat": "软件应用",
-   "sub": "输入法",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shuziwubi2013",
-   "pyi": "szwb2",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4833",
    "name": "QQ五笔",
    "url": "http://qq.pinyin.cn/wubi/",
@@ -92653,46 +89781,6 @@
    ]
   },
   {
-   "id": "l4836",
-   "name": "VEP视频加密模式筛选器+提取器",
-   "url": "https://url67.ctfile.com/f/14869667-625683811-8d3ac0?p=kyon",
-   "desc": "加密音频／视频解码相关站点",
-   "cat": "软件应用",
-   "sub": "加密音频／视频解码",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "vepshipinjiamimoshishaixuanqitiquqi",
-   "pyi": "vspjmmssxqtqq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4837",
-   "name": "ev1转mp4／ev1视频解密",
-   "url": "https://url67.ctfile.com/f/14869667-625683798-701b4e?p=kyon",
-   "desc": "加密音频／视频解码相关站点",
-   "cat": "软件应用",
-   "sub": "加密音频／视频解码",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ev1zhuanmp4ev1shipinjiemi",
-   "pyi": "ezmspjm",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4838",
    "name": "ev4转mp4／ev4视频解密",
    "url": "https://www.mediafire.com/file/jitzm5bddwr8s6k",
@@ -92708,46 +89796,6 @@
    "weight": 55,
    "py": "ev4zhuanmp4ev4shipinjiemi",
    "pyi": "ezmspjm",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4839",
-   "name": "EV6／EV8 破解翻录限制",
-   "url": "https://spjm.vip/sp/page2/",
-   "desc": "加密音频／视频解码相关站点",
-   "cat": "软件应用",
-   "sub": "加密音频／视频解码",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ev6ev8pojiefanluxianzhi",
-   "pyi": "epjflxz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4840",
-   "name": "多款变声器APP合集",
-   "url": "https://pan.quark.cn/s/d98ae766ed54",
-   "desc": "变声器相关站点",
-   "cat": "软件应用",
-   "sub": "变声器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "duokuanbianshengqiappheji",
-   "pyi": "dkbsqahj",
    "tags": [
     "中文"
    ]
@@ -92848,26 +89896,6 @@
    "weight": 55,
    "py": "xuexiqiangguolanrenshuafengongjuzidongxuexi",
    "pyi": "xxqglrsfgjzdxx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4852",
-   "name": "学强国战答题库4564题",
-   "url": "https://axu.lanzoui.com/ibsyBnbaecf",
-   "desc": "刷课相关站点",
-   "cat": "软件应用",
-   "sub": "刷课",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xueqiangguozhandatiku4564ti",
-   "pyi": "xqgzdtk4t",
    "tags": [
     "中文"
    ]
@@ -93048,26 +90076,6 @@
    "weight": 55,
    "py": "qingsuyun",
    "pyi": "qsy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4870",
-   "name": "软件安装管家（天翼云）",
-   "url": "https://cloud.189.cn/web/share?code=Ef6rIbfiANju",
-   "desc": "软件大全相关站点",
-   "cat": "软件应用",
-   "sub": "软件大全",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ruanjiananzhuangguanjiatianyiyun",
-   "pyi": "rjazgjtyy",
    "tags": [
     "中文"
    ]
@@ -93773,26 +90781,6 @@
    ]
   },
   {
-   "id": "l4931",
-   "name": "猎豹护眼大师 单文件版",
-   "url": "https://url67.ctfile.com/f/14869667-625682183-0aff34?p=kyon",
-   "desc": "系统相关相关站点",
-   "cat": "软件应用",
-   "sub": "系统相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "liebaohuyandashidanwenjianban",
-   "pyi": "lbhydsdwjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4932",
    "name": "追光护眼",
    "url": "http://www.xabyb.com/",
@@ -93808,46 +90796,6 @@
    "weight": 55,
    "py": "zhuiguanghuyan",
    "pyi": "zghy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4933",
-   "name": "EyeCareApp",
-   "url": "https://url67.ctfile.com/f/14869667-877134681-61d14f?p=kyon",
-   "desc": "系统相关相关站点",
-   "cat": "软件应用",
-   "sub": "系统相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "eyecareapp",
-   "pyi": "e",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4936",
-   "name": "金山笔记本电池医生 独立版",
-   "url": "https://url67.ctfile.com/f/14869667-1008085424-2da75f?p=kyon",
-   "desc": "系统相关相关站点",
-   "cat": "软件应用",
-   "sub": "系统相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jinshanbijibendianchiyishengduliban",
-   "pyi": "jsbjbdcysdlb",
    "tags": [
     "中文"
    ]
@@ -96133,26 +93081,6 @@
    ]
   },
   {
-   "id": "l5070",
-   "name": "WSP图片 3.0.0.5 最终精简版",
-   "url": "https://axu.lanzouw.com/iAJgO2etbuuh",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wsptupian3005zuizhongjingjianban",
-   "pyi": "wtp3zzjjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5071",
    "name": "IrfanView 4.54 中文便携版",
    "url": "https://www.mediafire.com/folder/rhm61h43foxd5",
@@ -96168,26 +93096,6 @@
    "weight": 55,
    "py": "irfanview454zhongwenbianxieban",
    "pyi": "izwbxb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5073",
-   "name": "ACDSee Pro 11.2.0.888 精简汉化版",
-   "url": "https://axu.lanzouj.com/iHCpn01k0ilg",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "acdseepro1120888jingjianhanhuaban",
-   "pyi": "ajjhhb",
    "tags": [
     "中文"
    ]
@@ -96253,46 +93161,6 @@
    ]
   },
   {
-   "id": "l5084",
-   "name": "迅捷图片格式转换器 1.0.0.1",
-   "url": "https://url67.ctfile.com/f/14869667-965706658-8cc02f?p=kyon",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunjietupiangeshizhuanhuanqi1001",
-   "pyi": "xjtpgszhq1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5085",
-   "name": "HEICFileConverter绿色版",
-   "url": "https://url67.ctfile.com/f/14869667-965706862-722a4a?p=kyon",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "heicfileconverterlvseban",
-   "pyi": "hlsb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5090",
    "name": "天若OCR－阿虚正版特惠永久会员仅需50元",
    "url": "https://apsgo.com/store/product/tianruoocr?id=725",
@@ -96328,26 +93196,6 @@
    "weight": 55,
    "py": "baimiaoocryongjiuputonghuiyuanjinxu20yongjiuhuangjinhuiyuanjinxu30",
    "pyi": "bmoyjpthyjx2yjhjhyjx3",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5094",
-   "name": "微信 4.0.6.21  多开 + 防撤回版",
-   "url": "https://pan.quark.cn/s/c99cee94d846",
-   "desc": "社交聊天相关站点",
-   "cat": "软件应用",
-   "sub": "社交聊天",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "weixin40621duokaifangchehuiban",
-   "pyi": "wx4dkfchb",
    "tags": [
     "中文"
    ]
@@ -96468,26 +93316,6 @@
    "weight": 55,
    "py": "leidianmoniqiguoneiban",
    "pyi": "ldmnqgnb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5109",
-   "name": "雷电模拟器 海外版",
-   "url": "https://pan.quark.cn/s/96894ee0e1d7",
-   "desc": "安卓模拟器相关站点",
-   "cat": "软件应用",
-   "sub": "安卓模拟器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "leidianmoniqihaiwaiban",
-   "pyi": "ldmnqhwb",
    "tags": [
     "中文"
    ]
@@ -96633,26 +93461,6 @@
    ]
   },
   {
-   "id": "l5122",
-   "name": "DropIt 绿色版",
-   "url": "https://url67.ctfile.com/f/14869667-1008084218-b7bf87?p=kyon",
-   "desc": "桌面整理相关站点",
-   "cat": "软件应用",
-   "sub": "桌面整理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "dropitlvseban",
-   "pyi": "dlsb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5123",
    "name": "360桌面助手",
    "url": "http://www.360.cn/desktop",
@@ -96733,46 +93541,6 @@
    ]
   },
   {
-   "id": "l5128",
-   "name": "抽奖精灵",
-   "url": "https://url67.ctfile.com/f/14869667-1008085334-ac3049?p=kyon",
-   "desc": "抽签抽奖相关站点",
-   "cat": "软件应用",
-   "sub": "抽签抽奖",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "choujiangjingling",
-   "pyi": "cjjl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5132",
-   "name": "用友财务通 8.21+驱动+破解补丁",
-   "url": "https://www.mediafire.com/file/fi39mh080sbhasd",
-   "desc": "财务相关相关站点",
-   "cat": "软件应用",
-   "sub": "财务相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "yongyoucaiwutong821qudongpojiebuding",
-   "pyi": "yycwt8qdpjbd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5133",
    "name": "用友U8 12-13注册机",
    "url": "https://www.mediafire.com/file/6gdgpyitgt2bima",
@@ -96788,26 +93556,6 @@
    "weight": 55,
    "py": "yongyouu81213zhuceji",
    "pyi": "yyuzcj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5135",
-   "name": "金山打字通2016+5款游戏",
-   "url": "https://axu.lanzouu.com/iER9I1hg7p9g",
-   "desc": "打字练习相关站点",
-   "cat": "软件应用",
-   "sub": "打字练习",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jinshandazitong20165kuanyouxi",
-   "pyi": "jsdzt2kyx",
    "tags": [
     "中文"
    ]
@@ -97073,206 +93821,6 @@
    ]
   },
   {
-   "id": "l5150",
-   "name": "赛丽麦进销存",
-   "url": "https://axu.lanzouw.com/it59J2hgqxgb",
-   "desc": "进销存管理相关站点",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sailimaijinxiaocun",
-   "pyi": "slmjxc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5151",
-   "name": "金诚进销存",
-   "url": "https://axu.lanzouu.com/i3NQTol7hti",
-   "desc": "进销存管理相关站点",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jinchengjinxiaocun",
-   "pyi": "jcjxc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5152",
-   "name": "华讯库存管理免费版",
-   "url": "https://axu.lanzouu.com/igFWR1gjlt9g",
-   "desc": "进销存管理相关站点",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "huaxunkucunguanlimianfeiban",
-   "pyi": "hxkcglmfb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5153",
-   "name": "开博送货单进销存 标准版",
-   "url": "https://axu.lanzouu.com/iGUg1ol7ich",
-   "desc": "进销存管理相关站点",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "kaibosonghuodanjinxiaocunbiaozhunban",
-   "pyi": "kbshdjxcbzb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5154",
-   "name": "百货通进销存",
-   "url": "https://axu.lanzouu.com/if8FDoiy1cj",
-   "desc": "小商超、夫妻店推荐",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "baihuotongjinxiaocun",
-   "pyi": "bhtjxc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5155",
-   "name": "YC ERP3企业管理系统单机版",
-   "url": "https://axu.lanzouu.com/iVgR81gjlpgj",
-   "desc": "进销存管理相关站点",
-   "cat": "软件应用",
-   "sub": "进销存管理",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ycerp3qiyeguanlixitongdanjiban",
-   "pyi": "yqyglxtdjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5156",
-   "name": "尧佥排课系统",
-   "url": "https://url67.ctfile.com/f/14869667-1008085211-b216ef?p=kyon",
-   "desc": "排课系统相关站点",
-   "cat": "软件应用",
-   "sub": "排课系统",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "yaoqianpaikexitong",
-   "pyi": "yqpkxt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5157",
-   "name": "书生排课系统",
-   "url": "https://url67.ctfile.com/f/14869667-1008085160-5d0542?p=kyon",
-   "desc": "排课系统相关站点",
-   "cat": "软件应用",
-   "sub": "排课系统",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shushengpaikexitong",
-   "pyi": "sspkxt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5158",
-   "name": "洪仔排课分班",
-   "url": "https://axu.lanzouw.com/i9xTv2hgr7mh",
-   "desc": "排课系统相关站点",
-   "cat": "软件应用",
-   "sub": "排课系统",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "hongzaipaikefenban",
-   "pyi": "hzpkfb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5159",
-   "name": "水晶排课",
-   "url": "https://axu.lanzouw.com/iL1i02hgr5ad",
-   "desc": "排课系统相关站点",
-   "cat": "软件应用",
-   "sub": "排课系统",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shuijingpaike",
-   "pyi": "sjpk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5161",
    "name": "CAD版本大全",
    "url": "https://www.ruancang.net/#:~:text=CAD%E5%88%B6%E5%9B%BE-,autocad,-CAD2027",
@@ -97333,106 +93881,6 @@
    ]
   },
   {
-   "id": "l5170",
-   "name": "鼠大侠1.20 单文件版",
-   "url": "https://url67.ctfile.com/f/14869667-1008087434-22e83c?p=kyon",
-   "desc": "鼠标点连器相关站点",
-   "cat": "软件应用",
-   "sub": "鼠标点连器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shudaxia120danwenjianban",
-   "pyi": "sdx1dwjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5171",
-   "name": "楼月鼠标连点器3.0",
-   "url": "https://url67.ctfile.com/f/14869667-1008088568-d8e218?p=kyon",
-   "desc": "鼠标点连器相关站点",
-   "cat": "软件应用",
-   "sub": "鼠标点连器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "louyueshubiaoliandianqi30",
-   "pyi": "lysbldq3",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5172",
-   "name": "小柒鼠标连点器1.7",
-   "url": "https://url67.ctfile.com/f/14869667-1008088652-658839?p=kyon",
-   "desc": "鼠标点连器相关站点",
-   "cat": "软件应用",
-   "sub": "鼠标点连器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoqishubiaoliandianqi17",
-   "pyi": "xqsbldq1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5173",
-   "name": "VibraClick鼠标连点器",
-   "url": "https://url67.ctfile.com/f/14869667-1008088703-5dcd8f?p=kyon",
-   "desc": "鼠标点连器相关站点",
-   "cat": "软件应用",
-   "sub": "鼠标点连器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "vibraclickshubiaoliandianqi",
-   "pyi": "vsbldq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5174",
-   "name": "Specher鼠标连点器单文件版",
-   "url": "https://url67.ctfile.com/f/14869667-1008088358-8cfc94?p=kyon",
-   "desc": "鼠标点连器相关站点",
-   "cat": "软件应用",
-   "sub": "鼠标点连器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "spechershubiaoliandianqidanwenjianban",
-   "pyi": "ssbldqdwjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5192",
    "name": "豆瓣评分",
    "url": "https://wxmpurl.cn/vV4UJf0RAqk",
@@ -97468,46 +93916,6 @@
    "weight": 55,
    "py": "manmanmaiduopingtaibijialishijiagechaxun",
    "pyi": "mmmdptbjlsjgcx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5200",
-   "name": "京东 谷歌版",
-   "url": "https://axu.lanzoue.com/iymyonatsaf",
-   "desc": "购物／支付相关站点",
-   "cat": "软件应用",
-   "sub": "购物／支付",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jingdonggugeban",
-   "pyi": "jdggb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5203",
-   "name": "滴答清单 TickTick 国际版 8.0.3.0 会员版",
-   "url": "https://pan.quark.cn/s/f682c270239a",
-   "desc": "效率／办公相关站点",
-   "cat": "软件应用",
-   "sub": "效率／办公",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "didaqingdanticktickguojiban8030huiyuanban",
-   "pyi": "ddqdtgjb8hyb",
    "tags": [
     "中文"
    ]
@@ -97593,126 +94001,6 @@
    ]
   },
   {
-   "id": "l5216",
-   "name": "网易邮箱大师 去广告版",
-   "url": "https://pan.quark.cn/s/24886f956883",
-   "desc": "效率／办公相关站点",
-   "cat": "软件应用",
-   "sub": "效率／办公",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wangyiyouxiangdashiquguanggaoban",
-   "pyi": "wyyxdsqggb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5217",
-   "name": "百度网盘内部版 11.16.3",
-   "url": "https://axu.lanzouo.com/ij4QZx3m0cf",
-   "desc": "没有任何广告",
-   "cat": "软件应用",
-   "sub": "效率／办公",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "baiduwangpanneibuban11163",
-   "pyi": "bdwpnbb1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5233",
-   "name": "Quizlet 6.2.3 高级版",
-   "url": "https://axu.lanzoui.com/idLW8v1j5wd",
-   "desc": "学习／健身相关站点",
-   "cat": "软件应用",
-   "sub": "学习／健身",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "quizlet623gaojiban",
-   "pyi": "qgjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5234",
-   "name": "知米背单词 4.8.11 高级版",
-   "url": "https://axu.lanzoui.com/ib6pcze",
-   "desc": "学习／健身相关站点",
-   "cat": "软件应用",
-   "sub": "学习／健身",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhimibeidanci4811gaojiban",
-   "pyi": "zmbdc4gjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5235",
-   "name": "不背单词 4.4.3 仅去广告版",
-   "url": "https://axu.lanzoui.com/iuN9zv1i67i",
-   "desc": "学习／健身相关站点",
-   "cat": "软件应用",
-   "sub": "学习／健身",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "bubeidanci443jinquguanggaoban",
-   "pyi": "bbdc4jqggb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5236",
-   "name": "有道词典国际版 U-Dictionary 5.0.5纯净版",
-   "url": "https://axu.lanzoui.com/ineeEv1jr9c",
-   "desc": "学习／健身相关站点",
-   "cat": "软件应用",
-   "sub": "学习／健身",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "youdaocidianguojibanudictionary505chunjingban",
-   "pyi": "ydcdgjbucjb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5249",
    "name": "课程表（支持Widget）",
    "url": "https://apps.apple.com/cn/app/id916497066",
@@ -97748,26 +94036,6 @@
    "weight": 55,
    "py": "yijiankoutu",
    "pyi": "yjkt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5263",
-   "name": "BeautyPlus 美颜相机 高级版",
-   "url": "https://pan.quark.cn/s/1ec99286aa84",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "beautyplusmeiyanxiangjigaojiban",
-   "pyi": "bmyxjgjb",
    "tags": [
     "中文"
    ]
@@ -97813,26 +94081,6 @@
    ]
   },
   {
-   "id": "l5272",
-   "name": "马卡龙玩图 去广告去更新版",
-   "url": "https://axu.lanzoui.com/ik6Lcengd3e",
-   "desc": "图片相关相关站点",
-   "cat": "软件应用",
-   "sub": "图片相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "makalongwantuquguanggaoqugengxinban",
-   "pyi": "mklwtqggqgxb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5285",
    "name": "猫头鹰文件（支持SMB3）",
    "url": "https://apps.apple.com/cn/app/id1638657012",
@@ -97873,66 +94121,6 @@
    ]
   },
   {
-   "id": "l5291",
-   "name": "李跳跳",
-   "url": "https://url67.ctfile.com/f/14869667-1007782240-6cabae?p=kyon",
-   "desc": "不更新了，但可以自定义规则",
-   "cat": "软件应用",
-   "sub": "屏蔽广告／跳过广告",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "litiaotiao",
-   "pyi": "ltt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5292",
-   "name": "叮小跳",
-   "url": "https://url67.ctfile.com/f/14869667-1007782258-709b19?p=kyon",
-   "desc": "不更新了，但可以自定义规则",
-   "cat": "软件应用",
-   "sub": "屏蔽广告／跳过广告",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "dingxiaotiao",
-   "pyi": "dxt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5293",
-   "name": "轻启动",
-   "url": "https://url67.ctfile.com/f/14869667-1007782300-1f1da7?p=kyon",
-   "desc": "可以自定义规则",
-   "cat": "软件应用",
-   "sub": "屏蔽广告／跳过广告",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "qingqidong",
-   "pyi": "qqd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5294",
    "name": "开屏跳过",
    "url": "https://touchhelper.zfdang.com/",
@@ -97948,26 +94136,6 @@
    "weight": 55,
    "py": "kaipingtiaoguo",
    "pyi": "kptg",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5295",
-   "name": "TapClick",
-   "url": "https://url67.ctfile.com/f/14869667-1007785532-471320?p=kyon",
-   "desc": "可以自定义规则",
-   "cat": "软件应用",
-   "sub": "屏蔽广告／跳过广告",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "tapclick",
-   "pyi": "t",
    "tags": [
     "中文"
    ]
@@ -98028,26 +94196,6 @@
    "weight": 55,
    "py": "addons28",
    "pyi": "a",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5305",
-   "name": "谷歌地球 Google Earth Pro 便携版",
-   "url": "https://axu.lanzouw.com/i89ws2vdagxg",
-   "desc": "现须富强上网才能使用",
-   "cat": "软件应用",
-   "sub": "地图",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gugediqiugoogleearthprobianxieban",
-   "pyi": "ggdqgbxb",
    "tags": [
     "中文"
    ]
@@ -99373,486 +95521,6 @@
    ]
   },
   {
-   "id": "l5400",
-   "name": "迅游 AI 帧数大师－FPS帧数翻倍（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://fps.xunyou.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunyouaizhenshudashifpszhenshufanbeiduihuanmaaxusong3tian",
-   "pyi": "xyazsdsfzsfbdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5401",
-   "name": "给梨加速器（兑换码：阿虚 ⇨ 送终身VIP）",
-   "url": "https://www.geilijiasu.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "geilijiasuqiduihuanmaaxusongzhongshenvip",
-   "pyi": "gljsqdhmaxszsv",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5402",
-   "name": "雷神加速器（兑换码：阿虚 ⇨ 送50小时）",
-   "url": "https://sfdl.360safe.com/netunion/20140425/73ucYutfwO4PJ3RYag49_346394.exe",
-   "desc": "打折白嫖福利多／可暂停／认证大学生身份可享6折／支持主机加速",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "leishenjiasuqiduihuanmaaxusong50xiaoshi",
-   "pyi": "lsjsqdhmaxs5xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5403",
-   "name": "迅雷加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://jsq.xunlei.com/invite-to-share?uid=1194258312&from=accel_client",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunleijiasuqiduihuanmaaxusong3tian",
-   "pyi": "xljsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5404",
-   "name": "古怪加速器（兑换码：阿虚⇨ 送20小时丨每天00:00－16:00免费）",
-   "url": "https://www.ggkuai.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "guguaijiasuqiduihuanmaaxusong20xiaoshigunmeitian00001600mianfei",
-   "pyi": "ggjsqdhmaxs2xsgmt0mf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5405",
-   "name": "AK加速器（兑换码：阿虚 ⇨ 送66小时丨每天00:00－14:00免费）",
-   "url": "https://www.akspeedy.com/html/invite_new/invite_download.html?inviter=8eB3rEmS",
-   "desc": "支持主机加速／认证大学生身份可享大额优惠",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "akjiasuqiduihuanmaaxusong66xiaoshigunmeitian00001400mianfei",
-   "pyi": "ajsqdhmaxs6xsgmt0mf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5406",
-   "name": "奇妙加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://www.qimiao.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "qimiaojiasuqiduihuanmaaxusong3tian",
-   "pyi": "qmjsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5407",
-   "name": "迅游加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://www.xunyou.com/",
-   "desc": "认证大学生身份可享合租优惠，1个账号2人使用",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunyoujiasuqiduihuanmaaxusong3tian",
-   "pyi": "xyjsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5408",
-   "name": "biubiu加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://www.biubiu001.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "biubiujiasuqiduihuanmaaxusong3tian",
-   "pyi": "bjsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5409",
-   "name": "奇游加速器（兑换码：f6v076 ⇨ 送3天）",
-   "url": "https://www.qiyou.cn/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "qiyoujiasuqiduihuanmaf6v076song3tian",
-   "pyi": "qyjsqdhmfs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5410",
-   "name": "鲜牛加速器（兑换码：阿虚 ⇨ 送120小时）",
-   "url": "https://www.xianniu.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xianniujiasuqiduihuanmaaxusong120xiaoshi",
-   "pyi": "xnjsqdhmaxs1xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5411",
-   "name": "ZZ加速器（兑换码：阿虚 ⇨ 送66小时）",
-   "url": "https://www.zzjiasuqi.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zzjiasuqiduihuanmaaxusong66xiaoshi",
-   "pyi": "zjsqdhmaxs6xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5412",
-   "name": "赛博加速器（兑换码：阿虚 ⇨ 送5天）",
-   "url": "https://www.saibo.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "saibojiasuqiduihuanmaaxusong5tian",
-   "pyi": "sbjsqdhmaxs5t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5413",
-   "name": "斧牛加速器（兑换码：阿虚⇨ 送5天）",
-   "url": "https://www.fnjiasu.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "funiujiasuqiduihuanmaaxusong5tian",
-   "pyi": "fnjsqdhmaxs5t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5414",
-   "name": "Lookcn加速器（兑换码：阿虚⇨ 送5天）",
-   "url": "https://www.lookcn.net/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "lookcnjiasuqiduihuanmaaxusong5tian",
-   "pyi": "ljsqdhmaxs5t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5415",
-   "name": "野豹加速器（兑换码：阿虚 ⇨ 送7天）",
-   "url": "https://www.yebaojiasu.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "yebaojiasuqiduihuanmaaxusong7tian",
-   "pyi": "ybjsqdhmaxs7t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5416",
-   "name": "腾游加速器（兑换码：阿虚 ⇨ 送48小时）",
-   "url": "https://www.tengyoujiasu.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "tengyoujiasuqiduihuanmaaxusong48xiaoshi",
-   "pyi": "tyjsqdhmaxs4xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5417",
-   "name": "3A加速器（兑换码：阿虚 ⇨ 送48小时）",
-   "url": "https://www.3ayx.net/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "3ajiasuqiduihuanmaaxusong48xiaoshi",
-   "pyi": "3jsqdhmaxs4xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5418",
-   "name": "TM加速器（兑换码：阿虚 ⇨ 送3次免排队）",
-   "url": "https://www.tmjiasuqi.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "tmjiasuqiduihuanmaaxusong3cimianpaidui",
-   "pyi": "tjsqdhmaxs3cmpd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5419",
-   "name": "外星人加速器（兑换码：阿虚 ⇨ 送50小时）",
-   "url": "https://www.et001.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "waixingrenjiasuqiduihuanmaaxusong50xiaoshi",
-   "pyi": "wxrjsqdhmaxs5xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5420",
-   "name": "暴喵加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://www.baomiao.cn/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "baomiaojiasuqiduihuanmaaxusong3tian",
-   "pyi": "bmjsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5421",
-   "name": "海豚加速器（兑换码：阿虚 ⇨ 送3-720小时）",
-   "url": "https://www.htjsq.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "haitunjiasuqiduihuanmaaxusong3720xiaoshi",
-   "pyi": "htjsqdhmaxs3xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5422",
-   "name": "灵缇加速器（兑换码：阿虚 ⇨ 送3天）",
-   "url": "https://game.lingti.com/redeem/%E9%98%BF%E8%99%9A",
-   "desc": "有路由器插件／国内首个支持手机热点加速主机",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "lingtijiasuqiduihuanmaaxusong3tian",
-   "pyi": "ltjsqdhmaxs3t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5423",
-   "name": "快乐游加速器（兑换码：阿虚 ⇨ 送72小时）",
-   "url": "https://www.klyou.cn/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "kuaileyoujiasuqiduihuanmaaxusong72xiaoshi",
-   "pyi": "klyjsqdhmaxs7xs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5424",
    "name": "Golink（可暂停）",
    "url": "https://sfdl.360safe.com/netunion/20140425/golink_yq_346394.exe",
@@ -99868,106 +95536,6 @@
    "weight": 55,
    "py": "golinkkezanting",
    "pyi": "gkzt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5425",
-   "name": "薄荷加速器（每天00:00－17:00免费）",
-   "url": "https://jiasu.bohe.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "bohejiasuqimeitian00001700mianfei",
-   "pyi": "bhjsqmt0mf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5426",
-   "name": "CC加速器",
-   "url": "https://www.ccspeed.cn/",
-   "desc": "APP端看广告可免费领加速时长／支持Switch商店加速",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ccjiasuqi",
-   "pyi": "cjsq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5427",
-   "name": "知游加速器（看广告每日领10小时加速时长）",
-   "url": "https://www.zhifool.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhiyoujiasuqikanguanggaomeiriling10xiaoshijiasushichang",
-   "pyi": "zyjsqkggmrl1xsjssc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5428",
-   "name": "极狐加速器（看广告每日领2小时加速时长）",
-   "url": "https://jihujiasuqi.com/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jihujiasuqikanguanggaomeiriling2xiaoshijiasushichang",
-   "pyi": "jhjsqkggmrl2xsjssc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5429",
-   "name": "迅游手游加速器（做任务升级每月领时长）",
-   "url": "https://www.xunyou.mobi/",
-   "desc": "游戏加速器相关站点",
-   "cat": "游戏",
-   "sub": "游戏加速器",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xunyoushouyoujiasuqizuorenwushengjimeiyuelingshichang",
-   "pyi": "xysyjsqzrwsjmylsc",
    "tags": [
     "中文"
    ]
@@ -103413,46 +98981,6 @@
    ]
   },
   {
-   "id": "l5620",
-   "name": "DogeSMS（支持支付宝／$3起充／一手号源）",
-   "url": "https://www.dogesms.com/?utm_source=axutongxue&utm_medium=nav&utm_campaign=mediabuy_2026&utm_content=sms_section",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "dogesmszhichizhifubao3qichongyishouhaoyuan",
-   "pyi": "dzczfb3qcyshy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5621",
-   "name": "SMS-BUS（支持支付宝付款／3$起充）",
-   "url": "https://sms-bus.com/zh?ref=HKCCXDSV",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "smsbuszhichizhifubaofukuan3qichong",
-   "pyi": "szczfbfk3qc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5623",
    "name": "onlinesim（支持支付宝付款）",
    "url": "https://onlinesim.io/",
@@ -103488,106 +99016,6 @@
    "weight": 55,
    "py": "autoficationszhichizhifubaofukuan",
    "pyi": "azczfbfk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5625",
-   "name": "smspva（支持支付宝付款）",
-   "url": "https://smspva.com/",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "smspvazhichizhifubaofukuan",
-   "pyi": "szczfbfk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5626",
-   "name": "mobilesms（支持微信付款）",
-   "url": "https://mobilesms.io/",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "mobilesmszhichiweixinfukuan",
-   "pyi": "mzcwxfk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5627",
-   "name": "sms-man（支持支付宝付款）",
-   "url": "https://sms-man.com/cn",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "smsmanzhichizhifubaofukuan",
-   "pyi": "szczfbfk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5628",
-   "name": "老虎接码（支持支付宝付款／30起充）",
-   "url": "https://tiger-sms.com/cn",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "laohujiemazhichizhifubaofukuan30qichong",
-   "pyi": "lhjmzczfbfk3qc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5629",
-   "name": "北美号码接码（支持支付宝付款／11起充／有重号问题）",
-   "url": "https://sms.qisms.com/index",
-   "desc": "短信接码平台相关站点",
-   "cat": "其他",
-   "sub": "短信接码平台",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "beimeihaomajiemazhichizhifubaofukuan11qichongyouzhonghaowenti",
-   "pyi": "bmhmjmzczfbfk1qcyzhwt",
    "tags": [
     "中文"
    ]
@@ -104873,546 +100301,6 @@
    ]
   },
   {
-   "id": "l5700",
-   "name": "2022年中央遴选真题及其答案解析 提取码: 6z79",
-   "url": "https://pan.baidu.com/s/1yb80WyJZZpPCPJDAJG3Jzw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022nianzhongyanglinxuanzhentijiqidaanjiexitiquma6z79",
-   "pyi": "2nzylxztjqdajxtqm6",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5701",
-   "name": "2021粉笔联考考前冲刺班",
-   "url": "https://www.aliyundrive.com/s/McZAaUdzr4P",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021fenbiliankaokaoqianchongciban",
-   "pyi": "2fblkkqccb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5702",
-   "name": "2021安徽省公务员录用考试行政职业能力测验考前冲刺试卷4套",
-   "url": "https://www.aliyundrive.com/s/tGenoN7kiTe",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021anhuishenggongwuyuanluyongkaoshixingzhengzhiyenengliceyankaoqianchongcishijuan4tao",
-   "pyi": "2ahsgwylyksxzzynlcykqccsj4t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5703",
-   "name": "2024事业单位大全",
-   "url": "https://pan.quark.cn/s/4d39284ba6f8",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024shiyedanweidaquan",
-   "pyi": "2sydwdq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5704",
-   "name": "2022粉笔事业单位",
-   "url": "https://www.aliyundrive.com/s/zBpb5L4MvHF",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022fenbishiyedanwei",
-   "pyi": "2fbsydw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5705",
-   "name": "广西2022事业单位 提取码：lo07",
-   "url": "https://pan.baidu.com/s/12aQab6OrckS2T1A2YP7V_A?pwd=lo07",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "guangxi2022shiyedanweitiqumalo07",
-   "pyi": "gx2sydwtqml",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5706",
-   "name": "事业单位－面试 提取码：ch9b",
-   "url": "https://pan.baidu.com/s/1kVp7Pf8ayPxFK8pwOEjwhw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shiyedanweimianshitiqumach9b",
-   "pyi": "sydwmstqmc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5707",
-   "name": "2022全国各地事业单位 提取码：lo07",
-   "url": "https://pan.baidu.com/s/12aQab6OrckS2T1A2YP7V_A",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022quanguogedishiyedanweitiqumalo07",
-   "pyi": "2qggdsydwtqml",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5708",
-   "name": "结构化面试决战班（苏海伦、车春艺、宋丽超 31视频讲义）密码: kk7k",
-   "url": "https://pan.baidu.com/s/1nv568qt",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiegouhuamianshijuezhanbansuhailunchechunyisonglichao31shipinjiangyimimakk7k",
-   "pyi": "jghmsjzbshlccyslc3spjymmk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5709",
-   "name": "2021年江苏省考面试系统班",
-   "url": "https://www.aliyundrive.com/s/JFBDeoABX6d",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021nianjiangsushengkaomianshixitongban",
-   "pyi": "2njsskmsxtb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5710",
-   "name": "2021年山东省考面试系统班",
-   "url": "https://www.aliyundrive.com/s/vLW9xG1hv35",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021nianshandongshengkaomianshixitongban",
-   "pyi": "2nsdskmsxtb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5711",
-   "name": "2021为民公考刘大师面试冲刺预测题",
-   "url": "https://www.aliyundrive.com/s/GFbWnyW3iaZ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021weimingongkaoliudashimianshichongciyuceti",
-   "pyi": "2wmgkldsmsccyct",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5712",
-   "name": "2021为民公考刘大师手把手教你答结构化面试",
-   "url": "https://www.aliyundrive.com/s/GBoXrywXVRT",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021weimingongkaoliudashishoubashoujiaonidajiegouhuamianshi",
-   "pyi": "2wmgkldssbsjndjghms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5713",
-   "name": "河北三支一扶",
-   "url": "https://pan.quark.cn/s/42125c75a71b#/list/share/1a4b03db213d494e89321eea3932b00e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "hebeisanzhiyifu",
-   "pyi": "hbszyf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5714",
-   "name": "2024粉笔江西 三支一扶 提取码：rdtr",
-   "url": "https://pan.baidu.com/s/1RAYLLN8xU1Xh5r-dNv6KsA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024fenbijiangxisanzhiyifutiqumardtr",
-   "pyi": "2fbjxszyftqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5715",
-   "name": "2024粉笔江西 三支一扶 提取码：RRhm",
-   "url": "https://pan.quark.cn/s/1689894dc66e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024fenbijiangxisanzhiyifutiqumarrhm",
-   "pyi": "2fbjxszyftqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5716",
-   "name": "2023全国三支一扶 提取码：k6an",
-   "url": "https://pan.baidu.com/s/1bD6oUYzb1AgSJKZrZ9drdw?pwd=k6an",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023quanguosanzhiyifutiqumak6an",
-   "pyi": "2qgszyftqmk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5717",
-   "name": "公共基础5000题 提取码：cr0u",
-   "url": "https://pan.baidu.com/s/1VioxfZNGGXZnnV0tvNfFMw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gonggongjichu5000titiqumacr0u",
-   "pyi": "ggjc5ttqmc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5718",
-   "name": "2024版行测5000题 提取码：ahhh",
-   "url": "https://pan.baidu.com/s/1iylcSiEhbmT9cwP7kMiFww",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024banxingce5000titiqumaahhh",
-   "pyi": "2bxc5ttqma",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5719",
-   "name": "河北三支一扶 提取码：cr7t",
-   "url": "https://pan.baidu.com/s/1AwJPsjW2Llf5FO6QBvkGVA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "hebeisanzhiyifutiqumacr7t",
-   "pyi": "hbszyftqmc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5720",
-   "name": "2026年白宁公专",
-   "url": "https://pan.quark.cn/s/9c3bf410281d",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026nianbaininggongzhuan",
-   "pyi": "2nbngz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5721",
-   "name": "2026公务员粉笔国考 提取码：z486",
-   "url": "https://pan.baidu.com/s/1DqsdcrOxDQrAzKXlTKoyQA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026gongwuyuanfenbiguokaotiqumaz486",
-   "pyi": "2gwyfbgktqmz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5722",
-   "name": "2026年江苏事业单位系统班 提取码：wx8g",
-   "url": "https://pan.baidu.com/s/19J8oWpRfJzDEpDrQBdHz1g",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026nianjiangsushiyedanweixitongbantiqumawx8g",
-   "pyi": "2njssydwxtbtqmw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5723",
-   "name": "粉笔公考《2025国考季－金题精炼飞跃班",
-   "url": "https://pan.quark.cn/s/90c362334f89",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "fenbigongkao2025guokaojijintijinglianfeiyueban",
-   "pyi": "fbgk2gkjjtjlfyb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5724",
-   "name": "2025国考粉笔980系统班",
-   "url": "https://pan.quark.cn/s/b71ec28f841c",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025guokaofenbi980xitongban",
-   "pyi": "2gkfb9xtb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5725",
-   "name": "2025年公务员",
-   "url": "https://pan.quark.cn/s/fc2be3412b53",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025niangongwuyuan",
-   "pyi": "2ngwy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5726",
-   "name": "公务员资料分析速算练习软件",
-   "url": "https://url67.ctfile.com/f/14869667-1504334053-b55e89?p=kyon",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gongwuyuanziliaofenxisusuanlianxiruanjian",
-   "pyi": "gwyzlfxsslxrj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5727",
    "name": "公务员资料大全（访问密码：8527）",
    "url": "http://gongkao66688.edudisk.cn/",
@@ -105473,126 +100361,6 @@
    ]
   },
   {
-   "id": "l5730",
-   "name": "2026一建大全（更新中）",
-   "url": "https://pan.quark.cn/s/9e496aa08bbd",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijiandaquangengxinzhong",
-   "pyi": "2yjdqgxz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5731",
-   "name": "2026一建建筑",
-   "url": "https://pan.quark.cn/s/9e3aad8d4aef",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijianjianzhu",
-   "pyi": "2yjjz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5732",
-   "name": "2026一建法规",
-   "url": "https://pan.quark.cn/s/a8d01193da30",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijianfagui",
-   "pyi": "2yjfg",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5733",
-   "name": "2026一建管理",
-   "url": "https://pan.quark.cn/s/f84cb96708d6",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijianguanli",
-   "pyi": "2yjgl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5734",
-   "name": "2026一建经济",
-   "url": "https://pan.quark.cn/s/b44816ba5dcd",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijianjingji",
-   "pyi": "2yjjj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5735",
-   "name": "2026一建市政",
-   "url": "https://pan.quark.cn/s/d619dab07c6b",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026yijianshizheng",
-   "pyi": "2yjsz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5736",
    "name": "2025造价工程师",
    "url": "https://docs.qq.com/doc/DUXVmUllwS1Jud3ZV",
@@ -105613,286 +100381,6 @@
    ]
   },
   {
-   "id": "l5737",
-   "name": "2025二造免费课程",
-   "url": "https://pan.baidu.com/s/1N0ifsb2PDWUv-T9jCf92Rg?pwd=1234",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025erzaomianfeikecheng",
-   "pyi": "2ezmfkc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5738",
-   "name": "2025年造价－交通计量",
-   "url": "https://pan.baidu.com/s/1TTux2mxp4PppByQE2ZP5tw?pwd=8tz5",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025nianzaojiajiaotongjiliang",
-   "pyi": "2nzjjtjl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5739",
-   "name": "2025造价－管理",
-   "url": "https://pan.quark.cn/s/dc5e6ceb3f96",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025zaojiaguanli",
-   "pyi": "2zjgl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5740",
-   "name": "2025年造价-计价 提取码：6668",
-   "url": "https://pan.baidu.com/s/1qjaUVWSz6GTcR1kGWIbbVg",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025nianzaojiajijiatiquma6668",
-   "pyi": "2nzjjjtqm6",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5741",
-   "name": "2026年注册安全工程师",
-   "url": "https://pan.quark.cn/s/55e687a7eb56",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026nianzhuceanquangongchengshi",
-   "pyi": "2nzcaqgcs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5742",
-   "name": "2026注安SVIP班",
-   "url": "https://pan.baidu.com/s/1smBK3xX66zpn0iuYAgye3g?pwd=1606",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026zhuansvipban",
-   "pyi": "2zasb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5743",
-   "name": "2024注册电气工程师 提取码：yrot",
-   "url": "https://pan.baidu.com/s/1GPevFGppMNF6u0kuJrNDUA?pwd=yrot",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024zhucedianqigongchengshitiqumayrot",
-   "pyi": "2zcdqgcstqmy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5744",
-   "name": "注电考试必备书籍等 提取码：ehun",
-   "url": "https://pan.baidu.com/s/1L8AZw_WMTGEaqKlFsU7mzg",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhudiankaoshibibeishujidengtiqumaehun",
-   "pyi": "zdksbbsjdtqme",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5745",
-   "name": "注电基础历年真题与解析 提取码：7v5a",
-   "url": "https://pan.baidu.com/s/1vzizWnaMfGxeslRIY-fJEA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhudianjichulinianzhentiyujiexitiquma7v5a",
-   "pyi": "zdjclnztyjxtqm7",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5746",
-   "name": "2026年监理",
-   "url": "https://pan.baidu.com/s/1f38ttUkXSFJpwRfgSCz58A?pwd=i5xr",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026nianjianli",
-   "pyi": "2njl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5747",
-   "name": "2021－2024监理工程师",
-   "url": "https://pan.quark.cn/s/212333649d9e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "20212024jianligongchengshi",
-   "pyi": "2jlgcs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5748",
-   "name": "2023软考信息安全工程师 提取码: 6qk1",
-   "url": "https://pan.baidu.com/s/1WTbZKQQ04Bxk_7ox-gHS3w?pwd=6qk1",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023ruankaoxinxianquangongchengshitiquma6qk1",
-   "pyi": "2rkxxaqgcstqm6",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5749",
-   "name": "2022软考信息安全工程师 提取码: er44",
-   "url": "https://pan.baidu.com/s/13mcfAIjJ3PU72x-akJjd2Q",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022ruankaoxinxianquangongchengshitiqumaer44",
-   "pyi": "2rkxxaqgcstqme",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5750",
-   "name": "2021软考信息安全工程师（111G）",
-   "url": "https://www.aliyundrive.com/s/KFhwCF2yNCQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021ruankaoxinxianquangongchengshi111g",
-   "pyi": "2rkxxaqgcs1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5751",
    "name": "课件共享网－一建／二建／一造／监理／注安／消防／咨询",
    "url": "http://www.kjgxw.com/",
@@ -105908,346 +100396,6 @@
    "weight": 55,
    "py": "kejiangongxiangwangyijianerjianyizaojianlizhuanxiaofangzixun",
    "pyi": "kjgxwyjejyzjlzaxfzx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5752",
-   "name": "26税务师全程班",
-   "url": "https://pan.quark.cn/s/1deb1f92748e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "26shuiwushiquanchengban",
-   "pyi": "2swsqcb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5753",
-   "name": "2026经济师",
-   "url": "https://pan.quark.cn/s/331e906692a5",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026jingjishi",
-   "pyi": "2jjs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5754",
-   "name": "2026中级经济师",
-   "url": "https://pan.baidu.com/s/1p__17P2TFVpJOXEk-TGMqA?pwd=kyon",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026zhongjijingjishi",
-   "pyi": "2zjjjs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5755",
-   "name": "2026初级会计",
-   "url": "https://pan.baidu.com/s/18FvuqxH4Do2EkXdBjruadA?pwd=kyon",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026chujikuaiji",
-   "pyi": "2cjkj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5756",
-   "name": "2026中级会计",
-   "url": "https://pan.baidu.com/s/1ayc3RgGlkFsK0vk2PQySaA?pwd=kyon",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026zhongjikuaiji",
-   "pyi": "2zjkj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5757",
-   "name": "2026初中级会计",
-   "url": "https://pan.quark.cn/s/cf0ab201cbee",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026chuzhongjikuaiji",
-   "pyi": "2czjkj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5758",
-   "name": "2026税务师押题班-法律",
-   "url": "https://pan.quark.cn/s/8dfa92ff274e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026shuiwushiyatibanfalv",
-   "pyi": "2swsytbfl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5759",
-   "name": "2026税务师押题班-财会",
-   "url": "https://pan.quark.cn/s/eb0ab1613352",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026shuiwushiyatibancaikuai",
-   "pyi": "2swsytbck",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5760",
-   "name": "2026税务师押题班-实务",
-   "url": "https://pan.quark.cn/s/6d0b2117e58c",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026shuiwushiyatibanshiwu",
-   "pyi": "2swsytbsw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5761",
-   "name": "2026注册会计师",
-   "url": "https://pan.quark.cn/s/5f18df82f4fe",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026zhucekuaijishi",
-   "pyi": "2zckjs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5762",
-   "name": "2023山香教育 教师招聘",
-   "url": "https://www.aliyundrive.com/s/WTgqZGo9vkc/folder/637d1d19ad68901f55bc4d1ca79706b614d02563",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023shanxiangjiaoyujiaoshizhaopin",
-   "pyi": "2sxjyjszp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5763",
-   "name": "2023年下中小学教资笔试 提取码：ai35",
-   "url": "https://pan.baidu.com/s/1PrIEpxKcmQ8fJz---_5BNQ?pwd=ai35",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023nianxiazhongxiaoxuejiaozibishitiqumaai35",
-   "pyi": "2nxzxxjzbstqma",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5764",
-   "name": "2023教资笔试",
-   "url": "https://pan.xunlei.com/s/VNX2yy4h00QaAuHMAFJHM8bbA1?pwd=r222#",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023jiaozibishi",
-   "pyi": "2jzbs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5765",
-   "name": "2022高中教师资格证面试大集合（高中13科）",
-   "url": "https://www.aliyundrive.com/s/57vDxxKpAex/folder/6258405c36dcf6ba09564459b3b88a8640fa194d",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022gaozhongjiaoshizigezhengmianshidajihegaozhong13ke",
-   "pyi": "2gzjszgzmsdjhgz1k",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5766",
-   "name": "教师招聘中公华图山香超格粉笔等",
-   "url": "https://www.aliyundrive.com/s/eN4PS2TUSjK",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiaoshizhaopinzhonggonghuatushanxiangchaogefenbideng",
-   "pyi": "jszpzghtsxcgfbd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5767",
-   "name": "2022教资笔试幼儿园、小学、初中 提取码：1122",
-   "url": "https://pan.baidu.com/s/1DuzlkCMVwqoFQ48sKYtSIg",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022jiaozibishiyoueryuanxiaoxuechuzhongtiquma1122",
-   "pyi": "2jzbsyeyxxcztqm1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5768",
-   "name": "2022粉笔高中教资面试（英语数学语文）提取码: 9z9g",
-   "url": "https://www.aliyundrive.com/s/geKtgAMpYRL",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022fenbigaozhongjiaozimianshiyingyushuxueyuwentiquma9z9g",
-   "pyi": "2fbgzjzmsyysxywtqm9",
    "tags": [
     "中文"
    ]
@@ -106333,26 +100481,6 @@
    ]
   },
   {
-   "id": "l5773",
-   "name": "孟不凡教师招聘课程 提取码：yf73",
-   "url": "https://pan.baidu.com/s/1K-qggXj2Nk3WLmxjwedGnQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "mengbufanjiaoshizhaopinkechengtiqumayf73",
-   "pyi": "mbfjszpkctqmy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5774",
    "name": "安心考研",
    "url": "http://anxinky.ysepan.com/",
@@ -106368,86 +100496,6 @@
    "weight": 55,
    "py": "anxinkaoyan",
    "pyi": "axky",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5775",
-   "name": "2027考研大全",
-   "url": "https://pan.baidu.com/s/18LgowDdfEWvXqz_g_vRjKA?pwd=8888",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2027kaoyandaquan",
-   "pyi": "2kydq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5776",
-   "name": "26-27考研黄皮书",
-   "url": "https://pan.quark.cn/s/ff2aa09acc99",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2627kaoyanhuangpishu",
-   "pyi": "2kyhps",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5777",
-   "name": "2026考研专业课",
-   "url": "https://pan.quark.cn/s/bd4210c51f37",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026kaoyanzhuanyeke",
-   "pyi": "2kyzyk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5778",
-   "name": "2026考研税务",
-   "url": "https://pan.quark.cn/s/f5bbef3a608f",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026kaoyanshuiwu",
-   "pyi": "2kysw",
    "tags": [
     "中文"
    ]
@@ -106493,306 +100541,6 @@
    ]
   },
   {
-   "id": "l5781",
-   "name": "2020最新 考虫 四级 提取码: x769",
-   "url": "https://pan.baidu.com/s/1uL4VSzA4uHJ59aFyGorxMw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020zuixinkaochongsijitiqumax769",
-   "pyi": "2zxkcsjtqmx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5782",
-   "name": "2020年壹课六级全程班资料 提取码： 8l9c",
-   "url": "https://pan.baidu.com/s/1G9ZDr4hC_1ckmh1uYC09LA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020nianyikeliujiquanchengbanziliaotiquma8l9c",
-   "pyi": "2nykljqcbzltqm8",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5783",
-   "name": "2020大学英语四六级7月、9月真题 提取码： ew5z",
-   "url": "https://pan.baidu.com/s/1I9V1tM28ajWzYUHEiD6UfA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020daxueyingyusiliuji7yue9yuezhentitiqumaew5z",
-   "pyi": "2dxyyslj7y9yzttqme",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5784",
-   "name": "2020考虫 六级 提取码: c3qy",
-   "url": "https://pan.baidu.com/s/1R-42tXCBfHoELECs76MF4w",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020kaochongliujitiqumac3qy",
-   "pyi": "2kcljtqmc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5785",
-   "name": "2020网课四六级 提取码： 1111",
-   "url": "https://pan.baidu.com/s/1DqPgCMCDGmspwUUZLFdiWQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020wangkesiliujitiquma1111",
-   "pyi": "2wksljtqm1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5786",
-   "name": "专四词汇 词根+联想记忆法（乱序版）.pdf",
-   "url": "https://axu.lanzoue.com/ixaCZskoljc",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhuansicihuicigenlianxiangjiyifaluanxubanpdf",
-   "pyi": "zschcglxjyflxbp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5787",
-   "name": "华研外语《专四语法与词汇》1000题.pdf",
-   "url": "https://axu.lanzoue.com/iaBZss7ab5g",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "huayanwaiyuzhuansiyufayucihui1000tipdf",
-   "pyi": "hywyzsyfych1tp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5788",
-   "name": "专八词汇 词根+联想记忆法（乱序版）.mobi",
-   "url": "https://axu.lanzouj.com/iHeux0b9669c",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhuanbacihuicigenlianxiangjiyifaluanxubanmobi",
-   "pyi": "zbchcglxjyflxbm",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5789",
-   "name": "专四高频200词.pdf",
-   "url": "https://axu.lanzouj.com/iQzh90b966ad",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhuansigaopin200cipdf",
-   "pyi": "zsgp2cp",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5790",
-   "name": "2020专四全程班 提取码：6au2",
-   "url": "https://pan.baidu.com/s/1wd175yuezCaQ0EnN6ryu6g",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020zhuansiquanchengbantiquma6au2",
-   "pyi": "2zsqcbtqm6",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5791",
-   "name": "专四词汇突破 8000",
-   "url": "https://pan.baidu.com/s/1aAAEqq97UyS-vkeLNGHukw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhuansicihuitupo8000",
-   "pyi": "zschtp8",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5792",
-   "name": "软考中级-系统集成项目管理工程师（第三版）",
-   "url": "https://pan.quark.cn/s/9f8766aae82c",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "ruankaozhongjixitongjichengxiangmuguanligongchengshidisanban",
-   "pyi": "rkzjxtjcxmglgcsdsb",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5793",
-   "name": "2026软考资料汇总（初级中级高级）",
-   "url": "https://pan.quark.cn/s/1bdbcbe99e8c",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026ruankaoziliaohuizongchujizhongjigaoji",
-   "pyi": "2rkzlhzcjzjgj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5794",
-   "name": "2026年5月 野人软考高项",
-   "url": "https://pan.quark.cn/s/54c4c93b6477",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2026nian5yueyerenruankaogaoxiang",
-   "pyi": "2n5yyrrkgx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5795",
-   "name": "2025蜗牛软考高项",
-   "url": "https://pan.quark.cn/s/3117b3b4819d",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025woniuruankaogaoxiang",
-   "pyi": "2wnrkgx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5796",
    "name": "B站上大量计算机二级免费的课程",
    "url": "https://search.bilibili.com/all?keyword=%E8%AE%A1%E7%AE%97%E6%9C%BA%E4%BA%8C%E7%BA%A7&order=totalrank&duration=4&tids_1=0",
@@ -106808,246 +100556,6 @@
    "weight": 55,
    "py": "bzhanshangdaliangjisuanjierjimianfeidekecheng",
    "pyi": "bzsdljsjejmfdkc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5797",
-   "name": "2025软考高级信息系统项目管理师",
-   "url": "https://pan.quark.cn/s/7c086564cad0",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025ruankaogaojixinxixitongxiangmuguanlishi",
-   "pyi": "2rkgjxxxtxmgls",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5798",
-   "name": "2025年5月马军软考高项",
-   "url": "https://pan.xunlei.com/s/VOCuE77WIyIiA526ocXexo8YA1?pwd=9igd#",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2025nian5yuemajunruankaogaoxiang",
-   "pyi": "2n5ymjrkgx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5799",
-   "name": "2019.3完美版计算机四级题库",
-   "url": "https://axu.lanzouw.com/iYz2I57wc7i",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "20193wanmeibanjisuanjisijitiku",
-   "pyi": "2wmbjsjsjtk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5800",
-   "name": "小黑课堂计算机二级题库配套的37套试题素材",
-   "url": "https://xhkt006.lanzoux.com/iLLRxj3v4zc",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoheiketangjisuanjierjitikupeitaode37taoshitisucai",
-   "pyi": "xhktjsjejtkptd3tstsc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5801",
-   "name": "小黑课堂计算机一级题库2.0",
-   "url": "https://xhkt006.lanzoux.com/ijQv8fo946d",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoheiketangjisuanjiyijitiku20",
-   "pyi": "xhktjsjyjtk2",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5802",
-   "name": "二级C语言模拟软件",
-   "url": "https://axu.lanzouj.com/ilwiS02p72bi",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "erjicyuyanmoniruanjian",
-   "pyi": "ejcyymnrj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5803",
-   "name": "2024法考资料合集离线页面",
-   "url": "https://url67.ctfile.com/f/14869667-1377669788-1fa4ec?p=kyon",
-   "desc": "访问密码: kyon",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024fakaoziliaohejilixianyemian",
-   "pyi": "2fkzlhjlxym",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5804",
-   "name": "2021罗翔讲刑法（全48讲）",
-   "url": "https://www.aliyundrive.com/s/vCAWdwg1nyr",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021luoxiangjiangxingfaquan48jiang",
-   "pyi": "2lxjxfq4j",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5805",
-   "name": "军队文职合集（含护理岗）",
-   "url": "https://pan.quark.cn/s/970bf5f0600e",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "junduiwenzhihejihanhuligang",
-   "pyi": "jdwzhjhhlg",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5806",
-   "name": "2024军队文职 提取码：kyon",
-   "url": "https://pan.baidu.com/s/1cgLNP15GNwpSiBKwwsNV6Q?pwd=kyon",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024junduiwenzhitiqumakyon",
-   "pyi": "2jdwztqmk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5807",
-   "name": "2024军队文职 提取码：1234",
-   "url": "https://pan.baidu.com/s/1ov3AgibsxFFCp02uk35ytQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024junduiwenzhitiquma1234",
-   "pyi": "2jdwztqm1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5808",
-   "name": "2023军队文职 提取码：jmgu",
-   "url": "https://pan.baidu.com/s/1fuzwp2hb2GRmWAU8gxTMhA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023junduiwenzhitiqumajmgu",
-   "pyi": "2jdwztqmj",
    "tags": [
     "中文"
    ]
@@ -107113,46 +100621,6 @@
    ]
   },
   {
-   "id": "l5812",
-   "name": "2022福建专升本：高数、英语 提取码：qgev",
-   "url": "https://pan.baidu.com/s/1lLhfN2dBCmuVxFXqseFZ9Q",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2022fujianzhuanshengbengaoshuyingyutiqumaqgev",
-   "pyi": "2fjzsbgsyytqmq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5813",
-   "name": "2021山东专升本 提取码：sdwk",
-   "url": "https://pan.baidu.com/s/1pj9pJu71WqvJdTp7In20Dw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021shandongzhuanshengbentiqumasdwk",
-   "pyi": "2sdzsbtqms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5814",
    "name": "2021河北专接本政治／中特马哲",
    "url": "https://www.bilibili.com/video/BV1zo4y1Q7Hi",
@@ -107168,106 +100636,6 @@
    "weight": 55,
    "py": "2021hebeizhuanjiebenzhengzhizhongtemazhe",
    "pyi": "2hbzjbzzztmz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5815",
-   "name": "2020福建专升本数学",
-   "url": "https://pan.baidu.com/s/1u5RSkB1Z00hBs232HEZhfA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020fujianzhuanshengbenshuxue",
-   "pyi": "2fjzsbsx",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5816",
-   "name": "2020专升本 库课必刷题 含英语、高数、计算机 提取码: rxae",
-   "url": "https://pan.baidu.com/s/1AEv2WtY-AI0zztJEADZssg",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020zhuanshengbenkukebishuatihanyingyugaoshujisuanjitiqumarxae",
-   "pyi": "2zsbkkbsthyygsjsjtqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5817",
-   "name": "马丁PS课 提取码：rmi9",
-   "url": "https://pan.baidu.com/s/1a6OHT8kXvNO55zHaSKtQzA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "madingpsketiqumarmi9",
-   "pyi": "mdpktqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5818",
-   "name": "小甲鱼－C++",
-   "url": "https://www.123pan.com/s/bjcA-Xeqw.html",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaojiayuc",
-   "pyi": "xjyc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5820",
-   "name": "2023高一至高三高中课程大全 提取码：2x59",
-   "url": "https://pan.baidu.com/s/1BKcJbs7h6idXf_hu9-xGOQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023gaoyizhigaosangaozhongkechengdaquantiquma2x59",
-   "pyi": "2gyzgsgzkcdqtqm2",
    "tags": [
     "中文"
    ]
@@ -107308,46 +100676,6 @@
    "weight": 55,
    "py": "2024chujizhongjishegongmima63000152",
    "pyi": "2cjzjsgmm6",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5823",
-   "name": "2021社会工作者笔试 提取码：mc28",
-   "url": "https://pan.baidu.com/s/1fVGSzJikovYCOKYFlpS2jQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021shehuigongzuozhebishitiqumamc28",
-   "pyi": "2shgzzbstqmm",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5824",
-   "name": "2021房地产估价师 提取码：9999",
-   "url": "https://pan.baidu.com/s/1YtlNcCO3rpTljQikiDJluQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021fangdichangujiashitiquma9999",
-   "pyi": "2fdcgjstqm9",
    "tags": [
     "中文"
    ]
@@ -107408,306 +100736,6 @@
    "weight": 55,
    "py": "bzhanshangmianyoudaliangmianfeideyingyuerjikecheng",
    "pyi": "bzsmydlmfdyyejkc",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5828",
-   "name": "2020 水力学 提取码：i7jo",
-   "url": "https://pan.baidu.com/share/init?surl=6Jru2MCKv8xhOvYHqR1rpw",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020shuilixuetiqumai7jo",
-   "pyi": "2slxtqmi",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5829",
-   "name": "2020年内科主治 提取码：za7q",
-   "url": "https://pan.baidu.com/s/1_6bTHy8OqUSZQJBm1JdpqQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020nianneikezhuzhitiqumaza7q",
-   "pyi": "2nnkzztqmz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5830",
-   "name": "2021中医内科主治医师",
-   "url": "https://www.aliyundrive.com/s/wCMniRwsJoy/folder/617b4f6d955f1427b69c4ab4bca03a6286d3f706",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021zhongyineikezhuzhiyishi",
-   "pyi": "2zynkzzys",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5831",
-   "name": "国家电网2022届资料 提取码：1995",
-   "url": "https://pan.baidu.com/s/1VF0PLb7vt2bnD0Unkqls1w",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "guojiadianwang2022jieziliaotiquma1995",
-   "pyi": "gjdw2jzltqm1",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5832",
-   "name": "国家电网考试资料（235G）密码：h4vb",
-   "url": "https://pan.baidu.com/s/1bhWpaX-YA3OB-5hGnUYF3g",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "guojiadianwangkaoshiziliao235gmimah4vb",
-   "pyi": "gjdwkszl2mmh",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5833",
-   "name": "家庭教育指导师1－6讲",
-   "url": "https://pan.baidu.com/s/1cbHoEv",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiatingjiaoyuzhidaoshi16jiang",
-   "pyi": "jtjyzds1j",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5834",
-   "name": "手绘教程（2.79G）",
-   "url": "https://www.aliyundrive.com/s/Vx3GzTB6fRM",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shouhuijiaocheng279g",
-   "pyi": "shjc2",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5835",
-   "name": "手绘教程（426MB）",
-   "url": "https://www.aliyundrive.com/s/kncTBxoV8ZK",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shouhuijiaocheng426mb",
-   "pyi": "shjc4",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5836",
-   "name": "心能量家庭教育指导师",
-   "url": "https://pan.baidu.com/s/1cGiC6G",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xinnengliangjiatingjiaoyuzhidaoshi",
-   "pyi": "xnljtjyzds",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5837",
-   "name": "反洗钱CASM 提取码：vg0p",
-   "url": "https://pan.baidu.com/s/1oOKIAm75Qc2z_qf4t_fiAQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "fanxiqiancasmtiqumavg0p",
-   "pyi": "fxqctqmv",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5838",
-   "name": "开课吧大数据分析全栈工程师016期  提取码：slm0",
-   "url": "https://pan.baidu.com/s/1M22Ns6ILsCBAciGF_hBeAA",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "kaikebadashujufenxiquanzhangongchengshi016qitiqumaslm0",
-   "pyi": "kkbdsjfxqzgcs0qtqms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5839",
-   "name": "DB789软考高级系统分析师 提取码：8888",
-   "url": "https://pan.baidu.com/s/1c923NZcd6fZhCo3a01vNiQ",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "db789ruankaogaojixitongfenxishitiquma8888",
-   "pyi": "drkgjxtfxstqm8",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5840",
-   "name": "2023执业药师",
-   "url": "https://www.aliyundrive.com/s/racvK2cJcmT",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2023zhiyeyaoshi",
-   "pyi": "2zyys",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5841",
-   "name": "2020主管护师",
-   "url": "https://pan.baidu.com/s/17mVBkv6KIjKdCK58DzPBJw?pwd=ehzb",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2020zhuguanhushi",
-   "pyi": "2zghs",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5842",
-   "name": "2024主管药师等",
-   "url": "https://pan.quark.cn/s/940ea875de86",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024zhuguanyaoshideng",
-   "pyi": "2zgysd",
    "tags": [
     "中文"
    ]
@@ -107933,186 +100961,6 @@
    ]
   },
   {
-   "id": "l5863",
-   "name": "初中　中考中学必考文学常识（黄保余）",
-   "url": "https://pan.baidu.com/s/1fe2Wd",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongzhongkaozhongxuebikaowenxuechangshihuangbaoyu",
-   "pyi": "czzkzxbkwxcshby",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5864",
-   "name": "初中　学而思语文－黄保余全套",
-   "url": "https://pan.baidu.com/s/1dg6E7",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersiyuwenhuangbaoyuquantao",
-   "pyi": "czxesywhbyqt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5865",
-   "name": "初中　学而思初中满分作文独家资料－提取码：k6cw",
-   "url": "https://pan.baidu.com/s/1rSQAIs3-Xi67S0N9FPVCvA",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersichuzhongmanfenzuowendujiaziliaotiqumak6cw",
-   "pyi": "czxesczmfzwdjzltqmk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5866",
-   "name": "小学　学而思1-6年级语文精品资源合集－提取码：f5dg",
-   "url": "https://pan.baidu.com/s/1VUqAjp5M1J5RkaN0ruoClg",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersi16nianjiyuwenjingpinziyuanhejitiqumaf5dg",
-   "pyi": "xxxes1njywjpzyhjtqmf",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5867",
-   "name": "小学　学而思小学作文全套",
-   "url": "https://pan.baidu.com/s/1FTp0Gm7aP6joVUBRhsZ8Pg?pwd=100z",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersixiaoxuezuowenquantao",
-   "pyi": "xxxesxxzwqt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5868",
-   "name": "小学　2012春季二年级说话写话训练营1-10－提取码：j3s9",
-   "url": "https://pan.baidu.com/s/1D54-jKJ_idBem6-XwFBUIQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxue2012chunjiernianjishuohuaxiehuaxunlianying110tiqumaj3s9",
-   "pyi": "xx2cjenjshxhxly1tqmj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5869",
-   "name": "初中　作业帮－宋北平－语文阅读能力训练营 提取码：y7b9",
-   "url": "https://pan.baidu.com/s/1mU6NkzEt8CjjCAxfo40vDw",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongzuoyebangsongbeipingyuwenyuedunenglixunlianyingtiqumay7b9",
-   "pyi": "czzybsbpywydnlxlytqmy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5870",
-   "name": "初中　作业帮－宋北平－2020资料全套 提取码：9dir",
-   "url": "https://pan.baidu.com/s/1gbl5yM5S2swspwrrP6Sd4Q",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongzuoyebangsongbeiping2020ziliaoquantaotiquma9dir",
-   "pyi": "czzybsbp2zlqttqm9",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5871",
-   "name": "初中　作业帮－宋北平－7次课写好中学考场作文 提取码：rd5y",
-   "url": "https://pan.baidu.com/s/18n0AsKTNTXDa5fr8-5B_NQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongzuoyebangsongbeiping7cikexiehaozhongxuekaochangzuowentiqumard5y",
-   "pyi": "czzybsbp7ckxhzxkczwtqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5872",
    "name": "高中　高考语文杨洋（B站）",
    "url": "https://space.bilibili.com/443051548",
@@ -108168,126 +101016,6 @@
    "weight": 55,
    "py": "gaozhongdongtengyuwenbzhan",
    "pyi": "gzdtywbz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5875",
-   "name": "小学　学而思六年级数学（人教版）35讲 张新刚－提取码：qnsG",
-   "url": "https://pan.baidu.com/s/1BvecrhkvbJZ8MdbMySfS0A",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersiliunianjishuxuerenjiaoban35jiangzhangxingangtiqumaqnsg",
-   "pyi": "xxxeslnjsxrjb3jzxgtqmq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5876",
-   "name": "小学　学而思 新一年级奥数年卡（竞赛班）史乐",
-   "url": "https://pan.baidu.com/s/18H0VGzzku0ypFBMku-8uVQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersixinyinianjiaoshuniankajingsaibanshile",
-   "pyi": "xxxesxynjasnkjsbsl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5877",
-   "name": "小学　学而思数学思维训练1-6年级－提取码：i7o8",
-   "url": "https://pan.baidu.com/s/1ln5vv_jYitUO3j7K8XgrhA",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersishuxuesiweixunlian16nianjitiqumai7o8",
-   "pyi": "xxxessxswxl1njtqmi",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5878",
-   "name": "小学　学而思数学思维训练1-6年级－提取码：s6qq",
-   "url": "https://pan.baidu.com/s/1Drufy-seTRD_BUz25CVt3w",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersishuxuesiweixunlian16nianjitiqumas6qq",
-   "pyi": "xxxessxswxl1njtqms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5879",
-   "name": "小学　学而思全六年级奥数四季班－提取码：vmq1",
-   "url": "https://pan.baidu.com/s/1cqjmvDt1PEmF0ZrL-WVBpw",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersiquanliunianjiaoshusijibantiqumavmq1",
-   "pyi": "xxxesqlnjassjbtqmv",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5880",
-   "name": "初中　学而思初中数学竞赛课程－提取码：8tm1",
-   "url": "https://pan.baidu.com/s/11HMrqvuzezJUP6vfV0OdEg",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersichuzhongshuxuejingsaikechengtiquma8tm1",
-   "pyi": "czxesczsxjskctqm8",
    "tags": [
     "中文"
    ]
@@ -108373,66 +101101,6 @@
    ]
   },
   {
-   "id": "l5885",
-   "name": "小学　学而思小学英语1-6年级－提取码：t8jr",
-   "url": "https://pan.baidu.com/s/1CUbPxqLaeQizRZF82OEuWQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersixiaoxueyingyu16nianjitiqumat8jr",
-   "pyi": "xxxesxxyy1njtqmt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5886",
-   "name": "小学　学而思英语教材－提取码：tegl",
-   "url": "https://pan.baidu.com/s/16kiNLe27696ZXtIBt8EN5A",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersiyingyujiaocaitiqumategl",
-   "pyi": "xxxesyyjctqmt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5887",
-   "name": "初中　学而思－刘飞飞－初二英语",
-   "url": "https://pan.baidu.com/s/1chjtt9",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersiliufeifeichueryingyu",
-   "pyi": "czxeslffceyy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5888",
    "name": "初中　中高考英语曹永老师（B站）",
    "url": "https://space.bilibili.com/316371543/favlist?fid=949178743",
@@ -108468,86 +101136,6 @@
    "weight": 55,
    "py": "gaozhongcaoyongyingyubzhan",
    "pyi": "gzcyyybz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5890",
-   "name": "初中　学而思－宋泽穹（学霸气息）－初三物理（百度云）",
-   "url": "https://pan.baidu.com/s/165eb",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersisongzeqiongxuebaqixichusanwulibaiduyun",
-   "pyi": "czxesszqxbqxcswlbdy",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5891",
-   "name": "初中　学而思－宋泽穹（学霸气息）－初三物理复习（百度云）提取码：r053",
-   "url": "https://pan.baidu.com/s/1jhJPtat91THHRbDYV88nEQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersisongzeqiongxuebaqixichusanwulifuxibaiduyuntiqumar053",
-   "pyi": "czxesszqxbqxcswlfxbdytqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5892",
-   "name": "初中　学而思－王闯（幽默风趣）－初二初三物理",
-   "url": "https://pan.baidu.com/s/1cpSujj",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersiwangchuangyoumofengquchuerchusanwuli",
-   "pyi": "czxeswcymfqcecswl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5893",
-   "name": "初中　作业帮－李海涛－中考二轮物理尖端班 （百度云）提取码：nqrg",
-   "url": "https://pan.baidu.com/s/191_5Bl-oimBTK-Z1VC05_Q",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongzuoyebanglihaitaozhongkaoerlunwulijianduanbanbaiduyuntiqumanqrg",
-   "pyi": "czzyblhtzkelwljdbbdytqmn",
    "tags": [
     "中文"
    ]
@@ -108628,26 +101216,6 @@
    "weight": 55,
    "py": "gaozhongchenlaoshiqiaoheibanbzhan",
    "pyi": "gzclsqhbbz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5898",
-   "name": "初三　学而思－陈谭飞化学（百度云）",
-   "url": "https://pan.baidu.com/s/1q-gYscBiZzqqMCiAYokI2A",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chusanxueersichentanfeihuaxuebaiduyun",
-   "pyi": "csxesctfhxbdy",
    "tags": [
     "中文"
    ]
@@ -108773,26 +101341,6 @@
    ]
   },
   {
-   "id": "l5905",
-   "name": "高中　刘勖雯文综（百度云）提取码：shen",
-   "url": "https://pan.baidu.com/s/1GA0e6fdX_7U_0VI81kS5Uw",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gaozhongliuxuwenwenzongbaiduyuntiqumashen",
-   "pyi": "gzlxwwzbdytqms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5906",
    "name": "高中　Koi大大（B站）",
    "url": "https://space.bilibili.com/280683362",
@@ -108813,26 +101361,6 @@
    ]
   },
   {
-   "id": "l5907",
-   "name": "高中　刘勖雯历史（百度云）提取码：shen",
-   "url": "https://pan.baidu.com/s/1I5g0Khr75DL-yLWtO64xwQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gaozhongliuxuwenlishibaiduyuntiqumashen",
-   "pyi": "gzlxwlsbdytqms",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5908",
    "name": "高中　历史老师定哥（B站）（强推一张图搞定历史/阶段特征系列）",
    "url": "https://space.bilibili.com/321084528/video",
@@ -108848,46 +101376,6 @@
    "weight": 55,
    "py": "gaozhonglishilaoshidinggebzhanqiangtuiyizhangtugaodinglishijieduantezhengxilie",
    "pyi": "gzlslsdgbzqtyztgdlsjdtzxl",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5909",
-   "name": "高中　刘勖雯地理（百度云）提取码：45b3",
-   "url": "https://pan.baidu.com/s/1OoPzWjw1DUNjUYbkrbZlvQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gaozhongliuxuwendilibaiduyuntiquma45b3",
-   "pyi": "gzlxwdlbdytqm4",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5910",
-   "name": "高中　安迎地理（百度云）",
-   "url": "https://pan.baidu.com/s/1dOD6E",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gaozhonganyingdilibaiduyun",
-   "pyi": "gzaydlbdy",
    "tags": [
     "中文"
    ]
@@ -108973,26 +101461,6 @@
    ]
   },
   {
-   "id": "l5915",
-   "name": "小　学　清华大学附属小学讲师（中国教育电视台同步课堂）视频下载工具",
-   "url": "https://axu.lanzoue.com/iGZuvp4bkte",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxueqinghuadaxuefushuxiaoxuejiangshizhongguojiaoyudianshitaitongbuketangshipinxiazaigongju",
-   "pyi": "xxqhdxfsxxjszgjydsttbktspxzgj",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5916",
    "name": "小初高　乐乐课堂（优酷）理科全科＋课程超级优质",
    "url": "https://i.youku.com/i/UMTY2NDE3MTMwOA==",
@@ -109028,66 +101496,6 @@
    "weight": 55,
    "py": "xiaochugaoleleketangbzhanlikequankekechengchaojiyouzhi",
    "pyi": "xcgllktbzlkqkkccjyz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5918",
-   "name": "初　中　学而思新课（多学科）",
-   "url": "https://pan.baidu.com/s/1gA1Dj",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersixinkeduoxueke",
-   "pyi": "czxesxkdxk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5919",
-   "name": "初　中　学而思七大能力－提取码：rk9y",
-   "url": "https://pan.baidu.com/s/1p7A-_r9xnBfG-MFpVH81Ug",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "chuzhongxueersiqidanenglitiqumark9y",
-   "pyi": "czxesqdnltqmr",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5920",
-   "name": "小　学　学而思语文／数学／英语－提取码：2oh0",
-   "url": "https://pan.baidu.com/s/19TGy9thMIFvhAfTklLTlSQ",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaoxuexueersiyuwenshuxueyingyutiquma2oh0",
-   "pyi": "xxxesywsxyytqm2",
    "tags": [
     "中文"
    ]
