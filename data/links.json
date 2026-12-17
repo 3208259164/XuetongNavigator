@@ -1,5 +1,5 @@
 {
- "count": 4860,
+ "count": 4858,
  "updated": "2026-12-17",
  "cats": [
   "推荐",
@@ -14369,29 +14369,6 @@
    ]
   },
   {
-   "id": "l0439",
-   "name": "影视APP 安卓/IOS端",
-   "url": "https://khdapp.pages.dev/",
-   "desc": "影视APP 安卓/IOS端，收录于影视分类。",
-   "cat": "影视",
-   "sub": "影视资源",
-   "icon": "icons/l0439.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "yingshianzhuoduan",
-   "pyi": "ysazd",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0297",
    "name": "影视大全",
    "url": "https://yingshidaquan.top",
@@ -16047,27 +16024,6 @@
    "weight": 60,
    "py": "fanzufangsong",
    "pyi": "fzfs",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0491",
-   "name": "立即访问",
-   "url": "https://navhh.pages.dev/",
-   "desc": "本网站提供夸克、迅雷、百度网盘等各类APP资源分享，包括电子书APP、漫画APP、影视APP、游戏APP、音乐APP",
-   "cat": "动漫漫画",
-   "sub": "网址导航",
-   "icon": "icons/l0491.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 60,
-   "py": "lijifangwen",
-   "pyi": "ljfw",
    "tags": [
     "中文",
     "免费"

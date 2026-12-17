@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1528,
+ "checked": 1526,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -4743,13 +4743,6 @@
    "http": 403
   },
   {
-   "id": "l0439",
-   "name": "影视APP 安卓/IOS端",
-   "url": "https://khdapp.pages.dev/",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0356",
    "name": "射手网(伪)",
    "url": "https://assrt.net",
@@ -5257,13 +5250,6 @@
    "id": "l0455",
    "name": "漫画导航大全 50+在线看",
    "url": "https://manhua.hezidh.com/",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0491",
-   "name": "立即访问",
-   "url": "https://navhh.pages.dev/",
    "result": "ok",
    "http": 200
   },
