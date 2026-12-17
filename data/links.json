@@ -1,5 +1,5 @@
 {
- "count": 4876,
+ "count": 4860,
  "updated": "2026-12-17",
  "cats": [
   "推荐",
@@ -4582,28 +4582,6 @@
    ]
   },
   {
-   "id": "l0225",
-   "name": "好搜短剧屋",
-   "url": "https://www.duanjuwu.cn",
-   "desc": "专注夸克短剧资源的网盘搜索引擎",
-   "cat": "网盘资源",
-   "sub": "夸克网盘-短剧",
-   "icon": "icons/l0225.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "haosouduanjuwu",
-   "pyi": "hsdjw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l0337",
    "name": "妙搜云",
    "url": "https://msmy.cn",
@@ -4788,27 +4766,6 @@
    ]
   },
   {
-   "id": "l0430",
-   "name": "百度漫画·小说·音乐更多资源",
-   "url": "https://txww.pages.dev/xunlei",
-   "desc": "迅雷综合资源索引库",
-   "cat": "网盘资源",
-   "sub": "热门网盘资源",
-   "icon": "icons/l0430.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "baidumanhuaxiaoshuoyinyuegengduoziyuan",
-   "pyi": "bdmhxsyygdzy",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0928",
    "name": "盘友圈",
    "url": "https://panyq.com",
@@ -4849,73 +4806,6 @@
    "weight": 78,
    "py": "pansou",
    "pyi": "ps",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0229",
-   "name": "短剧库",
-   "url": "https://duanjuku.top",
-   "desc": "短剧库是一个专注国产短剧的...",
-   "cat": "网盘资源",
-   "sub": "夸克网盘-短剧",
-   "icon": "icons/l0229.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 78,
-   "py": "duanjuku",
-   "pyi": "djk",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0226",
-   "name": "短剧查查网",
-   "url": "https://duanjuchacha.com",
-   "desc": "专注夸克网盘的短剧资源网站",
-   "cat": "网盘资源",
-   "sub": "夸克网盘-短剧",
-   "icon": "icons/l0226.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "duanjuzhazhawang",
-   "pyi": "djzzw",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0224",
-   "name": "短剧资源网",
-   "url": "https://djzyw.com",
-   "desc": "以夸克网盘分享为主的短剧网站",
-   "cat": "网盘资源",
-   "sub": "夸克网盘-短剧",
-   "icon": "icons/l0224.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "duanjuziyuanwang",
-   "pyi": "djzyw",
    "tags": [
     "中文",
     "免费"
@@ -4987,29 +4877,6 @@
    "weight": 78,
    "py": "zhuixinfan",
    "pyi": "zxf",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0227",
-   "name": "黑豆短剧",
-   "url": "https://www.hddj.cc",
-   "desc": "提供全网短剧资源下载（夸克网盘）的短剧网站",
-   "cat": "网盘资源",
-   "sub": "夸克网盘-短剧",
-   "icon": "icons/l0227.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 78,
-   "py": "heidouduanju",
-   "pyi": "hddj",
    "tags": [
     "中文",
     "免费"
@@ -9160,26 +9027,6 @@
    ]
   },
   {
-   "id": "l0896",
-   "name": "优优教程网",
-   "url": "https://uiiiuiii.com",
-   "desc": "设计类免费教程网站",
-   "cat": "学习资料",
-   "sub": "软件教程",
-   "icon": "icons/l0896.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 72,
-   "py": "youyoujiaochengwang",
-   "pyi": "yyjcw",
-   "tags": [
-    "免费"
-   ]
-  },
-  {
    "id": "l0937",
    "name": "全国图书馆参考联盟",
    "url": "http://www.ucdrs.superlib.net",
@@ -12945,29 +12792,6 @@
    ]
   },
   {
-   "id": "l0429",
-   "name": "超1000+电脑|单机手游合辑 网盘",
-   "url": "https://wendeng.pages.dev/",
-   "desc": "提供最全面的网盘资源合集，涵盖热门电影、美剧、动漫、电子书（含Zlibrary）、PC游戏、实用电脑手机软件、IT编程教程及副业赚钱项目。一键直达，高效获取学习和娱乐资源。",
-   "cat": "软件应用",
-   "sub": "手机/电脑软件",
-   "icon": "icons/l0429.png",
-   "src": [
-    "wangpan"
-   ],
-   "risk": [
-    "网盘资源"
-   ],
-   "status": "ok",
-   "weight": 65,
-   "py": "chaodiannaodanjishouyouhejiwangpan",
-   "pyi": "cdndjsyhjwp",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
    "id": "l0857",
    "name": "软仓",
    "url": "https://ruancang.net",
@@ -14516,27 +14340,6 @@
    "weight": 62,
    "py": "sheshouwangwei",
    "pyi": "ssww",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0292",
-   "name": "小唐短剧",
-   "url": "https://bikamanhuaapp.com",
-   "desc": "专注短剧资源（国内外）的网站",
-   "cat": "影视",
-   "sub": "在线影视",
-   "icon": "icons/l0292.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 62,
-   "py": "xiaotangduanju",
-   "pyi": "xtdj",
    "tags": [
     "中文",
     "免费"
@@ -84193,26 +83996,6 @@
    ]
   },
   {
-   "id": "l4392",
-   "name": "Sider",
-   "url": "https://sider.ai/invited?c=50da5fb6c0a8b5712d42d7a25db0bef0",
-   "desc": "聚合多个AI／每日可免费使用",
-   "cat": "AI 工具",
-   "sub": "国外 AI",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "sider",
-   "pyi": "s",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l4393",
    "name": "Nvidia",
    "url": "https://build.nvidia.com/",
@@ -84728,26 +84511,6 @@
    "weight": 55,
    "py": "wrtn",
    "pyi": "w",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4425",
-   "name": "智谱 Zcode（新用户送 1 亿 token）",
-   "url": "https://zcode.z.ai/invite/VYGBUTUY",
-   "desc": "AI 电脑助手相关站点",
-   "cat": "AI 工具",
-   "sub": "AI 电脑助手",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zhipuzcodexinyonghusong1yitoken",
-   "pyi": "zpzxyhs1yt",
    "tags": [
     "中文"
    ]
@@ -96773,46 +96536,6 @@
    ]
   },
   {
-   "id": "l5770",
-   "name": "2021小学教师资格证基础导学课（共3期）",
-   "url": "http://t.cn/A669ZcPP",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021xiaoxuejiaoshizigezhengjichudaoxuekegong3qi",
-   "pyi": "2xxjszgzjcdxkg3q",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5771",
-   "name": "2021小学教师资格证章节考点巩固（共22期）",
-   "url": "http://t.cn/A669ZVFq",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2021xiaoxuejiaoshizigezhengzhangjiekaodiangonggugong22qi",
-   "pyi": "2xxjszgzzjkdggg2q",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5772",
    "name": "2021 下教资科三 - 数学 提取码：1i68",
    "url": "https://alywp.net/3sVEfz",
@@ -96928,46 +96651,6 @@
    "weight": 55,
    "py": "kukewangxiaozhuanshengbenzhuanchabenmianfeitikulubokeduodiqu",
    "pyi": "kkwxzsbzcbmftklbkddq",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5821",
-   "name": "2024中级社工",
-   "url": "https://s.yam.com/Lp1ab",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024zhongjishegong",
-   "pyi": "2zjsg",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5822",
-   "name": "2024初级／中级社工 密码：63000152",
-   "url": "http://ddkj.edudisk.cn/",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "2024chujizhongjishegongmima63000152",
-   "pyi": "2cjzjsgmm6",
    "tags": [
     "中文"
    ]
@@ -98148,26 +97831,6 @@
    "weight": 55,
    "py": "wangkedaanba",
    "pyi": "wkdab",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5973",
-   "name": "网课小帮手",
-   "url": "http://www.studypro.club/",
-   "desc": "免费搜题相关站点",
-   "cat": "学习资料",
-   "sub": "免费搜题",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wangkexiaobangshou",
-   "pyi": "wkxbs",
    "tags": [
     "中文"
    ]

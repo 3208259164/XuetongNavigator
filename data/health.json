@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1537,
+ "checked": 1528,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -1516,13 +1516,6 @@
    "http": 200
   },
   {
-   "id": "l0225",
-   "name": "好搜短剧屋",
-   "url": "https://www.duanjuwu.cn",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0345",
    "name": "刀搜盘",
    "url": "https://www.daoso.cn",
@@ -1558,13 +1551,6 @@
    "http": 200
   },
   {
-   "id": "l0430",
-   "name": "百度漫画·小说·音乐更多资源",
-   "url": "https://txww.pages.dev/xunlei",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0928",
    "name": "盘友圈",
    "url": "https://panyq.com",
@@ -1577,13 +1563,6 @@
    "url": "https://video.ainunu.com",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0226",
-   "name": "短剧查查网",
-   "url": "https://duanjuchacha.com",
-   "result": "env",
-   "http": "SSLError"
   },
   {
    "id": "l0222",
@@ -1624,13 +1603,6 @@
    "id": "l0328",
    "name": "迅雷电影天堂",
    "url": "https://www.xl720.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0227",
-   "name": "黑豆短剧",
-   "url": "https://www.hddj.cc",
    "result": "ok",
    "http": 200
   },
@@ -1719,13 +1691,6 @@
    "http": 200
   },
   {
-   "id": "l0224",
-   "name": "短剧资源网",
-   "url": "https://djzyw.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0577",
    "name": "Cobalt",
    "url": "https://cobalt.tools",
@@ -1787,13 +1752,6 @@
    "url": "https://arc.tencent.com/zh/ai-demos/humansegmentation",
    "result": "ok",
    "http": 200
-  },
-  {
-   "id": "l0229",
-   "name": "短剧库",
-   "url": "https://duanjuku.top",
-   "result": "server_error",
-   "http": 500
   },
   {
    "id": "l0058",
@@ -3063,13 +3021,6 @@
    "http": 200
   },
   {
-   "id": "l0896",
-   "name": "优优教程网",
-   "url": "https://uiiiuiii.com",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0545",
    "name": "大学生自学网",
    "url": "http://v.dxsbb.com",
@@ -4295,13 +4246,6 @@
    "http": 200
   },
   {
-   "id": "l0429",
-   "name": "超1000+电脑|单机手游合辑 网盘",
-   "url": "https://wendeng.pages.dev/",
-   "result": "ok",
-   "http": 200
-  },
-  {
    "id": "l0858",
    "name": "系统迷",
    "url": "https://www.xitmi.com",
@@ -4858,13 +4802,6 @@
    "id": "l0445",
    "name": "奈飞工厂 奈飞在线看",
    "url": "https://netflixgc.2rdh.com/",
-   "result": "ok",
-   "http": 200
-  },
-  {
-   "id": "l0292",
-   "name": "小唐短剧",
-   "url": "https://bikamanhuaapp.com",
    "result": "ok",
    "http": 200
   },
