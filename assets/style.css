@@ -144,6 +144,14 @@ input{font-family:inherit}
 html[data-theme="dark"] .chip.on{color:#0e1116}
 
 .stat{padding:12px 20px 0;font-size:12px;color:var(--faint)}
+.fav-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.fav-act{
+  padding:6px 13px;border-radius:999px;font-size:12.5px;
+  background:var(--panel);border:1px solid var(--line);color:var(--sub);
+  transition:all .16s;white-space:nowrap;cursor:pointer;
+}
+.fav-act:hover{border-color:var(--brand);color:var(--brand)}
+.fav-tip{font-size:12px;color:var(--faint)}
 
 /* ---------- 卡片网格 ---------- */
 .grid{

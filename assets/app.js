@@ -417,7 +417,10 @@
       crumb.innerHTML = '<h2>我的收藏</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
       renderTagBar();
-      $('#stat').textContent = '';
+      $('#stat').innerHTML = '<div class="fav-bar">' +
+        '<button class="fav-act" id="exportBtn" type="button">&#8681; 导出收藏</button>' +
+        '<button class="fav-act" id="importBtn" type="button">&#8682; 导入收藏</button>' +
+        '<span class="fav-tip">收藏存在本机浏览器，换设备用导出 / 导入搬过去</span></div>';
     } else if (state.view === 'new') {
       crumb.innerHTML = '<h2>最近新增</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
@@ -731,7 +734,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = 'bd0d706406';
+  var DATA_VER = '571d49f046';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
