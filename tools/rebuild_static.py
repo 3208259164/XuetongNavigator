@@ -409,6 +409,23 @@ def main():
             if r.returncode != 0:
                 print((r.stderr or '')[-800:])
 
+    # 首页首屏预览 data/home.json（tools/gen_home.py 生成，与 links.json 同源）
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import gen_home
+        want_h = json.dumps(gen_home.build(), ensure_ascii=False, separators=(',', ':'))
+    except Exception as e:
+        want_h = None
+        problems.append('生成 data/home.json 失败：%s' % e)
+    if want_h is not None:
+        hp = os.path.join(ROOT, 'data', 'home.json')
+        cur_h = open(hp, encoding='utf-8').read() if os.path.exists(hp) else ''
+        if cur_h != want_h:
+            problems.append('data/home.json 与 links.json 不一致')
+            if not check:
+                open(hp, 'w', encoding='utf-8').write(want_h)
+                print('已重建 data/home.json（%d 字节）' % len(want_h.encode('utf-8')))
+
     if problems:
         print('发现 %d 处不一致：' % len(problems))
         for x in problems:

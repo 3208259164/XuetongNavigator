@@ -12,6 +12,10 @@
   var CATS = [];
   var HEALTH = null;
   var TOPICS = [];
+  var HOME = null;     // data/home.json：首屏预览（每类前 8 条 + 标签计数 + 总数）
+  var TOTAL = 0;       // 全站条数
+  var FULL = false;    // DATA 是否已切到全量（links.json）
+  var FULLQ = null;    // 全量加载中排队的回调
   var lastFocus = null;
   var favs = new Set();
   var list = [];
@@ -63,10 +67,10 @@
       var raw;
       try { raw = JSON.parse(fr.result); } catch (e) { alert('导入失败：不是有效的 JSON 文件'); return; }
       var ids = Array.isArray(raw) ? raw : (raw && raw.ids) || [];
-      var valid = new Set(DATA.map(function (x) { return x.id; }));
+      var valid = FULL ? new Set(DATA.map(function (x) { return x.id; })) : null;
       var add = 0, skip = 0;
       ids.forEach(function (id) {
-        if (!valid.has(id)) { skip++; return; }
+        if (valid && !valid.has(id)) { skip++; return; }
         if (favs.has(id)) return;
         favs.add(id); add++;
       });
@@ -96,7 +100,7 @@
   function renderCats() {
     var wrap = $('#catList');
     var html = '<button class="cat-item' + (state.view === 'all' && state.cat === 'all' ? ' on' : '') + '" data-cat="all" type="button">' +
-      '<span class="ci">⌂</span><span class="cn">全部收录</span><span class="cc">' + DATA.length + '</span></button>';
+      '<span class="ci">⌂</span><span class="cn">全部收录</span><span class="cc">' + (FULL ? DATA.length : TOTAL) + '</span></button>';
     CATS.forEach(function (c) {
       if (!c.count) return;
       html += '<button class="cat-item' + (state.view === 'all' && state.cat === c.name ? ' on' : '') + '" data-cat="' + esc(c.name) + '" type="button">' +
@@ -399,6 +403,12 @@
     var grid = $('#grid');
     grid.classList.remove('secs');
     if (reset) { grid.innerHTML = ''; state.shown = 0; }
+    if (!FULL && needsFull()) {
+      // 分类浏览 / 搜索 / 收藏 / 最近新增 / 标签筛选：先补全量数据，再重走一遍 render
+      if (reset) { var skh = ''; for (var si = 0; si < 8; si++) skh += '<div class="sk"></div>'; grid.innerHTML = skh; }
+      ensureFull(function () { render(reset); });
+      return;
+    }
     list = filtered();
 
     // 面包屑与子类
@@ -420,10 +430,10 @@
     } else {
       var cname = state.cat === 'all' ? '全部收录' : state.cat;
       document.title = state.cat === 'all' ? '资源导航 | 精选网站与工具收录' : cname + ' | 资源导航';
-      crumb.innerHTML = '<h2>' + esc(cname) + '</h2><span class="cnt">' + list.length + ' 个站点</span>';
+      crumb.innerHTML = '<h2>' + esc(cname) + '</h2><span class="cnt">' + (FULL ? list.length : TOTAL) + ' 个站点</span>';
       renderSubs();
       renderTagBar();
-      $('#stat').textContent = '收录 ' + DATA.length + ' 个站点，按分类整理' + healthLine();
+      $('#stat').textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
     }
 
     if (!list.length) {
@@ -453,12 +463,16 @@
     var bar = $('#tagBar');
     if (!bar) return;
     if (state.view === 'fav' || state.q.trim()) { bar.innerHTML = ''; return; }
-    var pool = DATA.filter(function (it) {
-      if (state.cat !== 'all' && it.cat !== state.cat) return false;
-      return true;
-    });
     var cnt = {};
-    pool.forEach(function (it) { (it.tags || []).forEach(function (t) { cnt[t] = (cnt[t] || 0) + 1; }); });
+    if (!FULL && state.cat === 'all' && HOME && HOME.tagc) {
+      cnt = HOME.tagc;
+    } else {
+      var pool = DATA.filter(function (it) {
+        if (state.cat !== 'all' && it.cat !== state.cat) return false;
+        return true;
+      });
+      pool.forEach(function (it) { (it.tags || []).forEach(function (t) { cnt[t] = (cnt[t] || 0) + 1; }); });
+    }
     var tags = COMMON_TAGS.filter(function (t) { return cnt[t] >= 3; });
     if (!tags.length) { bar.innerHTML = ''; return; }
     bar.innerHTML = tags.map(function (t) {
@@ -557,6 +571,8 @@
   function renderSections() {
     var grid = $('#grid');
     var per = SEC_PER;
+    var catn = {};
+    CATS.forEach(function (c) { catn[c.name] = c.count; });
     var map = {};
     DATA.forEach(function (it) { (map[it.cat] = map[it.cat] || []).push(it); });
     var order = CATS.map(function (c) { return c.name; });
@@ -565,7 +581,7 @@
     order.forEach(function (c) {
       var arr = map[c];
       if (!arr || !arr.length) return;
-      html += '<section class="sec">' + secHead(c, arr.length) + '<div class="sec-g">';
+      html += '<section class="sec">' + secHead(c, catn[c] || arr.length) + '<div class="sec-g">';
       for (var i = 0; i < Math.min(per, arr.length); i++) html += cardHTML(arr[i], i);
       html += '</div></section>';
     });
@@ -715,7 +731,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '6b41191cf9';
+  var DATA_VER = 'bd0d706406';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -851,6 +867,41 @@
   }
 
   /* ---------- 启动 ---------- */
+  function normItem(it) {
+    var ts = it.tags || [];
+    (it.risk || []).forEach(function (r) { if (ts.indexOf(r) < 0) ts.push(r); });
+    it.tags = ts;
+    return it;
+  }
+  function normList(arr) {
+    (arr || []).forEach(normItem);
+    return arr || [];
+  }
+  /* 首页默认视图（全部 + 无搜索 + 无标签筛选 + 非收藏/最近新增）用 home.json 预览即可 */
+  function needsFull() {
+    return !(state.cat === 'all' && !state.q.trim() && state.view === 'all' && !state.tags.length);
+  }
+  /* 按需拉全量 links.json；并发调用排队，拉完统一回调 */
+  function ensureFull(cb) {
+    if (FULL) { if (cb) cb(); return; }
+    if (FULLQ) { if (cb) FULLQ.push(cb); return; }
+    FULLQ = [cb];
+    fetch('data/links.json?v=' + DATA_VER, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        DATA = normList(j.links || []);
+        FULL = true;
+        if (j.updated) { var u = $('#upd'); if (u) u.textContent = j.updated; }
+        var q = FULLQ; FULLQ = null;
+        (q || []).forEach(function (fn) { if (fn) fn(); });
+      })
+      .catch(function () {
+        FULLQ = null;
+        var g = $('#grid');
+        if (g) g.innerHTML = '<div class="empty" style="grid-column:1/-1"><strong>数据加载失败</strong>请刷新页面重试</div>';
+      });
+  }
+
   function boot() {
     initTheme();
     loadFav();
@@ -861,7 +912,7 @@
     grid.innerHTML = sk;
 
     Promise.all([
-      fetch('data/links.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
+      fetch('data/home.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
       fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
       // 场景入口与巡检摘要：都是可选增强，取不到不影响主流程
       fetch('data/health-lite.json?v=' + DATA_VER, { cache: 'default' })
@@ -870,16 +921,15 @@
       fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })
         .then(function (r) { return r.json(); }).catch(function () { return null; })
     ]).then(function (res) {
-      DATA = res[0].links || [];
-      DATA.forEach(function (it) {
-        var ts = it.tags || [];
-        (it.risk || []).forEach(function (r) { if (ts.indexOf(r) < 0) ts.push(r); });
-        it.tags = ts;
-      });
+      HOME = res[0] || null;
+      TOTAL = (HOME && HOME.total) || 0;
+      var pv = (HOME && HOME.preview) || {};
+      DATA = [];
+      Object.keys(pv).forEach(function (k) { (pv[k] || []).forEach(function (it) { DATA.push(normItem(it)); }); });
       CATS = res[1].cats || [];
       HEALTH = res[2] || null;
       TOPICS = (res[3] && res[3].items) || [];
-      $('#upd').textContent = res[0].updated || '—';
+      $('#upd').textContent = (HOME && HOME.updated) || '—';
       var init = readHash();
       if (init && init.fav) { state.view = 'fav'; }
       else if (init && init.newer) { state.view = 'new'; state.cat = 'all'; }

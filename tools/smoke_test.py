@@ -35,6 +35,8 @@ def main():
 
         errs = []
         page.on('pageerror', lambda e: errs.append(str(e)))
+        reqs = []
+        page.on('request', lambda r: reqs.append(r.url))
 
         # 1. 首页渲染
         page.goto(BASE + '/index.html', wait_until='networkidle')
@@ -43,10 +45,19 @@ def main():
         n = page.locator('.card').count()
         check('首页卡片渲染', n > 20, '实际 %d' % n)
         check('首页无脚本异常', not errs, str(errs[:2]))
+        # 首屏只取 data/home.json（每类前 8 条预览）；全量 links.json 留到搜索/分类时按需加载
+        check('首屏不加载 links.json', not any('links.json' in u for u in reqs), str(reqs)[:200])
+        check('首屏使用 home.json', any('home.json' in u for u in reqs))
 
         # 2. 搜索
         page.fill('#q', '密码')
-        time.sleep(0.6)
+        # 搜索时才懒加载 links.json：等它取完并重新渲染
+        try:
+            page.wait_for_function("performance.getEntriesByType('resource').some(function(e){return e.name.indexOf('links.json')>-1})", timeout=15000)
+            page.wait_for_function("document.querySelectorAll('#grid .card').length > 0", timeout=15000)
+        except Exception as e:
+            print('  等待 links.json 超时：%s' % str(e)[:120])
+        time.sleep(0.3)
         n2 = page.locator('.card').count()
         check('搜索有结果', 0 < n2 < n, '搜索后 %d 张' % n2)
         # 3. 点卡片能跳转（搜索结果可能落到专题页，这里只验证发生了导航）
