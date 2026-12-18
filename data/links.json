@@ -1,6 +1,6 @@
 {
- "count": 4858,
- "updated": "2026-12-17",
+ "count": 4849,
+ "updated": "2026-12-18",
  "cats": [
   "推荐",
   "马列经典",
@@ -14071,29 +14071,6 @@
    "weight": 62,
    "py": "youkujilupianpindao",
    "pyi": "ykjlppd",
-   "tags": [
-    "中文",
-    "免费"
-   ]
-  },
-  {
-   "id": "l0382",
-   "name": "低端影视",
-   "url": "https://www.ddys.ooo",
-   "desc": "新低端影视，电影、电视剧、动漫为主",
-   "cat": "影视",
-   "sub": "在线影视",
-   "icon": "icons/l0382.png",
-   "src": [
-    "yinghe"
-   ],
-   "risk": [
-    "影视资源"
-   ],
-   "status": "ok",
-   "weight": 62,
-   "py": "diduanyingshi",
-   "pyi": "ddys",
    "tags": [
     "中文",
     "免费"
@@ -61847,26 +61824,6 @@
    ]
   },
   {
-   "id": "l3159",
-   "name": "Art Study Guide",
-   "url": "https://drive.google.com/file/d/1cK9q7oeFRE58MVaSgUql662iGqCXC8Ah",
-   "desc": "Art Study Guides / Tips",
-   "cat": "学习资料",
-   "sub": "综合学习",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "artstudyguide",
-   "pyi": "a",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
    "id": "l3160",
    "name": "PaintingTube",
    "url": "https://painting.tube",
@@ -72716,26 +72673,6 @@
    "weight": 65,
    "py": "bypassallshortlinksdebloated",
    "pyi": "b",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
-   "id": "l3699",
-   "name": "Evade",
-   "url": "https://skipped.lol",
-   "desc": "Ad-Links Bypasser / Userscript / Discord",
-   "cat": "在线工具",
-   "sub": "实用工具",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "evade",
-   "pyi": "e",
    "tags": [
     "英文"
    ]
@@ -96392,26 +96329,6 @@
    ]
   },
   {
-   "id": "l5727",
-   "name": "公务员资料大全（访问密码：8527）",
-   "url": "http://gongkao66688.edudisk.cn/",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "gongwuyuanziliaodaquanfangwenmima8527",
-   "pyi": "gwyzldqfwmm8",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5728",
    "name": "程序员考公指南（Github高赞项目）",
    "url": "https://sourcegraph.com/github.com/coder2gwy/coder2gwy",
@@ -96427,26 +96344,6 @@
    "weight": 55,
    "py": "chengxuyuankaogongzhinangithubgaozanxiangmu",
    "pyi": "cxykgznggzxm",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5729",
-   "name": "记忆力博客网盘－1个含公务员事业单位招聘考试培训视频及讲义的永硕Ｅ盘",
-   "url": "http://qq351605872.ysepan.com/",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jiyilibokewangpan1gehangongwuyuanshiyedanweizhaopinkaoshipeixunshipinjijiangyideyongshuopan",
-   "pyi": "jylbkwp1ghgwysydwzpkspxspjjydysp",
    "tags": [
     "中文"
    ]
@@ -96472,26 +96369,6 @@
    ]
   },
   {
-   "id": "l5769",
-   "name": "金榜题名－提供大量考研／四六级／教资资料的永硕E盘",
-   "url": "http://qzbltushu.ysepan.com/",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "jinbangtimingtigongdaliangkaoyansiliujijiaoziziliaodeyongshuoepan",
-   "pyi": "jbtmtgdlkysljjzzldysep",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5772",
    "name": "2021 下教资科三 - 数学 提取码：1i68",
    "url": "https://alywp.net/3sVEfz",
@@ -96512,26 +96389,6 @@
    ]
   },
   {
-   "id": "l5774",
-   "name": "安心考研",
-   "url": "http://anxinky.ysepan.com/",
-   "desc": "公众号：安心研",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "anxinkaoyan",
-   "pyi": "axky",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l5779",
    "name": "四六级／各类考研资料汇总",
    "url": "https://bkfeng.top/study",
@@ -96547,26 +96404,6 @@
    "weight": 55,
    "py": "siliujigeleikaoyanziliaohuizong",
    "pyi": "sljglkyzlhz",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5780",
-   "name": "CreativeLearner 外语研学空间－4、6级英语／专升本英语／考研英语等",
-   "url": "https://2006b.ysepan.com/",
-   "desc": "考证考级资源收集相关站点",
-   "cat": "学习资料",
-   "sub": "考证考级资源收集",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "creativelearnerwaiyuyanxuekongjian46jiyingyuzhuanshengbenyingyukaoyanyingyudeng",
-   "pyi": "cwyyxkj4jyyzsbyykyyyd",
    "tags": [
     "中文"
    ]
@@ -96787,26 +96624,6 @@
    "weight": 55,
    "py": "xiaochugaoguojiazhongxiaoxuezhihuijiaoyupingtai",
    "pyi": "xcggjzxxzhjypt",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l5914",
-   "name": "小初高　记忆力博客网盘－1个含小学初中高中人教版、苏教版、北师大版教材的名师精讲视频课程",
-   "url": "http://qq351605872.ys168.com/",
-   "desc": "中小学课程相关站点",
-   "cat": "学习资料",
-   "sub": "中小学课程",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "xiaochugaojiyilibokewangpan1gehanxiaoxuechuzhonggaozhongrenjiaobansujiaobanbeishidabanjiaocaidemingshijingjiangshipinkecheng",
-   "pyi": "xcgjylbkwp1ghxxczgzrjbsjbbsdbjcdmsjjspkc",
    "tags": [
     "中文"
    ]

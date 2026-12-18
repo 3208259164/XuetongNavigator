@@ -1,7 +1,7 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1526,
+ "checked": 1525,
  "summary": {
   "ok": 1464,
   "env": 77,
@@ -4720,13 +4720,6 @@
    "url": "https://www.juzong01.me",
    "result": "blocked",
    "http": 403
-  },
-  {
-   "id": "l0382",
-   "name": "低端影视",
-   "url": "https://www.ddys.ooo",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0830",
