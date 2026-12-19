@@ -1,12 +1,12 @@
 {
  "checked_at": "2026-12-13 08:24:58",
  "env": "github-actions-overseas",
- "checked": 1525,
+ "checked": 1524,
  "summary": {
-  "ok": 1464,
-  "env": 77,
-  "blocked": 117,
-  "server_error": 7
+  "ok": 1335,
+  "env": 74,
+  "blocked": 109,
+  "server_error": 6
  },
  "dead": [],
  "items": [
@@ -366,13 +366,6 @@
    "url": "https://www.iyd.wang",
    "result": "env",
    "http": "SSLError"
-  },
-  {
-   "id": "l0721",
-   "name": "爱猫书屋",
-   "url": "https://aimaosw.com",
-   "result": "ok",
-   "http": 200
   },
   {
    "id": "l0737",

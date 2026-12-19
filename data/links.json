@@ -1,5 +1,5 @@
 {
- "count": 4849,
+ "count": 4841,
  "updated": "2026-12-18",
  "cats": [
   "推荐",
@@ -476,7 +476,7 @@
    "id": "l0996",
    "name": "安娜的档案",
    "url": "https://zh.annas-archive.gl/",
-   "desc": "聚合 Z-Library、LibGen 等多源的图书与论文搜索引擎",
+   "desc": "聚合 Z-Library、LibGen 等多源的图书与论文搜索引擎。备用入口：annas-archive.is、annasarchive.io（可直连，书籍不全）",
    "cat": "图书馆与文献",
    "sub": "电子书库",
    "icon": "icons/l0996.png",
@@ -1266,26 +1266,6 @@
    "weight": 70,
    "py": "aixiadianzishu",
    "pyi": "axdzs",
-   "tags": [
-    "免费"
-   ]
-  },
-  {
-   "id": "l0721",
-   "name": "爱猫书屋",
-   "url": "https://aimaosw.com",
-   "desc": "站点已转向短剧，原书库基本停更，找书不建议从这里进",
-   "cat": "图书馆与文献",
-   "sub": "网络小说下载",
-   "icon": "icons/l0721.png",
-   "src": [
-    "xzjs"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 70,
-   "py": "aimaoshuwu",
-   "pyi": "amsw",
    "tags": [
     "免费"
    ]
@@ -18909,7 +18889,7 @@
    "name": "Syncthing",
    "url": "https://syncthing.net",
    "desc": "在自己的设备之间持续同步文件，中间没有云、没有账号，正是你想避开第三方服务器时要的东西。取舍在配置和拓扑：设备要你自己连，两端都得在线才能同步，出问题没有服务商兜底。想完全拥有自己的同步，它极好；指望云那样随处随时可用，就不合适。",
-   "cat": "网盘资源",
+   "cat": "系统与镜像",
    "sub": "文件共享与同步",
    "icon": "icons/s-syncthing.png",
    "src": [
@@ -19017,7 +18997,7 @@
    "name": "Immich",
    "url": "https://immich.app",
    "desc": "Immich 已成为自建照片管理的事实推荐，理由充分：界面接近 Google Photos，迁移感觉自然，FUTO 的支持给了它开源媒体项目少见的财务稳定。隐私模型很直白：你的服务器、你的数据、没有第三方。一条重要的实话：Immich 不是端到端加密。文件以可读形式存在你的服务器上，照片的安全取决于你把主机和网络访问守得多好。愿意跑家用服务器或 VPS 的人，用这个换回对照片库的控制，是合理的交易。",
-   "cat": "网盘资源",
+   "cat": "系统与镜像",
    "sub": "照片存储",
    "icon": "icons/s-immich.png",
    "src": [
@@ -19340,7 +19320,7 @@
    "name": "Ente",
    "url": "https://ente.io",
    "desc": "Ente 是那个不需要你妥协的照片存储推荐：端到端加密、开源、安卓和 iOS 上都有真正的跨平台应用，这在这个领域很少见。你把加密数据块托付给它的服务器，但密钥始终在你手里，不想信任任何人也有自建路径。对多数想找一个真能日常用的私密 Google Photos 替代品的人来说，选它。关于司法管辖：Ente 在印度班加罗尔构建和运营，美国注册的实体只是特拉华州的控股公司，所以我们按印度列，团队和工程实际所在的地方。",
-   "cat": "网盘资源",
+   "cat": "系统与镜像",
    "sub": "照片存储",
    "icon": "icons/s-ente.png",
    "src": [
@@ -19685,7 +19665,7 @@
    "name": "Nextcloud",
    "url": "https://nextcloud.com",
    "desc": "当真正的目标是拥有自己的基础设施、而不是向厂商租隐私时，这是正确答案，规模可以从树莓派一路长到公司服务器。代价是你成了管理员：安装、更新、备份、安全都归你，这是实打实的承诺，不是下载完就完事。自建对你有吸引力、你也会维护，就选它；想要别人替你跑着的存储，托管服务是更省心的路。",
-   "cat": "网盘资源",
+   "cat": "系统与镜像",
    "sub": "云存储",
    "icon": "icons/s-nextcloud.png",
    "src": [
@@ -69219,26 +69199,6 @@
    ]
   },
   {
-   "id": "l3527",
-   "name": "Anna's Archive",
-   "url": "https://annas-archive.gl",
-   "desc": "Books / Comics / Mirrors / Deploy Locally / Matrix / Subreddit",
-   "cat": "图书馆与文献",
-   "sub": "阅读",
-   "icon": "",
-   "src": [
-    "fmhy"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 65,
-   "py": "annasarchive",
-   "pyi": "a",
-   "tags": [
-    "英文"
-   ]
-  },
-  {
    "id": "l3528",
    "name": "Mobilism",
    "url": "https://forum.mobilism.org",
@@ -76249,26 +76209,6 @@
    ]
   },
   {
-   "id": "l3903",
-   "name": "字幕库",
-   "url": "https://srtku.com/",
-   "desc": "联系邮箱：zimuku.pw@gmail.com",
-   "cat": "影视",
-   "sub": "字幕下载",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "zimuku",
-   "pyi": "zmk",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l3904",
    "name": "Open Subtitle",
    "url": "https://www.opensubtitles.org/zh",
@@ -76384,26 +76324,6 @@
    "weight": 55,
    "py": "thefuture",
    "pyi": "t",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l3910",
-   "name": "安娜图书馆 Anna’s Archive",
-   "url": "https://zh.annas-archive.pk/",
-   "desc": "电子书相关站点",
-   "cat": "图书馆与文献",
-   "sub": "电子书",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "annatushuguanannasarchive",
-   "pyi": "antsga",
    "tags": [
     "中文"
    ]
@@ -77509,26 +77429,6 @@
    ]
   },
   {
-   "id": "l3972",
-   "name": "爱如生论坛（国学／古籍／数典）",
-   "url": "http://guoxue.er07.com/",
-   "desc": "电子书相关站点",
-   "cat": "图书馆与文献",
-   "sub": "电子书",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "airushengluntanguoxuegujishudian",
-   "pyi": "arsltgxgjsd",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
    "id": "l3973",
    "name": "国家古籍数字化资源总平台",
    "url": "https://www.guji.cn/",
@@ -77864,26 +77764,6 @@
    "weight": 55,
    "py": "guomanweizhuzaimanhua",
    "pyi": "gmwzzmh",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l3996",
-   "name": "国漫为主　COLA漫画",
-   "url": "https://www.yoyomanga.com/",
-   "desc": "漫画网站相关站点",
-   "cat": "图书馆与文献",
-   "sub": "漫画网站",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "guomanweizhucolamanhua",
-   "pyi": "gmwzcmh",
    "tags": [
     "中文"
    ]
@@ -78564,26 +78444,6 @@
    "weight": 55,
    "py": "nianyinwang",
    "pyi": "nyw",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4053",
-   "name": "书音FM",
-   "url": "https://www.shuyinfm.com/",
-   "desc": "听书与广播相关站点",
-   "cat": "图书馆与文献",
-   "sub": "听书与广播",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "shuyinfm",
-   "pyi": "syf",
    "tags": [
     "中文"
    ]
@@ -86764,26 +86624,6 @@
    "weight": 55,
    "py": "miyu",
    "pyi": "my",
-   "tags": [
-    "中文"
-   ]
-  },
-  {
-   "id": "l4605",
-   "name": "WeChatBackupNoRoot",
-   "url": "https://github.com/ZhaoXiangLu0e/WechatBackupNoRoot",
-   "desc": "免ROOT微信聊天数据备份／导出工具",
-   "cat": "软件应用",
-   "sub": "微信相关",
-   "icon": "",
-   "src": [
-    "axutongxue"
-   ],
-   "risk": [],
-   "status": "ok",
-   "weight": 55,
-   "py": "wechatbackupnoroot",
-   "pyi": "w",
    "tags": [
     "中文"
    ]

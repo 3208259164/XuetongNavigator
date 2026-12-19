@@ -432,3 +432,7 @@ html[data-theme="dark"] .pill.warn{background:#3a2a12;color:#e0a23c}
 .lib-group.collapsed .lib-link{display:none}
 .lib-group.collapsed .lib-head{margin-bottom:10px}
 .lib-group.collapsed .lib-head .lib-arrow{color:var(--brand)}
+
+/* 跨页面切换过渡（支持 View Transitions 的浏览器生效，其余忽略） */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.16s}

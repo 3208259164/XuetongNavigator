@@ -92,7 +92,7 @@
   var CAT_ICON = {
     '推荐': '★', '马列经典': '◆', '图书馆与文献': '▤', '安全与开源': '◈',
     '在线工具': '⚙', '素材设计': '◇', '影视': '▶', '学习资料': '✎',
-    '电子书': '▤', '音乐音频': '♪', '网盘资源': '▣', '游戏': '◆',
+    '音乐音频': '♪', '网盘资源': '▣', '游戏': '◆',
     '软件应用': '⬒', '动漫漫画': '✦', '资源搜索': '⌕', '社区资讯': '☰', '其他': '·',
     'AI 工具': '❖', '学术科研': '▦', '古籍文史': '❦', '编程开发': '⌨', '浏览器扩展': '⧉', '系统与镜像': '⬢', '地球与宇宙': '❂'
   };
@@ -450,6 +450,19 @@
       if (io) io.disconnect();
       return;
     }
+    // 我的收藏：按分类分组（分类顺序跟侧栏一致，组内按权重）
+    if (state.view === 'fav' && !state.q.trim()) {
+      var cord = {};
+      CATS.forEach(function (c, i) { cord[c.name] = i; });
+      list = list.slice().sort(function (a, b) {
+        var d = (cord[a.cat] == null ? 99 : cord[a.cat]) - (cord[b.cat] == null ? 99 : cord[b.cat]);
+        if (d) return d;
+        return (b.weight || 0) - (a.weight || 0);
+      });
+      renderGrouped();
+      if (io) io.disconnect();
+      return;
+    }
     // 搜索结果跨分类时按分类分组展示
     if (state.q.trim() && list.length <= 150) {
       renderGrouped();
@@ -734,7 +747,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '571d49f046';
+  var DATA_VER = '5559c341f2';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -854,6 +867,12 @@
     });
     document.addEventListener('keydown', function (e) {
       if ((e.ctrlKey || e.metaKey) && e.key === 'k') { e.preventDefault(); q.focus(); return; }
+      // 按 / 直接进搜索（在输入框里时不抢）
+      if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+        var tg = (e.target && e.target.tagName || '').toLowerCase();
+        if (tg === 'input' || tg === 'textarea' || tg === 'select' || (e.target && e.target.isContentEditable)) return;
+        e.preventDefault(); q.focus(); return;
+      }
       // Esc 关掉详情浮层（原先只有搜索框响应 Esc，浮层打开后键盘用户退不出去）
       if (e.key === 'Escape') {
         var sh = $('#sheet');
@@ -905,6 +924,24 @@
       });
   }
 
+  /* 首屏之后才拉的两份可选数据：巡检摘要（#stat 的「X/Y 可达」）与专题索引（搜索用） */
+  function loadLater() {
+    fetch('data/health-lite.json?v=' + DATA_VER, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (h) {
+        HEALTH = h || null;
+        var st = $('#stat');
+        if (st && state.view === 'all' && !state.q.trim()) {
+          st.textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
+        }
+      })
+      .catch(function () {});
+    fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (t) { TOPICS = (t && t.items) || []; })
+      .catch(function () {});
+  }
+
   function boot() {
     initTheme();
     loadFav();
@@ -916,13 +953,7 @@
 
     Promise.all([
       fetch('data/home.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
-      fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); }),
-      // 场景入口与巡检摘要：都是可选增强，取不到不影响主流程
-      fetch('data/health-lite.json?v=' + DATA_VER, { cache: 'default' })
-        .then(function (r) { return r.json(); }).catch(function () { return null; }),
-      // 专题文章索引（网络安全 22 篇、隐私指南 22 篇）：只用于搜索，取不到不影响主流程
-      fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })
-        .then(function (r) { return r.json(); }).catch(function () { return null; })
+      fetch('data/cats.json?v=' + DATA_VER, { cache: 'default' }).then(function (r) { return r.json(); })
     ]).then(function (res) {
       HOME = res[0] || null;
       TOTAL = (HOME && HOME.total) || 0;
@@ -930,8 +961,6 @@
       DATA = [];
       Object.keys(pv).forEach(function (k) { (pv[k] || []).forEach(function (it) { DATA.push(normItem(it)); }); });
       CATS = res[1].cats || [];
-      HEALTH = res[2] || null;
-      TOPICS = (res[3] && res[3].items) || [];
       $('#upd').textContent = (HOME && HOME.updated) || '—';
       var init = readHash();
       if (init && init.fav) { state.view = 'fav'; }
@@ -945,6 +974,7 @@
       } catch (e) {}
       renderCats();
       render(true);
+      loadLater();   // 巡检摘要与专题索引不影响首屏，渲染完再拉
     }).catch(function (err) {
       grid.innerHTML = '<div class="empty" style="grid-column:1/-1"><strong>数据加载失败</strong>请刷新页面重试</div>';
       console.error(err);
