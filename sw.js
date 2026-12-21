@@ -4,7 +4,7 @@
    - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
    改版时只需改 VERSION，激活阶段会清掉旧缓存。
 */
-var VERSION = '0faa4656ff'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
+var VERSION = '1941feb991'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
 var CACHE = 'xuetong-' + VERSION + '-shell';
 var RUNTIME = 'xuetong-' + VERSION + '-runtime';
 var MAX_RUNTIME = 60;
@@ -18,7 +18,7 @@ var SHELL = [
   'assets/app.js?v=' + VERSION,
   'data/home.json?v=' + VERSION,
   'data/cats.json?v=' + VERSION,
-  'data/books.json?v=' + VERSION,
+  'data/books.json',   // 书库页 fetch('data/books.json') 不带版本参数，缓存键要一致（VERSION 变时缓存名本身会换）
   'data/topics.json?v=' + VERSION,
   'data/linkers.json',
   'manifest.webmanifest',
@@ -53,8 +53,11 @@ function isHTML(req) {
 function trimRuntime() {
   caches.open(RUNTIME).then(function (c) {
     c.keys().then(function (keys) {
-      if (keys.length <= MAX_RUNTIME) return;
-      var drop = keys.slice(0, keys.length - MAX_RUNTIME);
+      // data/ 下的 JSON 不参与淘汰：links.json 有 2MB 级，一旦被图标挤出缓存，
+      // 用户回到分类/搜索时要重新下载。只对其它资源按 MAX_RUNTIME 做 FIFO 淘汰。
+      var rest = keys.filter(function (k) { return k.url.indexOf('/data/') < 0; });
+      if (rest.length <= MAX_RUNTIME) return;
+      var drop = rest.slice(0, rest.length - MAX_RUNTIME);
       drop.forEach(function (k) { c.delete(k); });
     });
   });

@@ -16,7 +16,7 @@ import json, os, re, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LINKS = os.path.join(ROOT, 'data', 'links.json')
 CATS = os.path.join(ROOT, 'data', 'cats.json')
-HEALTH = os.path.join(ROOT, 'data', 'health.json')
+HEALTH = os.path.join(ROOT, 'data', 'health-lite.json')  # 每日更新的是 lite（health.json 只留 artifact，不再提交）
 
 JUNK_SUBS = {'首页', '顶部', '已失效'}
 MOJIBAKE = re.compile(r'[ÃÂåãâäçæ]{2,}|ï¼|å¯¹|æ·±')
@@ -37,8 +37,8 @@ def main():
     health = {}
     if os.path.exists(HEALTH):
         h = json.load(open(HEALTH, encoding='utf-8'))
-        health = {x['id']: x for x in h.get('items', [])}
-        health_at = h.get('checked_at', '')
+        health = {k: {'result': v} for k, v in (h.get('r') or {}).items()}
+        health_at = h.get('at', '')
     else:
         health_at = ''
 

@@ -41,18 +41,25 @@ jobs:
           path: data/health.json
           retention-days: 30
 
+      - name: 页面与数据一致性
+        # 数据改了但分类页/首页静态段/sitemap 没重建时会在这里报错
+        run: python3 tools/rebuild_static.py --check
+
       - name: 提交巡检结果
-        if: always()
+        # 不加 if: always()：前面的「页面与数据一致性」check 失败时就不提交，避免坏数据被 push
+        env:
+          TZ: Asia/Shanghai
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # 全量 health.json 只留 artifact，不提交进 git（每天 200KB 以上，历史会膨胀）
-          git add data/health-lite.json data/announcements.json
+          # links.json / home.json / 版本串：巡检发现 dead 时会把 status 写回并重建，正常日子不会变
+          git add data/health-lite.json data/announcements.json data/links.json data/home.json index.html sw.js assets/app.js
           if git diff --staged --quiet; then
             echo "无变化"
           else
             git commit -m "巡检结果 $(date +%Y-%m-%d)"
-            git pull --rebase --autostash || true
+            git pull --rebase --autostash
             git push
           fi
 
@@ -102,6 +109,3 @@ jobs:
         continue-on-error: true
         run: python tools/audit_quality.py --strict
 
-      - name: 页面与数据一致性
-        # 数据改了但分类页/首页静态段/sitemap 没重建时会在这里报错
-        run: python3 tools/rebuild_static.py --check

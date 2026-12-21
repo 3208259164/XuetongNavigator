@@ -67,16 +67,20 @@
       var raw;
       try { raw = JSON.parse(fr.result); } catch (e) { alert('导入失败：不是有效的 JSON 文件'); return; }
       var ids = Array.isArray(raw) ? raw : (raw && raw.ids) || [];
-      var valid = FULL ? new Set(DATA.map(function (x) { return x.id; })) : null;
-      var add = 0, skip = 0;
-      ids.forEach(function (id) {
-        if (valid && !valid.has(id)) { skip++; return; }
-        if (favs.has(id)) return;
-        favs.add(id); add++;
-      });
-      saveFav();
-      render(true);
-      alert('导入完成：新增 ' + add + ' 条' + (skip ? '，' + skip + ' 条已不在库中' : '') + '，当前共 ' + favs.size + ' 条收藏');
+      function apply() {
+        var valid = new Set(DATA.map(function (x) { return x.id; }));
+        var add = 0, skip = 0;
+        ids.forEach(function (id) {
+          if (!valid.has(id)) { skip++; return; }
+          if (favs.has(id)) return;
+          favs.add(id); add++;
+        });
+        saveFav();
+        render(true);
+        alert('导入完成：新增 ' + add + ' 条' + (skip ? '，' + skip + ' 条已不在库中' : '') + '，当前共 ' + favs.size + ' 条收藏');
+      }
+      // 首屏只有预览数据（FULL=false），先拉全量再按 id 校验，避免把不存在的 id 收成「幽灵收藏」
+      if (FULL) apply(); else ensureFull(apply);
     };
     fr.readAsText(file);
   }
@@ -414,6 +418,7 @@
     // 面包屑与子类
     var crumb = $('#crumb');
     if (state.view === 'fav') {
+      document.title = '我的收藏 | 资源导航';
       crumb.innerHTML = '<h2>我的收藏</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
       renderTagBar();
@@ -422,11 +427,13 @@
         '<button class="fav-act" id="importBtn" type="button">&#8682; 导入收藏</button>' +
         '<span class="fav-tip">收藏存在本机浏览器，换设备用导出 / 导入搬过去</span></div>';
     } else if (state.view === 'new') {
+      document.title = '最近新增 | 资源导航';
       crumb.innerHTML = '<h2>最近新增</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
       renderTagBar();
       $('#stat').textContent = '按收录时间倒序，最新加进来的在前';
     } else if (state.q.trim()) {
+      document.title = '搜索：' + state.q.trim() + ' | 资源导航';
       crumb.innerHTML = '<h2>搜索结果</h2><span class="cnt">' + list.length + ' 个</span>';
       $('#subTabs').innerHTML = '';
       $('#stat').textContent = '关键词：' + state.q.trim();
@@ -559,7 +566,7 @@
     if (!cat || !cat.subs) { bar.innerHTML = ''; return; }
     var html = '<button class="chip' + (state.sub === '' ? ' on' : '') + '" data-sub="" type="button">全部</button>';
     cat.subs.forEach(function (s) {
-      if (!s.name) return;
+      if (!s.name || !s.count) return;
       html += '<button class="chip' + (state.sub === s.name ? ' on' : '') + '" data-sub="' + esc(s.name) + '" type="button">' +
         esc(s.name) + ' ' + s.count + '</button>';
     });
@@ -645,8 +652,15 @@
   }
 
   /* ---------- 地址栏 ---------- */
+  var _hashFromPop = false;
   function setHash(h) {
-    try { history.replaceState(null, '', h ? '#/' + h : location.pathname + location.search); } catch (e) {}
+    try {
+      var u = h ? '#/' + h : location.pathname + location.search;
+      var cur = location.pathname + location.search + (location.hash || '');
+      if (cur === u) return;
+      if (_hashFromPop) history.replaceState(null, '', u);
+      else history.pushState(null, '', u);
+    } catch (e) {}
   }
   function readHash() {
     var h = (location.hash || '').replace(/^#\/?/, '');
@@ -747,7 +761,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '0faa4656ff';
+  var DATA_VER = '1941feb991';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -881,10 +895,13 @@
     });
     window.addEventListener('hashchange', function () {
       var h = readHash();
-      if (h && h.fav) { goFav(); }
-      else if (h && h.newer) { goNew(); }
-      else if (h && h.cat) { go(h.cat); }
-      else { go('all'); }
+      _hashFromPop = true;
+      try {
+        if (h && h.fav) { goFav(); }
+        else if (h && h.newer) { goNew(); }
+        else if (h && h.cat) { go(h.cat); }
+        else { go('all'); }
+      } finally { _hashFromPop = false; }
     });
   }
 
@@ -926,7 +943,10 @@
 
   /* 首屏之后才拉的两份可选数据：巡检摘要（#stat 的「X/Y 可达」）与专题索引（搜索用） */
   function loadLater() {
-    fetch('data/health-lite.json?v=' + DATA_VER, { cache: 'default' })
+    // 巡检每天更新而 DATA_VER 不变：用日期当缓存键，否则 SW 的 stale-while-revalidate 总是先给旧值
+    var hd0 = new Date();
+    var hd = '' + hd0.getFullYear() + ('0' + (hd0.getMonth() + 1)).slice(-2) + ('0' + hd0.getDate()).slice(-2);
+    fetch('data/health-lite.json?d=' + hd, { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (h) {
         HEALTH = h || null;

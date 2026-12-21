@@ -6,6 +6,14 @@ import json, os, sys, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import requests
 
+# 统一用北京时间记录巡检时间：GitHub Actions runner 是 UTC（cron 0 20 * * * = 北京 04:00），
+# 原先 checked_at / health-lite.at / 公告标题都按 UTC 记，比实际日期早一天。
+os.environ['TZ'] = 'Asia/Shanghai'
+try:
+    time.tzset()
+except Exception:
+    pass
+
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36')
 UA_M = ('Mozilla/5.0 (iPhone; CPU iPhone OS 17_6 like Mac OS X) AppleWebKit/605.1.15 '
@@ -60,7 +68,10 @@ def check(rec):
             kind = 'blocked'
         elif code in (404, 410):
             code2 = again(url)
-            if isinstance(code2, str) or 200 <= code2 < 400:
+            if isinstance(code2, str):
+                # 复检没拿到响应（超时/连接异常）：无法确认它活着，不能判 ok
+                kind = 'env'
+            elif 200 <= code2 < 400:
                 kind = 'ok'
             elif isinstance(code2, int) and (code2 in BLOCK_CODES or 800 <= code2 < 900):
                 # 换手机 UA 后被拦（403/429/5xx 等）：多半是反爬，不是死链
@@ -87,6 +98,18 @@ def check(rec):
 
 
 ANN = os.path.join(ROOT, 'data', 'announcements.json')
+
+
+def sync_status(links, res):
+    """把巡检结论写回 links.json 的 status 字段：确认失效 → dead，其余回落 ok。"""
+    rmap = {x['id']: x.get('result') for x in res}
+    changed = 0
+    for x in links:
+        st = 'dead' if rmap.get(x['id']) == 'dead' else 'ok'
+        if x.get('status') != st:
+            x['status'] = st
+            changed += 1
+    return changed
 
 
 def write_announcements(report, links):
@@ -187,13 +210,36 @@ def main():
     }
     json.dump(report, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
-    # 同时输出轻量版，供详情页前端动态读取巡检状态（无需每天重生成页面）
-    lite = {'at': (report.get('checked_at') or '')[:10],
-            'r': {x['id']: x['result'] for x in report.get('items', []) if x.get('result')}}
-    json.dump(lite, open(os.path.join(ROOT, 'data', 'health-lite.json'), 'w', encoding='utf-8'),
-              ensure_ascii=False, separators=(',', ':'))
+    if limit:
+        # 只抽查前 N 条（workflow_dispatch 的 limit 输入）时不能覆盖全量结果，
+        # 否则其余几千条在 health-lite 里会变成「暂无记录」
+        print('limit 模式：跳过写 health-lite.json / 公告 / links.json 的 status')
+    else:
+        # 同时输出轻量版，供详情页前端动态读取巡检状态（无需每天重生成页面）
+        lite = {'at': (report.get('checked_at') or '')[:10],
+                'r': {x['id']: x['result'] for x in report.get('items', []) if x.get('result')}}
+        json.dump(lite, open(os.path.join(ROOT, 'data', 'health-lite.json'), 'w', encoding='utf-8'),
+                  ensure_ascii=False, separators=(',', ':'))
 
-    write_announcements(report, links)
+        write_announcements(report, links)
+
+        # 把「确认失效」写回 links.json 的 status（此前从不写，dead 条目 status 永远是 ok）
+        n_chg = sync_status(links, res)
+        if n_chg:
+            d['count'] = len(links)
+            json.dump(d, open(LINKS, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+            print(f'已把巡检状态写回 links.json（{n_chg} 条变更）')
+            # home.json 的 preview 带 status，links 变了要同步重建；版本串也要跟着算
+            try:
+                sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+                import gen_home
+                hp = os.path.join(ROOT, 'data', 'home.json')
+                want = json.dumps(gen_home.build(), ensure_ascii=False, separators=(',', ':'))
+                open(hp, 'w', encoding='utf-8').write(want)
+                import subprocess
+                subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gen_version.py')])
+            except Exception as e:
+                print('同步 home.json / 版本串失败：', e)
 
     print('\n分布:', dict(c))
     print(f'确认失效 {len(dead)} 条')

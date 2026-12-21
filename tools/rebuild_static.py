@@ -194,16 +194,19 @@ def build_seo_cats(links, cats):
 def build_sitemap(links, cats):
     p = os.path.join(ROOT, 'sitemap.xml')
     s = open(p, encoding='utf-8').read()
+    # 用 links.json 的 updated 当 lastmod（数据驱动的静态值，--check 才稳定）；每天变化的详情页可增量抓取
+    upd = json.load(open(os.path.join(ROOT, 'data', 'links.json'), encoding='utf-8')).get('updated', '')
+    lm = ('<lastmod>%s</lastmod>' % upd) if upd else ''
     keep = []
     for line in s.split('\n'):
         if '/s/' in line or '/c/' in line:
             continue
         keep.append(line)
     head = '\n'.join(l for l in keep if '</urlset>' not in l and l.strip())
-    body = ['  <url><loc>%s/c/%s.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>'
-            % (SITE, cat_slug(c['name'])) for c in sorted(cats, key=lambda x: cat_slug(x['name']))]
-    body += ['  <url><loc>%s/s/%s.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>'
-             % (SITE, x['id']) for x in sorted(links, key=lambda x: x['id'])]
+    body = ['  <url><loc>%s/c/%s.html</loc>%s<changefreq>weekly</changefreq><priority>0.7</priority></url>'
+            % (SITE, cat_slug(c['name']), lm) for c in sorted(cats, key=lambda x: cat_slug(x['name']))]
+    body += ['  <url><loc>%s/s/%s.html</loc>%s<changefreq>weekly</changefreq><priority>0.6</priority></url>'
+             % (SITE, x['id'], lm) for x in sorted(links, key=lambda x: x['id'])]
     return head + '\n' + '\n'.join(body) + '\n</urlset>\n'
 
 
