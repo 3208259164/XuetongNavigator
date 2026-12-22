@@ -171,3 +171,4 @@ python3 -m http.server 8099
 - 2026-12-19 Anna's Archive 去重并补备用入口；新增 14 条；补 1496 个站点图标；4 个隐私云盘工具挪到「系统与镜像」
 - 2026-12-21 删 8 条同站重复；清 38 个孤儿图标；图标再补 523 个（有图标 3528 / 4846）
 - 2026-12-22 修复一批问题：导入收藏幽灵条目、SW 预缓存键与 data 缓存淘汰、巡检时区、死链复检判定、404/robots/beginner 绝对路径、audit_quality 改读 health-lite、CI 顺序与 skip ci、sitemap 加 lastmod、空子类过滤、路由与标题同步
+  - 同批：README / about.html 的统计数字与分类表按当前数据校准
