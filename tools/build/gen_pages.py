@@ -209,9 +209,9 @@ if os.path.exists(_lp):
 HEALTH = {}
 HEALTH_AT = ''
 try:
-    _h = json.load(open(f'{SITE}/data/health.json', encoding='utf-8'))
-    HEALTH = {x['id']: x for x in _h.get('items', [])}
-    HEALTH_AT = (_h.get('checked_at') or '')[:10]
+    _h = json.load(open(f'{SITE}/data/health-lite.json', encoding='utf-8'))
+    HEALTH = {k: {'result': v} for k, v in (_h.get('r') or {}).items()}
+    HEALTH_AT = (_h.get('at') or '')[:10]
 except Exception:
     pass
 

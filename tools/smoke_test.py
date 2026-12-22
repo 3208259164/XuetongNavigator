@@ -9,7 +9,9 @@
 CI 里由 .github/workflows/smoke.yml 调用。失败会以非零退出码结束，并打印失败项。
 """
 import json
+import os
 import sys
+import tempfile
 import time
 import urllib.request
 
@@ -108,6 +110,55 @@ def main():
         check('书库搜简介独有词命中 1 条', page.locator('.bitem').count() == 1,
               '实际 %d' % page.locator('.bitem').count())
         check('书库命中显示高亮片段', page.locator('.bhit mark').count() >= 1)
+
+
+        # 8. 404 / offline / manifest / robots
+        page.goto(BASE + '/404.html', wait_until='domcontentloaded')
+        check('404 页链接到站点根', '/XuetongNavigator/' in page.content())
+        try:
+            st = urllib.request.urlopen(BASE + '/offline.html').status
+        except Exception:
+            st = 0
+        check('offline.html 可访问', st == 200, str(st))
+        try:
+            mf = json.load(urllib.request.urlopen(BASE + '/manifest.webmanifest'))
+        except Exception:
+            mf = {}
+        check('manifest 有 name 与 icons', bool(mf.get('name')) and bool(mf.get('icons')))
+        rb = urllib.request.urlopen(BASE + '/robots.txt').read().decode('utf-8', 'ignore')
+        check('robots.txt Disallow 带站点前缀', 'Disallow: /XuetongNavigator/' in rb)
+
+        # 9. 详情页 health-lite 按天取（防缓存粘住旧巡检结果）
+        p2 = ctx.new_page()
+        p2.goto(BASE + '/s/l0880.html', wait_until='networkidle')
+        hl = p2.evaluate("performance.getEntriesByType('resource').map(function(e){return e.name})"
+                         ".filter(function(n){return n.indexOf('health-lite.json')>-1})")
+        check('详情页 health-lite 带日戳 ?d=', any('?d=' in u for u in hl), str(hl)[:150])
+
+        # 10. 我的收藏页：导出/导入按钮；导入时过滤库中不存在的 id（幽灵收藏回归）
+        p2.goto(BASE + '/index.html#fav', wait_until='networkidle')
+        try:
+            p2.wait_for_selector('#exportBtn', timeout=15000)
+        except Exception:
+            pass
+        check('收藏页有导出/导入按钮',
+              p2.locator('#exportBtn').count() == 1 and p2.locator('#importBtn').count() == 1)
+        p2.evaluate("localStorage.removeItem('nav_fav_v1')")
+        tf = os.path.join(tempfile.gettempdir(), 'nav_fav_import.json')
+        open(tf, 'w', encoding='utf-8').write(json.dumps({'ids': ['l0001', 'ghost_fake_id_999']}))
+        p2.set_input_files('#importFile', tf)
+        time.sleep(1.5)
+        fv = p2.evaluate("localStorage.getItem('nav_fav_v1') || ''")
+        check('导入收藏生效', 'l0001' in fv, fv[:80])
+        check('导入收藏过滤不存在的 id', 'ghost_fake_id_999' not in fv, fv[:80])
+
+        # 11. Service Worker 注册
+        try:
+            swok = page.evaluate("navigator.serviceWorker.ready.then(function(r){"
+                                 "return !!(r && (r.active || r.installing || r.waiting))})")
+        except Exception:
+            swok = False
+        check('Service Worker 已注册', bool(swok))
 
         browser.close()
 

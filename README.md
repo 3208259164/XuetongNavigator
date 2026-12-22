@@ -32,8 +32,7 @@ assets/style.css        样式
 assets/app.js           前端逻辑
 data/links.json         全部站点数据
 data/cats.json          分类树与计数
-data/health.json        巡检结果（全量，含每次响应细节）
-data/health-lite.json   巡检结果（轻量，详情页读取）
+data/health-lite.json   巡检结果（轻量，详情页读取；全量 health.json 只作 CI artifact，不入库）
 data/topics.json        专题文章索引
 data/bodies.json        详情页正文段落
 icons/                  站点图标
