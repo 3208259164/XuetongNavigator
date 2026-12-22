@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 参与哈希的文件：数据、样式、前端逻辑。health 与页面不参与，每天巡检不会触发换版本。
 # books.json 在内：书库页用它，Service Worker 的运行时缓存会先给旧数据，靠版本串换缓存才可靠。
-FILES = ['data/links.json', 'data/cats.json', 'data/books.json', 'data/home.json',
+FILES = ['data/links.json', 'data/cats.json', 'data/books.json', 'data/home.json', 'data/topics.json',
          'assets/style.css', 'assets/detail.css', 'assets/guide.css', 'assets/app.js']
 
 
