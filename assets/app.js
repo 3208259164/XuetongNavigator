@@ -7,7 +7,7 @@
   var THEME_KEY = 'nav_theme_v1';
   var BATCH = 60;
 
-  var state = { cat: 'all', sub: '', q: '', view: 'all', shown: 0, tags: [] };
+  var state = { cat: 'all', sub: '', q: '', view: 'all', shown: 0, tags: [], okOnly: false };
   var DATA = [];
   var CATS = [];
   var HEALTH = null;
@@ -347,6 +347,7 @@
         if (state.sub && it.sub !== state.sub) return false;
       }
       if (!matchTags(it)) return false;
+      if (state.okOnly && !q && state.view === 'all' && HEALTH && HEALTH.r && HEALTH.r[it.id] !== 'ok') return false;
       it._hit = '';
       if (q) {
         it._sc = scoreOf(it, q);
@@ -452,7 +453,7 @@
       return;
     }
     // 首页默认视图：按分类分区块，每组只露前几张，其余进分类页
-    if (state.cat === 'all' && !state.q.trim() && state.view !== 'fav' && state.view !== 'new' && !state.tags.length) {
+    if (state.cat === 'all' && !state.q.trim() && state.view !== 'fav' && state.view !== 'new' && !state.tags.length && !state.okOnly) {
       renderSections();
       if (io) io.disconnect();
       return;
@@ -497,12 +498,27 @@
       pool.forEach(function (it) { (it.tags || []).forEach(function (t) { cnt[t] = (cnt[t] || 0) + 1; }); });
     }
     var tags = COMMON_TAGS.filter(function (t) { return cnt[t] >= 3; });
-    if (!tags.length) { bar.innerHTML = ''; return; }
-    bar.innerHTML = tags.map(function (t) {
+    var html = tags.map(function (t) {
       var on = state.tags.indexOf(t) > -1;
       return '<button class="tag' + (on ? ' on' : '') + '" data-tag="' + t + '" type="button">' +
         t + '<i>' + cnt[t] + '</i></button>';
     }).join('');
+    // 巡检筛选项：按最近一次巡检结果，只显示海外节点可达（ok）的站点
+    if (HEALTH && HEALTH.r) {
+      var okc = 0, tk;
+      if (!FULL && state.cat === 'all') {
+        for (tk in HEALTH.r) { if (Object.prototype.hasOwnProperty.call(HEALTH.r, tk) && HEALTH.r[tk] === 'ok') okc++; }
+      } else {
+        DATA.forEach(function (it) {
+          if (state.cat !== 'all' && it.cat !== state.cat) return;
+          if (HEALTH.r[it.id] === 'ok') okc++;
+        });
+      }
+      html += '<button class="tag tag-ok' + (state.okOnly ? ' on' : '') + '" data-okonly="1" type="button"' +
+        ' title="按最近一次巡检结果，只显示海外节点可达的站点">只看可达<i>' + okc + '</i></button>';
+    }
+    if (!html) { bar.innerHTML = ''; return; }
+    bar.innerHTML = html;
   }
 
   function emptyHTML(q) {
@@ -677,6 +693,7 @@
     state.cat = cat;
     state.sub = '';
     state.tags = [];
+    state.okOnly = false;
     state.view = 'all';
     state.q = opts.keepQ ? state.q : '';
     $('#q').value = state.q;
@@ -695,6 +712,7 @@
     state.sub = '';
     state.q = '';
     state.tags = [];
+    state.okOnly = false;
     $('#q').value = '';
     $('#clearBtn').hidden = true;
     setMnav('all');
@@ -711,6 +729,7 @@
     state.sub = '';
     state.q = '';
     state.tags = [];   // 否则从分类页点过标签再进收藏，列表会被悄悄过滤
+    state.okOnly = false;
     $('#q').value = '';
     $('#clearBtn').hidden = true;
     setMnav('fav');
@@ -761,7 +780,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '1ad9802343';
+  var DATA_VER = 'f23d05b84a';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -769,7 +788,7 @@
     clearTimeout(timer);
     timer = setTimeout(function () {
       state.q = $('#q').value;
-      if (state.q) { state.tags = []; }
+      if (state.q) { state.tags = []; state.okOnly = false; }
       $('#clearBtn').hidden = !state.q;
       state.view = state.view === 'fav' ? 'all' : state.view;
       render(true);
@@ -798,7 +817,7 @@
       if (hi) {
         var w = hi.getAttribute('data-w');
         $('#q').value = w;
-        state.q = w; state.tags = [];
+        state.q = w; state.tags = []; state.okOnly = false;
         $('#clearBtn').hidden = false;
         render(true);
         return;
@@ -811,10 +830,12 @@
         if (ccat) { go(ccat); return; }
         if (ctag) {
           state.q = ''; $('#q').value = ''; $('#clearBtn').hidden = true;
-          state.tags = [ctag]; state.cat = 'all'; state.view = 'all';
+          state.tags = [ctag]; state.cat = 'all'; state.view = 'all'; state.okOnly = false;
           renderCats(); render(true); return;
         }
       }
+      var okb = t.closest ? t.closest('[data-okonly]') : null;
+      if (okb) { state.okOnly = !state.okOnly; render(true); return; }
       var tg = t.closest ? t.closest('.tag') : null;
       if (tg) {
         var tv = tg.getAttribute('data-tag');
@@ -918,7 +939,7 @@
   }
   /* 首页默认视图（全部 + 无搜索 + 无标签筛选 + 非收藏/最近新增）用 home.json 预览即可 */
   function needsFull() {
-    return !(state.cat === 'all' && !state.q.trim() && state.view === 'all' && !state.tags.length);
+    return !(state.cat === 'all' && !state.q.trim() && state.view === 'all' && !state.tags.length && !state.okOnly);
   }
   /* 按需拉全量 links.json；并发调用排队，拉完统一回调 */
   function ensureFull(cb) {
@@ -954,6 +975,7 @@
         if (st && state.view === 'all' && !state.q.trim()) {
           st.textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
         }
+        if (HEALTH && HEALTH.r && state.view !== 'fav' && !state.q.trim()) renderTagBar();
       })
       .catch(function () {});
     fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })

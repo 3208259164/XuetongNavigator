@@ -376,6 +376,7 @@ html[data-theme="dark"] .pill.warn{background:#3a2a12;color:#e0a23c}
 .tag:hover{border-color:var(--brand);color:var(--brand)}
 .tag i{font-style:normal;font-size:10px;opacity:.6;margin-left:5px}
 .tag.on{background:var(--brand-soft);border-style:solid;border-color:var(--brand);color:var(--brand);font-weight:500}
+.tag-ok{border-style:dashed}
 @media(max-width:900px){
   .tag-bar{padding:8px 14px 0}
 }
