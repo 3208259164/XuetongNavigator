@@ -4,6 +4,7 @@
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var FAV_KEY = 'nav_fav_v1';
+  var FAV_CUSTOM_KEY = 'nav_fav_custom_v1';
   var THEME_KEY = 'nav_theme_v1';
   var BATCH = 60;
 
@@ -18,6 +19,7 @@
   var FULLQ = null;    // 全量加载中排队的回调
   var lastFocus = null;
   var favs = new Set();
+  var favCustom = [];   // 自定义收藏（站外链接）：[{id,title,url,folder}]，id 以 u_ 开头
   var list = [];
   var io = null;
 
@@ -42,10 +44,13 @@
   /* ---------- 收藏 ---------- */
   function loadFav() {
     try { favs = new Set(JSON.parse(localStorage.getItem(FAV_KEY) || '[]')); } catch (e) { favs = new Set(); }
+    try { favCustom = JSON.parse(localStorage.getItem(FAV_CUSTOM_KEY) || '[]') || []; } catch (e) { favCustom = []; }
+    if (!Array.isArray(favCustom)) favCustom = [];
     $('#favCount').textContent = favs.size;
   }
   function saveFav() {
     try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(favs))); } catch (e) {}
+    try { localStorage.setItem(FAV_CUSTOM_KEY, JSON.stringify(favCustom)); } catch (e) {}
     $('#favCount').textContent = favs.size;
   }
   /* ---------- 收藏导出 / 导入（Snug 式：HTML / JSON / CSV / Markdown / OPML / XBEL） ---------- */
@@ -59,9 +64,25 @@
     ['ids', '仅收藏 ID 备份（.json）', '本站专用，换设备精确还原收藏状态']
   ];
 
+  function customById(id) {
+    for (var i = 0; i < favCustom.length; i++) if (favCustom[i].id === id) return favCustom[i];
+    return null;
+  }
+
+  /* 自定义链接当成普通条目用（卡片、导出走同一套字段），_ext 表示外链直接打开 */
+  function customAsItem(c) {
+    return { id: c.id, name: c.title || c.url, url: c.url, href: c.url, cat: c.folder || '自定义',
+      sub: '自定义链接', desc: '', tags: [], _ext: true, _custom: true };
+  }
+
   function favItems() {
     var out = [];
-    favs.forEach(function (id) { var it = byId(id); if (it) out.push(it); });
+    favs.forEach(function (id) {
+      var it = byId(id);
+      if (it) { out.push(it); return; }
+      var c = customById(id);
+      if (c) out.push(customAsItem(c));
+    });
     return out;
   }
 
@@ -223,6 +244,56 @@
   function bindModalClose(m) {
     var x = m.querySelectorAll('[data-modal-close]');
     for (var i = 0; i < x.length; i++) x[i].addEventListener('click', closeFavModal);
+  }
+
+  function newCustomId(u) {
+    var h = 0;
+    for (var i = 0; i < u.length; i++) h = (h * 31 + u.charCodeAt(i)) % 0xffffffff;
+    var base = 'u_' + h.toString(16);
+    var id = base, n = 1;
+    while (customById(id) || byId(id)) { id = base + '_' + n; n++; }
+    return id;
+  }
+
+  /* 加一条自定义链接并收藏；同网址已有则复用，返回 id */
+  function addCustomFav(title, url, folder) {
+    var u = String(url || '').trim();
+    if (!u) return '';
+    if (!/^https?:\/\//i.test(u)) u = 'https://' + u;
+    var key = shortUrl(u);
+    for (var i = 0; i < favCustom.length; i++) {
+      if (shortUrl(favCustom[i].url) === key) { favs.add(favCustom[i].id); saveFav(); return favCustom[i].id; }
+    }
+    var id = newCustomId(u);
+    favCustom.unshift({ id: id, title: String(title || '').trim() || u, url: u, folder: String(folder || '').trim() || '自定义' });
+    favs.add(id);
+    saveFav();
+    return id;
+  }
+
+  function addCustomModal() {
+    var m = favModal(
+      '<div class="fav-modal-head"><h3>添加自定义链接</h3>' +
+      '<button class="sheet-x" type="button" data-modal-close aria-label="关闭">&#10005;</button></div>' +
+      '<div class="fav-form">' +
+      '<input id="cfTitle" type="text" placeholder="名称" autocomplete="off">' +
+      '<input id="cfUrl" type="url" placeholder="网址（https://…）" autocomplete="off" inputmode="url">' +
+      '<input id="cfFolder" type="text" placeholder="分类（可不填，默认 自定义）" autocomplete="off">' +
+      '</div>' +
+      '<div class="fav-modal-btns">' +
+      '<button type="button" data-modal-close>取消</button>' +
+      '<button type="button" class="primary" id="cfGo">添加</button>' +
+      '</div>');
+    bindModalClose(m);
+    var go = m.querySelector('#cfGo');
+    if (go) go.addEventListener('click', function () {
+      var u = (m.querySelector('#cfUrl').value || '').trim();
+      if (!u) { alert('请填写网址'); return; }
+      addCustomFav(m.querySelector('#cfTitle').value, u, m.querySelector('#cfFolder').value);
+      closeFavModal();
+      state.shown = 0;
+      render(true);
+    });
   }
 
   function exportFav() {
@@ -432,6 +503,7 @@
         var sample = res.unmatched.slice(0, 6).map(function (x) {
           return '<li>' + esc(x.title || '') + (x.url ? ' <span>' + esc(x.url) + '</span>' : '') + '</li>';
         }).join('');
+        var extra = res.unmatched.filter(function (x) { return x.url; });
         var m = favModal(
           '<div class="fav-modal-head"><h3>导入预览</h3>' +
           '<button class="sheet-x" type="button" data-modal-close aria-label="关闭">&#10005;</button></div>' +
@@ -440,20 +512,27 @@
           '<p>识别到 <b>' + total + '</b> 条：可加入收藏 <b>' + res.add.length + '</b> 条，已在收藏中跳过 ' + res.dup +
           ' 条，站内没有收录 ' + res.unmatched.length + ' 条。</p>' +
           (sample ? '<div class="fav-unm"><div>站内没有收录的（最多列 6 条）：</div><ul>' + sample + '</ul></div>' : '') +
+          (extra.length ? '<label class="fav-chk"><input type="checkbox" id="favImportExtra" checked> 站内没有的也加入为自定义链接（' + extra.length + ' 条）</label>' : '') +
           '</div>' +
           '<div class="fav-modal-btns">' +
           '<button type="button" data-modal-close>取消</button>' +
-          '<button type="button" class="primary" id="favImportGo"' + (res.add.length ? '' : ' disabled') + '>确认导入 ' + res.add.length + ' 条</button>' +
+          '<button type="button" class="primary" id="favImportGo"' + ((res.add.length || extra.length) ? '' : ' disabled') + '>确认导入 ' + res.add.length + ' 条</button>' +
           '</div>');
         bindModalClose(m);
         var go = m.querySelector('#favImportGo');
         if (go) go.addEventListener('click', function () {
           res.add.forEach(function (id) { favs.add(id); });
+          var ck = m.querySelector('#favImportExtra');
+          var nCustom = 0;
+          if (ck && ck.checked) {
+            extra.forEach(function (x) { if (addCustomFav(x.title, x.url, '自定义')) nCustom++; });
+          }
           saveFav();
           state.shown = 0;
           render(true);
           closeFavModal();
-          alert('导入完成：新增 ' + res.add.length + ' 条' + (res.unmatched.length ? '，' + res.unmatched.length + ' 条站内没有收录' : '') + '，当前共 ' + favs.size + ' 条收藏');
+          alert('导入完成：新增 ' + res.add.length + ' 条' + (nCustom ? '，自定义链接 ' + nCustom + ' 条' : '') +
+            (res.unmatched.length ? '（站内没有收录 ' + res.unmatched.length + ' 条）' : '') + '，当前共 ' + favs.size + ' 条收藏');
         });
       });
     };
@@ -462,7 +541,10 @@
   }
 
   function toggleFav(id, el) {
-    if (favs.has(id)) favs.delete(id); else favs.add(id);
+    if (favs.has(id)) {
+      favs.delete(id);
+      favCustom = favCustom.filter(function (c) { return c.id !== id; });
+    } else favs.add(id);
     saveFav();
     if (el) el.classList.toggle('on', favs.has(id));
     if (state.view === 'fav') { state.shown = 0; render(true); }
@@ -713,7 +795,17 @@
     if (state.view === 'new' && !q) {
       return DATA.slice().sort(function (a, b) { return idNum(b.id) - idNum(a.id); }).slice(0, 60);
     }
-    var out = DATA.filter(function (it) {
+    var src = DATA;
+    if (state.view === 'fav') {
+      var extra = [];
+      favs.forEach(function (id) {
+        if (byId(id)) return;
+        var c = customById(id);
+        if (c) extra.push(customAsItem(c));
+      });
+      if (extra.length) src = extra.concat(DATA);
+    }
+    var out = src.filter(function (it) {
       if (state.view === 'fav') {
         if (!favs.has(it.id)) return false;
       } else if (q) {
@@ -773,7 +865,8 @@
     var href = esc(it.href ? it.href : ('s/' + it.id + '.html'));
     var star = it.noFav ? '' :
       '<button class="star' + (favs.has(it.id) ? ' on' : '') + '" data-fav="' + it.id + '" type="button" aria-label="收藏">★</button>';
-    return '<a class="card" href="' + href + '" data-id="' + it.id + '" ' +
+    return '<a class="card" href="' + href + '" data-id="' + it.id + '"' +
+      (it._ext ? ' target="_blank" rel="noopener"' : '') + ' ' +
       'style="animation-delay:' + Math.min(i * 8, 160) + 'ms" title="' + esc(it.name) + '">' +
       '<span class="ico-box">' + ico + '</span>' +
       '<span class="meta"><span class="nm">' + esc(it.name) + '</span>' + ds + '</span>' + star +
@@ -802,6 +895,7 @@
       $('#stat').innerHTML = '<div class="fav-bar">' +
         '<button class="fav-act" id="exportBtn" type="button">&#8681; 导出收藏</button>' +
         '<button class="fav-act" id="importBtn" type="button">&#8682; 导入收藏</button>' +
+        '<button class="fav-act" id="addFavBtn" type="button">&#65291; 添加链接</button>' +
         '<span class="fav-tip">收藏存在本机浏览器，换设备用导出 / 导入搬过去（支持 Snug / 浏览器书签 HTML、JSON、CSV、XBEL）</span></div>';
     } else if (state.view === 'new') {
       document.title = '最近新增 | 资源导航';
@@ -1156,7 +1250,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '20eda459c0';
+  var DATA_VER = '7bcc87fa70';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -1234,6 +1328,7 @@
       if (t.id === 'newBtn') { goNew(); return; }
       if (t.closest && t.closest('#exportBtn')) { exportFav(); return; }
       if (t.closest && t.closest('#importBtn')) { var ifEl = $('#importFile'); if (ifEl) ifEl.click(); return; }
+      if (t.closest && t.closest('#addFavBtn')) { addCustomModal(); return; }
       if (t.closest && t.closest('.sheet-x')) { closeSheet(); return; }
       if (t.id === 'sheet') { closeSheet(); return; }
       var relItem = t.closest ? t.closest('.rel-item') : null;

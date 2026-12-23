@@ -164,6 +164,20 @@ def main():
         fv = p2.evaluate("localStorage.getItem('nav_fav_v1') || ''")
         check('导入收藏生效', 'l0001' in fv, fv[:80])
         check('导入收藏过滤不存在的 id', 'ghost_fake_id_999' not in fv, fv[:80])
+        # 10b. 自定义链接：手动添加一条站外链接
+        check('收藏页有添加链接按钮', p2.locator('#addFavBtn').count() == 1)
+        p2.click('#addFavBtn')
+        try:
+            p2.wait_for_selector('#cfGo', timeout=5000)
+        except Exception:
+            pass
+        p2.fill('#cfTitle', '测试链接')
+        p2.fill('#cfUrl', 'example.org')
+        p2.click('#cfGo')
+        time.sleep(0.8)
+        fc = p2.evaluate("localStorage.getItem('nav_fav_custom_v1') || ''")
+        check('自定义链接写入本地', 'example.org' in fc, fc[:80])
+        check('自定义链接进了收藏列表', p2.locator('.card[data-id^="u_"]').count() >= 1)
 
         # 11. Service Worker 注册
         try:

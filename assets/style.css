@@ -458,3 +458,6 @@ html[data-theme="dark"] .pill.warn{background:#3a2a12;color:#e0a23c}
 .fav-modal-btns button{padding:8px 14px;border-radius:9px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer}
 .fav-modal-btns button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
 .fav-modal-btns button[disabled]{opacity:.45;cursor:not-allowed}
+.fav-form{display:flex;flex-direction:column;gap:8px}
+.fav-form input{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2);color:var(--text);font-size:14px}
+.fav-chk{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;color:var(--text);cursor:pointer}
