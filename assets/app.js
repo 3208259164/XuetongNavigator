@@ -48,40 +48,416 @@
     try { localStorage.setItem(FAV_KEY, JSON.stringify(Array.from(favs))); } catch (e) {}
     $('#favCount').textContent = favs.size;
   }
-  /* ---------- 收藏导出 / 导入（换设备不丢） ---------- */
-  function exportFav() {
-    var payload = { v: 1, app: 'xuetong-nav', exported: new Date().toISOString(), ids: Array.from(favs) };
-    var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+  /* ---------- 收藏导出 / 导入（Snug 式：HTML / JSON / CSV / Markdown / OPML / XBEL） ---------- */
+  var FAV_FMTS = [
+    ['html', '浏览器书签 HTML（.html）', 'Netscape 标准格式，Snug 与各浏览器都能直接导入'],
+    ['json', 'JSON（.json）', '分类 + 标题 + 网址，可再导回本站或 Snug'],
+    ['csv', 'CSV（.csv）', '一行一条：title,url,folder，表格软件可开'],
+    ['md', 'Markdown（.md）', '分类做标题、条目做列表，笔记与 wiki 可用'],
+    ['opml', 'OPML（.opml）', '阅读器与大纲工具'],
+    ['xbel', 'XBEL（.xbel）', 'XML 书签格式'],
+    ['ids', '仅收藏 ID 备份（.json）', '本站专用，换设备精确还原收藏状态']
+  ];
+
+  function favItems() {
+    var out = [];
+    favs.forEach(function (id) { var it = byId(id); if (it) out.push(it); });
+    return out;
+  }
+
+  function groupFav(items) {
+    var map = {}, order = [];
+    items.forEach(function (it) {
+      var k = it.cat || '其他';
+      if (!map[k]) { map[k] = []; order.push(k); }
+      map[k].push(it);
+    });
+    return order.map(function (k) { return { name: k, items: map[k] }; });
+  }
+
+  function saveFile(name, text, mime) {
+    var blob = new Blob([text], { type: mime || 'application/octet-stream' });
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = '学通收藏-' + new Date().toISOString().slice(0, 10) + '.json';
+    a.download = name;
     document.body.appendChild(a);
     a.click();
     setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 800);
   }
 
+  function xmlEsc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (m) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[m];
+    });
+  }
+
+  function exportHtml(items) {
+    var now = Math.floor(Date.now() / 1000);
+    var s = '<!DOCTYPE NETSCAPE-Bookmark-file-1>\n' +
+      '<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">\n' +
+      '<TITLE>学通资源导航 · 我的收藏</TITLE>\n' +
+      '<H1>学通资源导航 · 我的收藏</H1>\n' +
+      '<DL><p>\n';
+    groupFav(items).forEach(function (g) {
+      s += '  <DT><H3 ADD_DATE="' + now + '" LAST_MODIFIED="' + now + '">' + esc(g.name) + '</H3>\n' +
+        '  <DL><p>\n';
+      g.items.forEach(function (it) {
+        s += '    <DT><A HREF="' + esc(it.url) + '" ADD_DATE="' + now + '">' + esc(it.name) + '</A>\n';
+      });
+      s += '  </DL><p>\n';
+    });
+    s += '</DL><p>\n';
+    return s;
+  }
+
+  function csvCell(v) {
+    return '"' + String(v == null ? '' : v).replace(/"/g, '""') + '"';
+  }
+
+  function exportCsv(items) {
+    var s = '\uFEFF' + 'title,url,folder\n';
+    groupFav(items).forEach(function (g) {
+      g.items.forEach(function (it) {
+        s += csvCell(it.name) + ',' + csvCell(it.url) + ',' + csvCell(g.name) + '\n';
+      });
+    });
+    return s;
+  }
+
+  function exportMarkdown(items) {
+    var s = '# 学通资源导航 · 我的收藏\n';
+    groupFav(items).forEach(function (g) {
+      s += '\n## ' + g.name + '\n\n';
+      g.items.forEach(function (it) {
+        var nm = String(it.name || '').replace(/[\[\]]/g, function (c) { return '\\' + c; });
+        s += '- [' + nm + '](' + it.url + ')\n';
+      });
+    });
+    return s;
+  }
+
+  function exportOpml(items) {
+    var s = '<?xml version="1.0" encoding="UTF-8"?>\n<opml version="2.0">\n' +
+      '<head><title>学通资源导航 · 我的收藏</title></head>\n<body>\n';
+    groupFav(items).forEach(function (g) {
+      s += '  <outline text="' + xmlEsc(g.name) + '" title="' + xmlEsc(g.name) + '">\n';
+      g.items.forEach(function (it) {
+        s += '    <outline type="link" text="' + xmlEsc(it.name) + '" title="' + xmlEsc(it.name) +
+          '" url="' + xmlEsc(it.url) + '"/>\n';
+      });
+      s += '  </outline>\n';
+    });
+    s += '</body>\n</opml>\n';
+    return s;
+  }
+
+  function exportXbel(items) {
+    var s = '<?xml version="1.0" encoding="UTF-8"?>\n<!DOCTYPE xbel>\n<xbel version="1.0">\n' +
+      '  <title>学通资源导航 · 我的收藏</title>\n';
+    groupFav(items).forEach(function (g) {
+      s += '  <folder folded="no">\n    <title>' + xmlEsc(g.name) + '</title>\n';
+      g.items.forEach(function (it) {
+        s += '    <bookmark href="' + xmlEsc(it.url) + '"><title>' + xmlEsc(it.name) + '</title></bookmark>\n';
+      });
+      s += '  </folder>\n';
+    });
+    s += '</xbel>\n';
+    return s;
+  }
+
+  function exportJson(items) {
+    var folders = groupFav(items).map(function (g) {
+      return {
+        title: g.name,
+        bookmarks: g.items.map(function (it) {
+          return { id: it.id, title: it.name, url: it.url, folder: g.name };
+        })
+      };
+    });
+    return JSON.stringify({
+      format: 'snug-bookmarks',
+      version: 1,
+      app: 'xuetong-nav',
+      exported: new Date().toISOString(),
+      folders: folders,
+      ids: Array.from(favs)
+    }, null, 2);
+  }
+
+  function doExportFav(fmt, items) {
+    var day = new Date().toISOString().slice(0, 10);
+    var base = 'Bookmarks_' + day;
+    if (fmt === 'html') return saveFile(base + '.html', exportHtml(items), 'text/html;charset=utf-8');
+    if (fmt === 'json') return saveFile(base + '.json', exportJson(items), 'application/json;charset=utf-8');
+    if (fmt === 'csv') return saveFile(base + '.csv', exportCsv(items), 'text/csv;charset=utf-8');
+    if (fmt === 'md') return saveFile(base + '.md', exportMarkdown(items), 'text/markdown;charset=utf-8');
+    if (fmt === 'opml') return saveFile(base + '.opml', exportOpml(items), 'text/x-opml;charset=utf-8');
+    if (fmt === 'xbel') return saveFile(base + '.xbel', exportXbel(items), 'application/xml;charset=utf-8');
+    if (fmt === 'ids') {
+      return saveFile('学通收藏-' + day + '.json',
+        JSON.stringify({ v: 1, app: 'xuetong-nav', exported: new Date().toISOString(), ids: Array.from(favs) }, null, 2),
+        'application/json;charset=utf-8');
+    }
+  }
+
+  function favModal(html) {
+    var m = $('#favModal');
+    if (!m) {
+      m = document.createElement('div');
+      m.id = 'favModal';
+      m.className = 'fav-modal';
+      document.body.appendChild(m);
+      m.addEventListener('click', function (e) { if (e.target === m) closeFavModal(); });
+    }
+    m.innerHTML = '<div class="fav-modal-in">' + html + '</div>';
+    m.classList.add('on');
+    return m;
+  }
+
+  function closeFavModal() {
+    var m = $('#favModal');
+    if (m) { m.classList.remove('on'); m.innerHTML = ''; }
+  }
+
+  function bindModalClose(m) {
+    var x = m.querySelectorAll('[data-modal-close]');
+    for (var i = 0; i < x.length; i++) x[i].addEventListener('click', closeFavModal);
+  }
+
+  function exportFav() {
+    ensureFull(function () {
+      var items = favItems();
+      if (!items.length) { alert('还没有收藏，先收藏几条再导出'); return; }
+      var btns = FAV_FMTS.map(function (f) {
+        return '<button class="fav-fmt" type="button" data-fmt="' + f[0] + '"><b>' + esc(f[1]) + '</b><span>' + esc(f[2]) + '</span></button>';
+      }).join('');
+      var m = favModal(
+        '<div class="fav-modal-head"><h3>导出收藏（' + items.length + ' 条）</h3>' +
+        '<button class="sheet-x" type="button" data-modal-close aria-label="关闭">&#10005;</button></div>' +
+        '<div class="fav-fmts">' + btns + '</div>');
+      bindModalClose(m);
+      var bs = m.querySelectorAll('.fav-fmt');
+      for (var i = 0; i < bs.length; i++) {
+        bs[i].addEventListener('click', function () {
+          doExportFav(this.getAttribute('data-fmt'), items);
+          closeFavModal();
+        });
+      }
+    });
+  }
+
+  function normUrl(u) {
+    try {
+      var x = new URL(u);
+      var host = x.hostname.toLowerCase().replace(/^www\./, '');
+      var path = x.pathname.replace(/\/+$/, '');
+      return host + path + (x.search || '');
+    } catch (e) {
+      return String(u || '').trim().toLowerCase();
+    }
+  }
+
+  function shortUrl(u) {
+    try {
+      var x = new URL(u);
+      return x.hostname.toLowerCase().replace(/^www\./, '') + x.pathname.replace(/\/+$/, '');
+    } catch (e) {
+      return normUrl(u);
+    }
+  }
+
+  var URLIDX = null;
+  function urlIndex() {
+    if (URLIDX && URLIDX.n === DATA.length) return URLIDX;
+    var exact = new Map(), short = new Map();
+    DATA.forEach(function (it) {
+      if (!it.url) return;
+      exact.set(normUrl(it.url), it.id);
+      if (!short.has(shortUrl(it.url))) short.set(shortUrl(it.url), it.id);
+    });
+    URLIDX = { n: DATA.length, exact: exact, short: short };
+    return URLIDX;
+  }
+
+  function parseBookmarkHtml(t) {
+    try {
+      var doc = new DOMParser().parseFromString(t, 'text/html');
+      var as = doc.querySelectorAll('a[href]');
+      var out = [];
+      for (var i = 0; i < as.length; i++) {
+        var u = as[i].getAttribute('href') || '';
+        if (!/^https?:\/\//i.test(u)) continue;
+        out.push({ title: (as[i].textContent || '').trim() || u, url: u });
+      }
+      return out;
+    } catch (e) { return []; }
+  }
+
+  function parseXbel(t) {
+    try {
+      var doc = new DOMParser().parseFromString(t, 'application/xml');
+      var bs = doc.getElementsByTagName('bookmark');
+      var out = [];
+      for (var i = 0; i < bs.length; i++) {
+        var href = bs[i].getAttribute('href') || '';
+        if (!/^https?:\/\//i.test(href)) continue;
+        var tt = bs[i].getElementsByTagName('title')[0];
+        out.push({ title: (tt && tt.textContent || '').trim() || href, url: href });
+      }
+      return out;
+    } catch (e) { return []; }
+  }
+
+  function parseCsvRows(text) {
+    var rows = [], row = [], cur = '', q = false;
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      if (q) {
+        if (ch === '"') {
+          if (text.charAt(i + 1) === '"') { cur += '"'; i++; } else q = false;
+        } else cur += ch;
+      } else if (ch === '"') q = true;
+      else if (ch === ',') { row.push(cur); cur = ''; }
+      else if (ch === '\n' || ch === '\r') {
+        if (ch === '\r' && text.charAt(i + 1) === '\n') i++;
+        row.push(cur); cur = '';
+        if (row.length > 1 || row[0] !== '') rows.push(row);
+        row = [];
+      } else cur += ch;
+    }
+    if (cur !== '' || row.length) { row.push(cur); rows.push(row); }
+    return rows;
+  }
+
+  function parseCsvEntries(text) {
+    var rows = parseCsvRows(text);
+    if (!rows.length) return [];
+    var h = rows[0].map(function (s) { return String(s).trim().toLowerCase(); });
+    function find(names) {
+      for (var i = 0; i < h.length; i++) if (names.indexOf(h[i]) >= 0) return i;
+      return -1;
+    }
+    var iu = find(['url', 'href', 'link', '网址', '链接']);
+    var it = find(['title', 'name', '标题', '名称']);
+    var body = rows;
+    if (iu >= 0) {
+      body = rows.slice(1);
+    } else {
+      iu = -1;
+      for (var c = 0; c < rows[0].length && iu < 0; c++) {
+        if (/^https?:\/\//i.test(String(rows[0][c]).trim())) iu = c;
+      }
+      if (iu < 0) return [];
+      it = iu > 0 ? 0 : -1;
+    }
+    var out = [];
+    body.forEach(function (r) {
+      var u = String(r[iu] == null ? '' : r[iu]).trim();
+      if (!/^https?:\/\//i.test(u)) return;
+      var t = it >= 0 && r[it] ? String(r[it]).trim() : u;
+      out.push({ title: t, url: u });
+    });
+    return out;
+  }
+
+  function parseJsonImport(j) {
+    if (Array.isArray(j) && j.every(function (x) { return typeof x === 'string'; })) {
+      return { kind: '收藏 ID 列表', ids: j, entries: [] };
+    }
+    var entries = [];
+    (function walk(o) {
+      if (!o || typeof o !== 'object') return;
+      if (Array.isArray(o)) { o.forEach(walk); return; }
+      if (typeof o.url === 'string' && /^https?:\/\//i.test(o.url)) {
+        entries.push({ title: (o.title || o.name || o.url), url: o.url });
+      }
+      Object.keys(o).forEach(function (k) { if (o[k] && typeof o[k] === 'object') walk(o[k]); });
+    })(j);
+    var ids = (j && !Array.isArray(j) && Array.isArray(j.ids)) ? j.ids : [];
+    if (!entries.length && !ids.length) return { kind: 'JSON', error: '没有找到可导入的书签（需要含 url 的条目或 ids）' };
+    return { kind: 'JSON 书签', ids: entries.length ? [] : ids, entries: entries };
+  }
+
+  function parseImportText(text) {
+    var t = String(text || '').replace(/^\uFEFF/, '').trim();
+    if (!t) return { kind: '', error: '文件是空的' };
+    if (t.charAt(0) === '<') {
+      if (/<xbel[\s>]/i.test(t)) return { kind: 'XBEL', ids: [], entries: parseXbel(t) };
+      return { kind: '浏览器书签 HTML', ids: [], entries: parseBookmarkHtml(t) };
+    }
+    if (t.charAt(0) === '{' || t.charAt(0) === '[') {
+      var j;
+      try { j = JSON.parse(t); } catch (e) { return { kind: '', error: '不是有效的 JSON 文件' }; }
+      return parseJsonImport(j);
+    }
+    return { kind: 'CSV', ids: [], entries: parseCsvEntries(t) };
+  }
+
+  function matchImport(parsed) {
+    var add = [], addSet = {}, dup = 0, unmatched = [], seen = {};
+    var idx = urlIndex();
+    function pushAdd(id) {
+      if (addSet[id]) return;
+      addSet[id] = 1;
+      add.push(id);
+    }
+    (parsed.ids || []).forEach(function (id) {
+      if (typeof id !== 'string' || !id || seen['i:' + id]) return;
+      seen['i:' + id] = 1;
+      if (!byId(id)) { unmatched.push({ title: id, url: '' }); return; }
+      if (favs.has(id)) { dup++; return; }
+      pushAdd(id);
+    });
+    (parsed.entries || []).forEach(function (en) {
+      var key = shortUrl(en.url);
+      if (!key || seen['u:' + key]) return;
+      seen['u:' + key] = 1;
+      var id = idx.exact.get(normUrl(en.url)) || idx.short.get(key) || null;
+      if (!id) { unmatched.push(en); return; }
+      if (favs.has(id)) { dup++; return; }
+      pushAdd(id);
+    });
+    return { add: add, dup: dup, unmatched: unmatched };
+  }
+
   function importFav(file) {
     var fr = new FileReader();
     fr.onload = function () {
-      var raw;
-      try { raw = JSON.parse(fr.result); } catch (e) { alert('导入失败：不是有效的 JSON 文件'); return; }
-      var ids = Array.isArray(raw) ? raw : (raw && raw.ids) || [];
-      function apply() {
-        var valid = new Set(DATA.map(function (x) { return x.id; }));
-        var add = 0, skip = 0;
-        ids.forEach(function (id) {
-          if (!valid.has(id)) { skip++; return; }
-          if (favs.has(id)) return;
-          favs.add(id); add++;
+      var parsed = parseImportText(fr.result);
+      if (parsed.error) { alert('导入失败：' + parsed.error); return; }
+      ensureFull(function () {
+        var res = matchImport(parsed);
+        var total = (parsed.ids || []).length + (parsed.entries || []).length;
+        var sample = res.unmatched.slice(0, 6).map(function (x) {
+          return '<li>' + esc(x.title || '') + (x.url ? ' <span>' + esc(x.url) + '</span>' : '') + '</li>';
+        }).join('');
+        var m = favModal(
+          '<div class="fav-modal-head"><h3>导入预览</h3>' +
+          '<button class="sheet-x" type="button" data-modal-close aria-label="关闭">&#10005;</button></div>' +
+          '<div class="fav-sum">' +
+          '<p>文件：' + esc(file.name || '') + ' · 格式：' + esc(parsed.kind || '未知') + '</p>' +
+          '<p>识别到 <b>' + total + '</b> 条：可加入收藏 <b>' + res.add.length + '</b> 条，已在收藏中跳过 ' + res.dup +
+          ' 条，站内没有收录 ' + res.unmatched.length + ' 条。</p>' +
+          (sample ? '<div class="fav-unm"><div>站内没有收录的（最多列 6 条）：</div><ul>' + sample + '</ul></div>' : '') +
+          '</div>' +
+          '<div class="fav-modal-btns">' +
+          '<button type="button" data-modal-close>取消</button>' +
+          '<button type="button" class="primary" id="favImportGo"' + (res.add.length ? '' : ' disabled') + '>确认导入 ' + res.add.length + ' 条</button>' +
+          '</div>');
+        bindModalClose(m);
+        var go = m.querySelector('#favImportGo');
+        if (go) go.addEventListener('click', function () {
+          res.add.forEach(function (id) { favs.add(id); });
+          saveFav();
+          state.shown = 0;
+          render(true);
+          closeFavModal();
+          alert('导入完成：新增 ' + res.add.length + ' 条' + (res.unmatched.length ? '，' + res.unmatched.length + ' 条站内没有收录' : '') + '，当前共 ' + favs.size + ' 条收藏');
         });
-        saveFav();
-        render(true);
-        alert('导入完成：新增 ' + add + ' 条' + (skip ? '，' + skip + ' 条已不在库中' : '') + '，当前共 ' + favs.size + ' 条收藏');
-      }
-      // 首屏只有预览数据（FULL=false），先拉全量再按 id 校验，避免把不存在的 id 收成「幽灵收藏」
-      if (FULL) apply(); else ensureFull(apply);
+      });
     };
+    fr.onerror = function () { alert('读取文件失败'); };
     fr.readAsText(file);
   }
 
@@ -426,7 +802,7 @@
       $('#stat').innerHTML = '<div class="fav-bar">' +
         '<button class="fav-act" id="exportBtn" type="button">&#8681; 导出收藏</button>' +
         '<button class="fav-act" id="importBtn" type="button">&#8682; 导入收藏</button>' +
-        '<span class="fav-tip">收藏存在本机浏览器，换设备用导出 / 导入搬过去</span></div>';
+        '<span class="fav-tip">收藏存在本机浏览器，换设备用导出 / 导入搬过去（支持 Snug / 浏览器书签 HTML、JSON、CSV、XBEL）</span></div>';
     } else if (state.view === 'new') {
       document.title = '最近新增 | 资源导航';
       crumb.innerHTML = '<h2>最近新增</h2><span class="cnt">' + list.length + ' 个</span>';
@@ -780,7 +1156,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = 'c5e463cbd0';
+  var DATA_VER = '20eda459c0';
 
   /* ---------- 搜索 ---------- */
   var timer = null;

@@ -113,7 +113,10 @@ def sync_status(links, res):
 
 
 def write_announcements(report, links):
-    """把本次巡检结果整理成一条公告，写入 data/announcements.json（保留最近 30 条）。
+    """把本次巡检结果整理成一条公告，写入 data/announcements.json。
+
+    巡检公告只保留最新一条（历史数据看 health-lite.json / links.json 的 status），
+    其它人工公告照常保留。
 
     文件格式与 App 的公告接口信封一致：{"success":true,"data":{...list:[...]}}，
     软件直接拉取即可当公告显示，不需要另做接口。
@@ -165,7 +168,8 @@ def write_announcements(report, links):
             old = (json.load(open(ANN, encoding='utf-8')).get('data') or {}).get('list') or []
         except Exception:
             old = []
-    lst = [x for x in old if x.get('id') != ann['id']]
+    # 只保留最新一条巡检公告：旧的 check-* 全部丢掉，人工公告不动
+    lst = [x for x in old if not str(x.get('id', '')).startswith('check-')]
     lst.insert(0, ann)
     lst = lst[:30]
     payload = {
