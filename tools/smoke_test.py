@@ -143,11 +143,24 @@ def main():
             pass
         check('收藏页有导出/导入按钮',
               p2.locator('#exportBtn').count() == 1 and p2.locator('#importBtn').count() == 1)
+        p2.click('#exportBtn')
+        try:
+            p2.wait_for_selector('.fav-fmt', timeout=5000)
+        except Exception:
+            pass
+        check('导出弹层有 7 种格式', p2.locator('.fav-fmt').count() == 7)
+        p2.click('#favModal [data-modal-close]')
         p2.evaluate("localStorage.removeItem('nav_fav_v1')")
         tf = os.path.join(tempfile.gettempdir(), 'nav_fav_import.json')
         open(tf, 'w', encoding='utf-8').write(json.dumps({'ids': ['l0001', 'ghost_fake_id_999']}))
         p2.set_input_files('#importFile', tf)
-        time.sleep(1.5)
+        try:
+            p2.wait_for_selector('#favImportGo', timeout=5000)
+        except Exception:
+            pass
+        check('导入先出预览', p2.locator('#favImportGo').count() == 1)
+        p2.click('#favImportGo')
+        time.sleep(0.8)
         fv = p2.evaluate("localStorage.getItem('nav_fav_v1') || ''")
         check('导入收藏生效', 'l0001' in fv, fv[:80])
         check('导入收藏过滤不存在的 id', 'ghost_fake_id_999' not in fv, fv[:80])
