@@ -74,6 +74,18 @@ def main():
         check('详情页标题正确', '学通资源导航' in title and len(title) > 10, title)
         check('详情页有返回入口', page.locator('.back').count() == 1)
         check('详情页有收藏按钮', page.locator('#favBtn').count() == 1)
+        check('详情页有编辑按钮', page.locator('#editBtn').count() == 1)
+        page.click('#editBtn')
+        try:
+            page.wait_for_selector('#edSave', timeout=5000)
+        except Exception:
+            pass
+        page.fill('#edName', '编辑测试')
+        page.click('#edSave')
+        time.sleep(0.3)
+        ed = page.evaluate("localStorage.getItem('nav_edits_v1') || ''")
+        check('详情页编辑写入本地', '编辑测试' in ed, ed[:80])
+        page.evaluate("localStorage.removeItem('nav_edits_v1')")
 
         # 5. 收藏
         page.click('#favBtn')

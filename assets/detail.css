@@ -85,3 +85,15 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
 .alt a{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);
  color:var(--sub);text-decoration:none;white-space:nowrap}
 .alt a:hover{color:var(--brand);border-color:var(--brand)}
+
+/* 详情页编辑弹层（assets/detail-edit.js） */
+.ed-mask{position:fixed;top:0;left:0;right:0;bottom:0;z-index:200;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.ed-box{background:var(--panel);color:var(--text);border-radius:14px;max-width:460px;width:100%;max-height:86vh;overflow:auto;padding:16px}
+.ed-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.ed-x{border:0;background:transparent;color:var(--faint);font-size:16px;cursor:pointer;padding:4px 8px}
+.ed-box label{display:block;font-size:12px;color:var(--faint);margin-top:8px}
+.ed-box input,.ed-box textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2);color:var(--text);font-size:14px;font-family:inherit}
+.ed-ops{display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap;margin-top:14px}
+.ed-ops button{padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer;font-size:13px}
+.ed-ops button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
+.ed-tip{font-size:11px;color:var(--faint);margin-top:8px}

@@ -85,6 +85,7 @@ TMPL = '''<!DOCTYPE html>
   <div class="ops">
     <button type="button" id="favBtn" data-id="{id}"{fav_class}>☆ 收藏</button>
     <button type="button" id="copyBtn" data-url="{url}">&#128203; 复制链接</button>
+    <button type="button" id="editBtn" data-id="{id}">&#9998; 编辑</button>
     <details class="fb"><summary>&#9993; 反馈</summary>
       <div class="fb-box">
         <p class="t">反馈对象：<b>{name}</b><br>{url}</p>
@@ -185,6 +186,7 @@ TMPL = '''<!DOCTYPE html>
  }}
 }}
 </script>
+<script src="../assets/detail-edit.js"></script>
 {cf}
 </body>
 </html>
