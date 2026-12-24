@@ -1,6 +1,6 @@
 {
- "count": 4846,
- "updated": "2026-12-18",
+ "count": 4848,
+ "updated": "2026-12-24",
  "cats": [
   "推荐",
   "马列经典",
@@ -98650,6 +98650,48 @@
    "tags": [
     "中文",
     "免费"
+   ]
+  },
+  {
+   "id": "l6057",
+   "name": "TVBox 配置聚合",
+   "url": "https://github.com/jiusanzhou/tvbox",
+   "desc": "TVBox / FongMi 配置聚合仓库：量子、无尽、牛牛、闪电、光速、金鹰等十余个采集站并入一个订阅链接，附站源健康状态与每日热榜。",
+   "cat": "影视",
+   "sub": "影视软件",
+   "icon": "icons/l6057.webp",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 65,
+   "py": "tvboxpeizhijuhe",
+   "pyi": "tvboxpzjh",
+   "tags": [
+    "开源",
+    "中文"
+   ]
+  },
+  {
+   "id": "l6058",
+   "name": "资源站监控",
+   "url": "https://github.com/mylazily/ziyuanzhan",
+   "desc": "影视资源站与采集站监控平台：实时检测全网主流采集站接口的可用性、响应速度与库存条数，支持 LibreTV、MoonTV 等客户端。",
+   "cat": "影视",
+   "sub": "影视资源",
+   "icon": "icons/l6058.webp",
+   "src": [
+    "manual"
+   ],
+   "risk": [],
+   "status": "ok",
+   "weight": 65,
+   "py": "ziyuanzhanjiankong",
+   "pyi": "zyzjk",
+   "tags": [
+    "开源",
+    "中文"
    ]
   }
  ]
