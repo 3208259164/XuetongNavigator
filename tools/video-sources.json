@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "updated": "2026-12-24",
+  "note": "学通导航 App 影视聚合的推荐源订阅清单。sources 数组每项：name 为显示名，api 为 MacCMS 接口地址（一般以 /api.php/provide/vod/ 结尾）。App 不内置任何源，只按这份清单拉取；内容合法性由各来源站点负责。",
+  "sources": []
+}
