@@ -6,6 +6,14 @@
     {
       "name": "嘉和影视",
       "api": "http://jhysj.jiaheyy.top/api.php/provide/vod/"
+    },
+    {
+      "name": "非凡影视",
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/"
+    },
+    {
+      "name": "暴风资源",
+      "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod/"
     }
   ]
 }
