@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "note": "学通导航 App 影视聚合的推荐源订阅清单。sources 数组每项：name 为显示名，api 为 MacCMS 接口地址（一般以 /api.php/provide/vod/ 结尾）。App 不内置任何源，只按这份清单拉取；内容合法性由各来源站点负责。源清单参考 ziyuanzu.com 监测数据（mylazily/ziyuanzhan）与 jiusanzhou/tvbox 整理。",
   "sources": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "非凡影视",
-      "api": "https://ffzy5.tv/api.php/provide/vod/"
+      "api": "http://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/"
     },
     {
       "name": "新极品",
