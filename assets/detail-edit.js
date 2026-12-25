@@ -147,4 +147,29 @@
   var saved = loadAll()[id];
   if (saved) apply(saved);
   btn.addEventListener('click', openEditor);
+
+  /* 巡检近 N 天状态：在「巡检」一行追加「· 近 N 天 X/N 正常」（读 data/health-history.json） */
+  (function () {
+    var hv = document.querySelector('[data-hid]');
+    if (!hv || !window.fetch) return;
+    var d = new Date();
+    var kk = '' + d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2);
+    fetch('../data/health-history.json?d=' + kk, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (h) {
+        var ds = (h && h.days) || [];
+        if (!ds.length) return;
+        var id = hv.getAttribute('data-hid'), ok = 0;
+        ds.forEach(function (x) { var b = x.bad || {}; if (!Object.prototype.hasOwnProperty.call(b, id)) ok++; });
+        var txt = ' · 近 ' + ds.length + ' 天 ' + ok + '/' + ds.length + ' 正常';
+        var tries = 0;
+        var timer = setInterval(function () {
+          if (hv.textContent.indexOf('读取中') < 0) {
+            clearInterval(timer);
+            if (hv.textContent.indexOf('近 ') < 0) hv.textContent += txt;
+          } else if (++tries > 100) { clearInterval(timer); }
+        }, 100);
+      })
+      .catch(function () {});
+  })();
 })();

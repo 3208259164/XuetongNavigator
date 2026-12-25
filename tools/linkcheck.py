@@ -225,6 +225,20 @@ def main():
         json.dump(lite, open(os.path.join(ROOT, 'data', 'health-lite.json'), 'w', encoding='utf-8'),
                   ensure_ascii=False, separators=(',', ':'))
 
+        # 追加到巡检历史（最近 14 天，只记非 ok 的结果），详情页据此显示「近 N 天 X/N 正常」
+        try:
+            hp = os.path.join(ROOT, 'data', 'health-history.json')
+            hist = json.load(open(hp, encoding='utf-8')) if os.path.exists(hp) else {}
+            days = [x for x in hist.get('days', []) if x.get('at') != lite['at']]
+            days.append({'at': lite['at'], 'n': len(lite['r']),
+                         'bad': {k: v for k, v in lite['r'].items() if v != 'ok'}})
+            days.sort(key=lambda x: x.get('at', ''))
+            hist = {'note': '最近 14 天巡检历史：每天只记非 ok 的结果（id 不在 bad 里即视为 ok）；由 tools/linkcheck.py 每日追加',
+                    'days': days[-14:]}
+            json.dump(hist, open(hp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+        except Exception as e:
+            print('写巡检历史失败：', e)
+
         write_announcements(report, links)
 
         # 把「确认失效」写回 links.json 的 status（此前从不写，dead 条目 status 永远是 ok）
