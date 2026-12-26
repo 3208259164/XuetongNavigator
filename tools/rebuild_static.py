@@ -49,6 +49,11 @@ def load():
     return links['links'], sorted(cats, key=lambda c: -c.get('weight', 0))
 
 
+def sort_key(x):
+    """列表排序键：正常条目在前按 weight 倒序，巡检确认失效（status=dead）的沉底。"""
+    return (1 if x.get('status') == 'dead' else 0, -x.get('weight', 0))
+
+
 def cat_slug(name):
     if name in SLUG:
         return SLUG[name]
@@ -65,15 +70,17 @@ def card(it, prefix=''):
         for ch in it.get('name') or '':
             hue = (hue * 31 + ord(ch)) % 360
         ico = '<span style="color:hsl(%d,62%%,52%%)">%s</span>' % (hue, esc(initial))
-    return ('<a class="card" href="%ss/%s.html" data-id="%s"><span class="ico-box">%s</span>'
+    dead = it.get('status') == 'dead'
+    nm = esc(it['name']) + ('<span class="tag-dead">已失效</span>' if dead else '')
+    return ('<a class="card%s" href="%ss/%s.html" data-id="%s"><span class="ico-box">%s</span>'
             '<span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'
-            % (prefix, it['id'], it['id'], ico, esc(it['name']), esc(it['desc'])))
+            % (' is-dead' if dead else '', prefix, it['id'], it['id'], ico, nm, esc(it['desc'])))
 
 
 # ── 1. 分类页
 def build_cat_page(c, links, cats):
     name = c['name']
-    items = sorted([x for x in links if x['cat'] == name], key=lambda x: -x.get('weight', 0))
+    items = sorted([x for x in links if x['cat'] == name], key=sort_key)
     others = ''.join('<a href="%s.html">%s</a>' % (cat_slug(o['name']), esc(o['name']))
                      for o in cats if o['name'] != name)
     descr = '%s分类下收录 %d 个站点：%s。' % (name, len(items), '、'.join(x['name'] for x in items[:6]))
@@ -164,7 +171,7 @@ def cat_script():
 def build_static(links, cats):
     parts = []
     for c in cats:
-        items = sorted([x for x in links if x['cat'] == c['name']], key=lambda x: -x.get('weight', 0))
+        items = sorted([x for x in links if x['cat'] == c['name']], key=sort_key)
         if not items:
             continue
         q = quote(c['name'])
@@ -238,7 +245,7 @@ def build_basic_detail(it, links, cats):
     cat = [c for c in cats if c['name'] == it['cat']]
     sub = it.get('sub', '')
     rel = sorted([x for x in links if x['cat'] == it['cat'] and x['id'] != it['id']],
-                 key=lambda x: -x.get('weight', 0))[:4]
+                 key=sort_key)[:4]
     rel_html = ''.join('<a href="%s.html"><span class="ic2"><img src="../icons/%s.png" alt="%s" loading="lazy">'
                        '</span><span class="t">%s</span></a>' % (x['id'], x['id'], esc(x['name']), esc(x['name']))
                        for x in rel)
@@ -428,6 +435,24 @@ def main():
             if not check:
                 open(hp, 'w', encoding='utf-8').write(want_h)
                 print('已重建 data/home.json（%d 字节）' % len(want_h.encode('utf-8')))
+
+    # RSS：feed.xml（tools/gen_feed.py 生成，最新收录 60 条）
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import gen_feed
+        want_f = gen_feed.build(links, json.load(open(os.path.join(ROOT, 'data', 'links.json'),
+                                                     encoding='utf-8')).get('updated', ''))
+    except Exception as e:
+        want_f = None
+        problems.append('生成 feed.xml 失败：%s' % e)
+    if want_f is not None:
+        fp = os.path.join(ROOT, 'feed.xml')
+        cur_f = open(fp, encoding='utf-8').read() if os.path.exists(fp) else ''
+        if cur_f != want_f:
+            problems.append('feed.xml 与 links.json 不一致')
+            if not check:
+                open(fp, 'w', encoding='utf-8', newline='').write(want_f)
+                print('已重建 feed.xml（%d 字节）' % len(want_f.encode('utf-8')))
 
     if problems:
         print('发现 %d 处不一致：' % len(problems))

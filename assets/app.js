@@ -789,11 +789,19 @@
     return m ? parseInt(m[1], 10) : 0;
   }
 
+  /* 巡检确认失效（status==='dead'）的条目沉底；其余保持原顺序（稳定） */
+  function deadLast(arr) {
+    if (!arr || arr.length < 2) return arr;
+    var live = [], dead = [];
+    for (var i = 0; i < arr.length; i++) (arr[i].status === 'dead' ? dead : live).push(arr[i]);
+    return dead.length ? live.concat(dead) : arr;
+  }
+
   function filtered() {
     var q = state.q.trim().toLowerCase();
     // 最近新增：按 id 序号倒序，取前 60 条，不受分类与标签限制
     if (state.view === 'new' && !q) {
-      return DATA.slice().sort(function (a, b) { return idNum(b.id) - idNum(a.id); }).slice(0, 60);
+      return deadLast(DATA.slice().sort(function (a, b) { return idNum(b.id) - idNum(a.id); }).slice(0, 60));
     }
     var src = DATA;
     if (state.view === 'fav') {
@@ -845,11 +853,12 @@
       });
       if (hits.length) out = hits.concat(out);
     }
-    return out;
+    return deadLast(out);
   }
 
   /* ---------- 渲染 ---------- */
   function cardHTML(it, i) {
+    var isDead = it.status === 'dead';
     var initial = (it.name || '?').trim().charAt(0).toUpperCase();
     var hue = 0;
     for (var k = 0; k < it.name.length; k++) hue = (hue * 31 + it.name.charCodeAt(k)) % 360;
@@ -865,11 +874,11 @@
     var href = esc(it.href ? it.href : ('s/' + it.id + '.html'));
     var star = it.noFav ? '' :
       '<button class="star' + (favs.has(it.id) ? ' on' : '') + '" data-fav="' + it.id + '" type="button" aria-label="收藏">★</button>';
-    return '<a class="card" href="' + href + '" data-id="' + it.id + '"' +
+    return '<a class="card' + (isDead ? ' is-dead' : '') + '" href="' + href + '" data-id="' + it.id + '"' +
       (it._ext ? ' target="_blank" rel="noopener"' : '') + ' ' +
       'style="animation-delay:' + Math.min(i * 8, 160) + 'ms" title="' + esc(it.name) + '">' +
       '<span class="ico-box">' + ico + '</span>' +
-      '<span class="meta"><span class="nm">' + esc(it.name) + '</span>' + ds + '</span>' + star +
+      '<span class="meta"><span class="nm">' + esc(it.name) + (isDead ? '<span class="tag-dead">已失效</span>' : '') + '</span>' + ds + '</span>' + star +
       '</a>';
   }
 
@@ -1250,7 +1259,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '40ffc3e3d8';
+  var DATA_VER = '232f94dff3';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -1353,6 +1362,8 @@
     });
     var q = $('#q');
     q.addEventListener('focus', function () {
+      // 预取全量数据（links.json 约 440KB gz）：用户点搜索框时就开始拉，打完字不必再等
+      if (!FULL) ensureFull();
       if (!q.value.trim() && state.view !== 'fav') renderHis();
     });
     q.addEventListener('blur', function () {

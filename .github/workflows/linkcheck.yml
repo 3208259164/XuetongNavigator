@@ -54,7 +54,8 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # 全量 health.json 只留 artifact，不提交进 git（每天 200KB 以上，历史会膨胀）
           # links.json / home.json / 版本串：巡检发现 dead 时会把 status 写回并重建，正常日子不会变
-          git add data/health-lite.json data/announcements.json data/links.json data/home.json index.html sw.js assets/app.js
+          # health-history.json：每天追加一条（只记非 ok 的 id，保留 14 天），详情页「近 N 天」靠它
+          git add data/health-lite.json data/health-history.json data/announcements.json data/links.json data/home.json index.html sw.js assets/app.js
           if git diff --staged --quiet; then
             echo "无变化"
           else

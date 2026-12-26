@@ -24,6 +24,7 @@
 <meta property="og:site_name" content="学通资源导航">
 <meta property="og:locale" content="zh_CN">
 <link rel="canonical" href="https://3208259164.github.io/XuetongNavigator/">
+<link rel="alternate" type="application/rss+xml" title="学通资源导航 · 最新收录" href="feed.xml">
 </head>
 <body>
 
@@ -113,11 +114,64 @@
 <div id="sheet" class="sheet" role="dialog" aria-modal="true"></div>
 
 <noscript><p style="padding:24px;text-align:center">未开启 JavaScript 时只能看到各分类的精选条目，搜索、筛选与收藏需要开启后使用。</p></noscript>
-<script src="assets/app.js?v=40ffc3e3d8"></script>
+<script src="assets/app.js?v=232f94dff3"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
-    navigator.serviceWorker.register('sw.js').catch(function () {});
+    // 新版就绪提示：sw.js 现在的策略是 install 完立即 skipWaiting 接管，
+    // 但当前页面还跑着旧 JS / HTML，不刷新看不到新版 —— 这时给一条「点我刷新」提示条
+    var hadCtrl = !!navigator.serviceWorker.controller;
+    function pageVer() {
+      var s = document.querySelector('script[src*="assets/app.js?v="]');
+      var m = s && /\?v=([0-9a-f]+)/.exec(s.getAttribute('src') || '');
+      return m ? m[1] : '';
+    }
+    // 只有「页面自己加载的版本」≠「新的 sw 版本」才提示；刚打开页面时两者一致就不打扰
+    function maybeShow() {
+      if (!hadCtrl) return;
+      var pv = pageVer();
+      fetch('sw.js?ts=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.text(); })
+        .then(function (t) {
+          var m = /var\s+VERSION\s*=\s*'([0-9a-f]+)'/.exec(t);
+          if (m && pv && m[1] === pv) return;
+          showUpdateBar();
+        })
+        .catch(function () { showUpdateBar(); });
+    }
+    function showUpdateBar() {
+      if (document.getElementById('swUpdateBar')) return;
+      var d = document.createElement('div');
+      d.id = 'swUpdateBar';
+      d.setAttribute('role', 'status');
+      d.innerHTML = '<span>新版本已就绪</span>' +
+        '<button type="button" class="q">点我刷新</button>' +
+        '<button type="button" class="x" aria-label="稍后再说">&#10005;</button>';
+      d.style.cssText = 'position:fixed;left:50%;bottom:66px;transform:translateX(-50%);z-index:400;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:22px;background:rgba(24,24,28,.92);color:#fff;font-size:13px;box-shadow:0 4px 18px rgba(0,0,0,.28);max-width:92vw';
+      var qb = d.querySelector('.q'), xb = d.querySelector('.x');
+      qb.style.cssText = 'border:0;border-radius:14px;padding:5px 12px;background:#c8102e;color:#fff;font-size:13px;cursor:pointer';
+      xb.style.cssText = 'border:0;background:transparent;color:#bbb;font-size:13px;cursor:pointer;padding:2px 4px';
+      qb.onclick = function () { try { location.reload(); } catch (e) {} };
+      xb.onclick = function () { if (d.parentNode) d.parentNode.removeChild(d); };
+      document.body.appendChild(d);
+    }
+    navigator.serviceWorker.register('sw.js').then(function (reg) {
+      reg.addEventListener('updatefound', function () {
+        var nw = reg.installing;
+        if (!nw) return;
+        nw.addEventListener('statechange', function () {
+          // 首次安装也会到 activated，那时还没有旧 controller，不提示
+          if (nw.state === 'activated' && hadCtrl) maybeShow();
+        });
+      });
+      // 从后台切回前台时顺手检查一次 sw.js 有没有更新
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) { try { reg.update(); } catch (e) {} }
+      });
+    }).catch(function () {});
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (hadCtrl) maybeShow();
+    });
   });
 }
 </script>

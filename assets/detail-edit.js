@@ -85,10 +85,21 @@
       '<label>长介绍（每行一段）<textarea id="edLong" rows="4"></textarea></label>' +
       '<div class="ed-ops">' +
       '<button type="button" id="edExport">复制修改 JSON</button>' +
+      '<button type="button" id="edImport">导入修改 JSON</button>' +
       '<button type="button" id="edReset">恢复默认</button>' +
       '<button type="button" id="edSave" class="primary">保存</button>' +
       '</div>' +
-      '<p class="ed-tip">修改只在本机浏览器生效；点复制修改 JSON 发给站长可回写站点数据。</p>' +
+      '<div class="ed-imp" id="edImpBox" style="display:none">' +
+      '<label>粘贴修改 JSON，或选择之前导出的 .json 文件<textarea id="edImpText" rows="3" placeholder=\'{"v":1,"app":"xuetong-nav","items":{...}}\'></textarea></label>' +
+      '<input type="file" id="edImpFile" accept=".json,application/json">' +
+      '<div class="ed-ops">' +
+      '<button type="button" id="edImpCancel">取消</button>' +
+      '<button type="button" id="edImpDo" class="primary">合并导入</button>' +
+      '</div>' +
+      '<p class="ed-tip">按条目 id 合并到本机（同 id 以导入的为准），不会删除本机已有的其他修改。</p>' +
+      '<p class="ed-tip" id="edImpMsg"></p>' +
+      '</div>' +
+      '<p class="ed-tip">修改只在本机浏览器生效；点复制修改 JSON 发给站长可回写站点数据，换设备时用导入修改 JSON 恢复。</p>' +
       '</div>';
     document.body.appendChild(mask);
     mask.querySelector('#edName').value = cur.name || '';
@@ -142,6 +153,80 @@
         done();
       }
     });
+
+    /* 导入：把之前导出的修改 JSON 合并回本机（换设备 / 清缓存后恢复用） */
+    var impBox = mask.querySelector('#edImpBox');
+    var impMsg = mask.querySelector('#edImpMsg');
+    mask.querySelector('#edImport').addEventListener('click', function () {
+      impBox.style.display = (impBox.style.display === 'none' || !impBox.style.display) ? 'block' : 'none';
+    });
+    mask.querySelector('#edImpCancel').addEventListener('click', function () {
+      impBox.style.display = 'none';
+      impMsg.textContent = '';
+    });
+    mask.querySelector('#edImpFile').addEventListener('change', function () {
+      var f = this.files && this.files[0];
+      if (!f) return;
+      var fr = new FileReader();
+      fr.onload = function () { mask.querySelector('#edImpText').value = String(fr.result || ''); };
+      fr.readAsText(f);
+    });
+    mask.querySelector('#edImpDo').addEventListener('click', function () {
+      var txt = (mask.querySelector('#edImpText').value || '').trim();
+      if (!txt) { impMsg.textContent = '请先粘贴 JSON 或选择文件'; return; }
+      var parsed;
+      try { parsed = JSON.parse(txt); } catch (e) { impMsg.textContent = '不是有效的 JSON：' + e.message; return; }
+      var n = mergeImported(parsed);
+      if (!n) { impMsg.textContent = '没找到可导入的条目（需要 items 对象或 {id: {...}}）'; return; }
+      var all = loadAll();
+      if (all[id]) apply(all[id]);
+      close();
+      toast('已导入 ' + n + ' 条修改');
+    });
+  }
+
+  /* 导入格式兼容三种：导出原样 {v,app,items:{id:{...}}}、裸 {id:{...}}、[{id,...},...] */
+  function mergeImported(o) {
+    if (!o || typeof o !== 'object') return 0;
+    var items = null;
+    if (o.items && typeof o.items === 'object' && !Array.isArray(o.items)) {
+      items = o.items;
+    } else if (Array.isArray(o)) {
+      items = {};
+      o.forEach(function (it) { if (it && typeof it === 'object' && it.id) items[String(it.id)] = it; });
+    } else {
+      items = {};
+      Object.keys(o).forEach(function (k) {
+        var v = o[k];
+        if (v && typeof v === 'object' && !Array.isArray(v) && (v.name || v.desc || v.tags || v.long)) items[k] = v;
+      });
+    }
+    var all = loadAll(), n = 0;
+    Object.keys(items || {}).forEach(function (k) {
+      var v = items[k];
+      if (!v || typeof v !== 'object') return;
+      var tags = Array.isArray(v.tags) ? v.tags : (typeof v.tags === 'string' ? v.tags.split(/[，,、\s]+/) : []);
+      var long = Array.isArray(v.long) ? v.long : (typeof v.long === 'string' ? v.long.split(/\n+/) : []);
+      var rec = {
+        name: typeof v.name === 'string' ? v.name.trim() : '',
+        desc: typeof v.desc === 'string' ? v.desc.trim() : '',
+        tags: tags.map(function (s) { return String(s).trim(); }).filter(Boolean),
+        long: long.map(function (s) { return String(s).trim(); }).filter(Boolean)
+      };
+      if (!rec.name && !rec.desc && !rec.tags.length && !rec.long.length) return;
+      all[k] = rec;
+      n++;
+    });
+    if (n) saveAll(all);
+    return n;
+  }
+
+  function toast(msg) {
+    var d = document.createElement('div');
+    d.textContent = msg;
+    d.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:rgba(20,20,20,.88);color:#fff;padding:8px 14px;border-radius:18px;font-size:13px;z-index:300;max-width:80vw;text-align:center';
+    document.body.appendChild(d);
+    setTimeout(function () { if (d.parentNode) d.parentNode.removeChild(d); }, 2600);
   }
 
   var saved = loadAll()[id];

@@ -168,6 +168,9 @@ html[data-theme="dark"] .chip.on{color:#0e1116}
 }
 .card:hover{transform:translateY(-2px);box-shadow:var(--rise-hi);border-color:color-mix(in srgb,var(--brand) 45%,var(--line))}
 .card:active{transform:scale(.985)}
+.card.is-dead{opacity:.55}
+.card.is-dead .ico-box{filter:grayscale(1)}
+.tag-dead{display:inline-block;margin-left:6px;padding:0 6px;border-radius:8px;font-size:10px;line-height:17px;font-weight:500;color:#fff;background:#8a6a6a;vertical-align:1px}
 .ico-box{
   width:40px;height:40px;border-radius:50%;flex:none;overflow:hidden;
   background:var(--panel-2);display:flex;align-items:center;justify-content:center;

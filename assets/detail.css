@@ -97,3 +97,4 @@ h2{font-size:14px;font-weight:600;color:var(--sub);margin:0 0 12px}
 .ed-ops button{padding:8px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:inherit;cursor:pointer;font-size:13px}
 .ed-ops button.primary{background:var(--brand);border-color:var(--brand);color:#fff}
 .ed-tip{font-size:11px;color:var(--faint);margin-top:8px}
+.ed-imp{margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)}
