@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "platforms": [
+    {"id":"weibo","name":"微博","url":"https://weibo.com/ajax/side/hotSearch","referer":"https://weibo.com/","list":"data.realtime[]","title":"word","hot_field":"num","hot_type":"num","skip_if_true":"is_ad","url_tpl":"https://s.weibo.com/weibo?q=%23{title}%23","max":40},
+    {"id":"zhihu","name":"知乎","url":"https://api.zhihu.com/topstory/hot-list?limit=30","list":"data[]","title":"target.title","url_field":"target.id","url_tpl":"https://www.zhihu.com/question/{id}","url_fallback":"https://www.zhihu.com/search?type=content&q={title}","hot_field":"detail_text","hot_type":"text","max":40},
+    {"id":"bili","name":"哔哩哔哩","url":"https://api.bilibili.com/x/web-interface/popular?ps=20&pn=1","referer":"https://www.bilibili.com/","list":"data.list[]","title":"title","url_field":"bvid","url_tpl":"https://www.bilibili.com/video/{id}","url_fallback":"https://www.bilibili.com/","hot_field":"stat.view","hot_type":"num","hot_suffix":"播放","max":40},
+    {"id":"baidu","name":"百度","url":"https://top.baidu.com/api/board?platform=wise&tab=realtime","list":"data.cards[].content[].content[]","title":"word","url_field":"url","url_fallback":"https://m.baidu.com/s?word={title}","hot_field":"hotScore","hot_type":"num","hot_alt":"hotTag","max":40},
+    {"id":"toutiao","name":"今日头条","url":"https://www.toutiao.com/hot-event/hot-board/?origin=toutiao_pc","referer":"https://www.toutiao.com/","list":"data[]","title":"Title","url_field":"Url","url_fallback":"https://www.toutiao.com/search/?keyword={title}","hot_field":"HotValue","hot_type":"num","max":40},
+    {"id":"douyin","name":"抖音","url":"https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/","list":"word_list[]","title":"word","url_tpl":"https://www.douyin.com/search/{title}","hot_field":"hot_value","hot_type":"num","max":40},
+    {"id":"tieba","name":"贴吧","url":"https://tieba.baidu.com/hottopic/browse/topicList","list":"data.bang_topic.topic_list[]","title":"topic_name","url_field":"topic_url","url_fallback":"https://tieba.baidu.com/f/search/res?qw={title}","hot_field":"discuss_num","hot_type":"num","hot_suffix":"讨论","max":40}
+  ]
+}
