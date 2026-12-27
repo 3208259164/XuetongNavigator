@@ -55,7 +55,7 @@
   <a class="lib-link" href="beginner.html">
     <span class="lib-ico">&#9673;</span>
     <span class="lib-txt">网络扫盲</span>
-    <span class="lib-more">23 节 · 190 篇</span>
+    <span class="lib-more">23 节 · 189 篇</span>
   </a>
   <a class="lib-link" href="jx.html">
     <span class="lib-ico">&#8681;</span>
@@ -100,6 +100,10 @@
   <footer class="foot">
     <p>本站仅收录网站链接与简介，内容版权归各站点所有。</p>
     <p>数据更新：<span id="upd">—</span></p>
+    <details id="annBox" class="ann-box">
+      <summary>巡检动态</summary>
+      <div id="annBody" class="ann-body"></div>
+    </details>
   </footer>
 </div>
 
@@ -114,7 +118,7 @@
 <div id="sheet" class="sheet" role="dialog" aria-modal="true"></div>
 
 <noscript><p style="padding:24px;text-align:center">未开启 JavaScript 时只能看到各分类的精选条目，搜索、筛选与收藏需要开启后使用。</p></noscript>
-<script src="assets/app.js?v=232f94dff3"></script>
+<script src="assets/app.js?v=dc7ced3f02"></script>
 <script>
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
@@ -137,7 +141,7 @@ if ('serviceWorker' in navigator) {
           if (m && pv && m[1] === pv) return;
           showUpdateBar();
         })
-        .catch(function () { showUpdateBar(); });
+        .catch(function () {});   // 拿不到 sw.js（断网等）就别乱报「新版本就绪」
     }
     function showUpdateBar() {
       if (document.getElementById('swUpdateBar')) return;

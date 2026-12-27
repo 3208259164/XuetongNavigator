@@ -55,7 +55,10 @@ jobs:
           # 全量 health.json 只留 artifact，不提交进 git（每天 200KB 以上，历史会膨胀）
           # links.json / home.json / 版本串：巡检发现 dead 时会把 status 写回并重建，正常日子不会变
           # health-history.json：每天追加一条（只记非 ok 的 id，保留 14 天），详情页「近 N 天」靠它
-          git add data/health-lite.json data/health-history.json data/announcements.json data/links.json data/home.json index.html sw.js assets/app.js
+          # 状态变更时 linkcheck.py 会重跑 rebuild_static.py：分类页 c/、首页静态段、sitemap、feed、
+          # about.html 的「最近更新」、README 数字都可能跟着变，所以这些也要一起提交。
+          git add data/health-lite.json data/health-history.json data/announcements.json data/links.json data/home.json \
+                  index.html sw.js assets/app.js c/ sitemap.xml feed.xml about.html README.md
           if git diff --staged --quiet; then
             echo "无变化"
           else
@@ -92,7 +95,7 @@ jobs:
               owner: context.repo.owner, repo: context.repo.repo,
               state: 'open', labels: '死链巡检'
             });
-            const body = `巡检时间：${new Date().toISOString()}\n\n以下站点两次请求均返回 404/410，确认失效：\n\n${list}\n\n处理方式：在 data/links.json 里把这些条目删掉，或改 status 为 dead。`;
+            const body = `巡检时间：${new Date().toISOString()}\n\n以下站点两次请求均返回 404/410，确认失效：\n\n${list}\n\n处理方式：巡检已自动把这些条目的 status 写回 links.json 为 dead（列表页会灰化沉底、卡片标「已失效」），本 issue 仅作记录。确认站点已关闭时，在 data/links.json 删掉该条目即可。`;
             if (issues.length) {
               await github.rest.issues.createComment({
                 owner: context.repo.owner, repo: context.repo.repo,

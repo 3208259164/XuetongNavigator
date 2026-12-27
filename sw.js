@@ -4,7 +4,7 @@
    - 静态资源与数据：先给缓存、后台更新（stale-while-revalidate）
    改版时只需改 VERSION，激活阶段会清掉旧缓存。
 */
-var VERSION = '232f94dff3'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
+var VERSION = 'dc7ced3f02'; // 必须与 index.html 里 assets/app.js?v= 保持一致，否则预缓存的 URL 与页面实际请求对不上
 var CACHE = 'xuetong-' + VERSION + '-shell';
 var RUNTIME = 'xuetong-' + VERSION + '-runtime';
 var MAX_RUNTIME = 60;
@@ -53,9 +53,12 @@ function isHTML(req) {
 function trimRuntime() {
   caches.open(RUNTIME).then(function (c) {
     c.keys().then(function (keys) {
-      // data/ 下的 JSON 不参与淘汰：links.json 有 2MB 级，一旦被图标挤出缓存，
-      // 用户回到分类/搜索时要重新下载。只对其它资源按 MAX_RUNTIME 做 FIFO 淘汰。
-      var rest = keys.filter(function (k) { return k.url.indexOf('/data/') < 0; });
+      // 固定 URL 的数据 JSON（links.json 2MB 级、books.json、topics.json 等）不参与淘汰 ——
+      // 被图标挤出缓存的话，用户回分类/搜索要重新下载。
+      // 但带日戳的（health-lite.json?d=YYYYMMDD、health-history.json?d=）每天一个新 URL，
+      // 绝不能豁免，否则一年攒几十 MB —— 它们按 MAX_RUNTIME 正常 FIFO 淘汰。
+      var DATA_KEEP = /\/data\/(links|books|topics|home|cats|linkers|security|security-cats|sec_index|longdesc|bodies)\.json(\?|$)/;
+      var rest = keys.filter(function (k) { return !DATA_KEEP.test(k.url); });
       if (rest.length <= MAX_RUNTIME) return;
       var drop = rest.slice(0, rest.length - MAX_RUNTIME);
       drop.forEach(function (k) { c.delete(k); });

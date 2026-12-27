@@ -245,19 +245,20 @@ def main():
         n_chg = sync_status(links, res)
         if n_chg:
             d['count'] = len(links)
+            # 状态变了也算数据更新：updated 推到巡检日，sitemap/feed/about 的「最近更新」才跟着走
+            d['updated'] = lite['at']
             json.dump(d, open(LINKS, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
             print(f'已把巡检状态写回 links.json（{n_chg} 条变更）')
-            # home.json 的 preview 带 status，links 变了要同步重建；版本串也要跟着算
+            # 注意顺序：c/*.html 分类页、index.html 静态段、feed.xml 都依赖 status（dead 沉底 + 已失效角标），
+            # 只重建 home.json 会让 workflow 下一步的 rebuild_static.py --check 失败 → 当天全部不提交（死锁）。
+            # 所以这里把 rebuild_static.py 整个跑一遍，再重算版本串。
             try:
-                sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-                import gen_home
-                hp = os.path.join(ROOT, 'data', 'home.json')
-                want = json.dumps(gen_home.build(), ensure_ascii=False, separators=(',', ':'))
-                open(hp, 'w', encoding='utf-8').write(want)
+                _td = os.path.dirname(os.path.abspath(__file__))
                 import subprocess
-                subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'gen_version.py')])
+                subprocess.run([sys.executable, os.path.join(_td, 'rebuild_static.py')])
+                subprocess.run([sys.executable, os.path.join(_td, 'gen_version.py')])
             except Exception as e:
-                print('同步 home.json / 版本串失败：', e)
+                print('同步重建（rebuild_static / gen_version）失败：', e)
 
     print('\n分布:', dict(c))
     print(f'确认失效 {len(dead)} 条')

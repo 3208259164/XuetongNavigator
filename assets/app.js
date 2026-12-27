@@ -858,7 +858,12 @@
 
   /* ---------- 渲染 ---------- */
   function cardHTML(it, i) {
-    var isDead = it.status === 'dead';
+    var hs = (HEALTH && HEALTH.r && HEALTH.r[it.id]) || '';
+    var isDead = it.status === 'dead' || hs === 'dead';
+    // 境外巡检未通过的轻量角标（dead 另有「已失效」+ 沉底）；国内网络未必打不开，只做提示
+    var warn = '';
+    if (!isDead && hs === 'blocked') warn = '<span class="tag-warn" title="境外节点访问被目标站拦截（反爬或需登录），国内网络可能可以正常访问">境外被拦</span>';
+    else if (!isDead && hs === 'env') warn = '<span class="tag-warn" title="境外巡检环境连不通，不代表国内打不开">环境不通</span>';
     var initial = (it.name || '?').trim().charAt(0).toUpperCase();
     var hue = 0;
     for (var k = 0; k < it.name.length; k++) hue = (hue * 31 + it.name.charCodeAt(k)) % 360;
@@ -878,7 +883,7 @@
       (it._ext ? ' target="_blank" rel="noopener"' : '') + ' ' +
       'style="animation-delay:' + Math.min(i * 8, 160) + 'ms" title="' + esc(it.name) + '">' +
       '<span class="ico-box">' + ico + '</span>' +
-      '<span class="meta"><span class="nm">' + esc(it.name) + (isDead ? '<span class="tag-dead">已失效</span>' : '') + '</span>' + ds + '</span>' + star +
+      '<span class="meta"><span class="nm">' + esc(it.name) + (isDead ? '<span class="tag-dead">已失效</span>' : warn) + '</span>' + ds + '</span>' + star +
       '</a>';
   }
 
@@ -1259,7 +1264,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '232f94dff3';
+  var DATA_VER = 'dc7ced3f02';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -1457,12 +1462,34 @@
         if (st && state.view === 'all' && !state.q.trim()) {
           st.textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
         }
-        if (HEALTH && HEALTH.r && state.view !== 'fav' && !state.q.trim()) renderTagBar();
+        if (HEALTH && HEALTH.r && state.view !== 'fav' && !state.q.trim()) {
+          renderTagBar();
+          // 巡检数据晚于首屏到达：默认视图补一次渲染，卡片上才会出现「境外被拦 / 环境不通」角标
+          if (state.view === 'all' && state.cat === 'all' && !state.tags.length && !state.okOnly) render(true);
+        }
       })
       .catch(function () {});
     fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (t) { TOPICS = (t && t.items) || []; })
+      .catch(function () {});
+    // 巡检公告（Announcements 信封格式，App 也读同一份）：首页页脚「巡检动态」直接显示
+    fetch('data/announcements.json?d=' + hd, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var list = (j && j.data && j.data.list) || [];
+        var box = $('#annBody'), wrap = $('#annBox');
+        if (!box) return;
+        if (!list.length) { if (wrap) wrap.style.display = 'none'; return; }
+        var html = '';
+        list.slice(0, 3).forEach(function (a) {
+          var pd = String(a.publishAt || a.createdAt || '').slice(0, 10);
+          html += '<div class="ann-item"><b>' + esc(a.title || '') + '</b>' +
+            (pd ? '<span class="ann-date">' + esc(pd) + '</span>' : '') +
+            '<div>' + esc(a.content || a.summary || '') + '</div></div>';
+        });
+        box.innerHTML = html;
+      })
       .catch(function () {});
   }
 

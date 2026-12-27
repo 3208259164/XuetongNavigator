@@ -454,6 +454,25 @@ def main():
                 open(fp, 'w', encoding='utf-8', newline='').write(want_f)
                 print('已重建 feed.xml（%d 字节）' % len(want_f.encode('utf-8')))
 
+    # README / about / 首页侧栏 的统计数字与日期（tools/gen_counts.py 注入）
+    try:
+        sys.path.insert(0, os.path.join(ROOT, 'tools'))
+        import gen_counts
+        v = gen_counts._load()
+        for rel, fn in gen_counts.TARGETS:
+            fp2 = os.path.join(ROOT, rel)
+            if not os.path.exists(fp2):
+                continue
+            cur2 = open(fp2, encoding='utf-8').read()
+            want2 = fn(cur2, v)
+            if cur2 != want2:
+                problems.append('%s 的统计数字与数据不一致' % rel)
+                if not check:
+                    open(fp2, 'w', encoding='utf-8', newline='').write(want2)
+                    print('已更新 %s 的统计数字' % rel)
+    except Exception as e:
+        problems.append('注入统计数字失败：%s' % e)
+
     if problems:
         print('发现 %d 处不一致：' % len(problems))
         for x in problems:
