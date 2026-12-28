@@ -57,7 +57,7 @@ jobs:
           # health-history.json：每天追加一条（只记非 ok 的 id，保留 14 天），详情页「近 N 天」靠它
           # 状态变更时 linkcheck.py 会重跑 rebuild_static.py：分类页 c/、首页静态段、sitemap、feed、
           # about.html 的「最近更新」、README 数字都可能跟着变，所以这些也要一起提交。
-          git add data/health-lite.json data/health-history.json data/announcements.json data/links.json data/home.json \
+          git add data/health-lite.json data/health-history.json data/health-score.json data/announcements.json data/links.json data/home.json \
                   index.html sw.js assets/app.js c/ sitemap.xml feed.xml about.html README.md
           if git diff --staged --quiet; then
             echo "无变化"

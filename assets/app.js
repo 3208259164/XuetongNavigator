@@ -12,6 +12,7 @@
   var DATA = [];
   var CATS = [];
   var HEALTH = null;
+  var HEALTHSC = null;   // data/health-score.json：近 7 天硬故障天数（排序加权）
   var TOPICS = [];
   var HOME = null;     // data/home.json：首屏预览（每类前 8 条 + 标签计数 + 总数）
   var TOTAL = 0;       // 全站条数
@@ -789,6 +790,19 @@
     return m ? parseInt(m[1], 10) : 0;
   }
 
+  /* 排序加权：近 7 天「硬故障」（env/server_error/other/dead）0 天 +4、1 天 0、≥2 天 −10；blocked 不计 */
+  function healthAdj(id) {
+    var n = (HEALTHSC && HEALTHSC.hard && HEALTHSC.hard[id]) || 0;
+    return n === 0 ? 4 : (n === 1 ? 0 : -10);
+  }
+  function effW(it) { return (it.weight || 0) + healthAdj(it.id); }
+  /* 列表排序：dead 沉底 → 有效权重降序（稳定排序，同分保持原顺序） */
+  function byRank(a, b) {
+    var da = a.status === 'dead' ? 1 : 0, db = b.status === 'dead' ? 1 : 0;
+    if (da !== db) return da - db;
+    return effW(b) - effW(a);
+  }
+
   /* 巡检确认失效（status==='dead'）的条目沉底；其余保持原顺序（稳定） */
   function deadLast(arr) {
     if (!arr || arr.length < 2) return arr;
@@ -838,7 +852,7 @@
       out.sort(function (a, b) {
         var d = (b._sc || 0) - (a._sc || 0);
         if (d) return d;
-        return (b.weight || 0) - (a.weight || 0);
+        return effW(b) - effW(a);
       });
       // 专题文章（网络安全 22 篇、隐私指南 22 篇）不在 links.json 里，单独命中后排在最前
       var hits = [];
@@ -852,6 +866,9 @@
         }
       });
       if (hits.length) out = hits.concat(out);
+    } else if (state.view !== 'fav' && state.view !== 'new') {
+      // 分类浏览 / 标签 / 只看可达：统一按「有效权重」排（原来直接沿用 links.json 的顺序）
+      out.sort(byRank);
     }
     return deadLast(out);
   }
@@ -949,7 +966,7 @@
       list = list.slice().sort(function (a, b) {
         var d = (cord[a.cat] == null ? 99 : cord[a.cat]) - (cord[b.cat] == null ? 99 : cord[b.cat]);
         if (d) return d;
-        return (b.weight || 0) - (a.weight || 0);
+        return effW(b) - effW(a);
       });
       renderGrouped();
       if (io) io.disconnect();
@@ -1104,6 +1121,7 @@
     order.forEach(function (c) {
       var arr = map[c];
       if (!arr || !arr.length) return;
+      arr.sort(byRank);
       html += '<section class="sec">' + secHead(c, catn[c] || arr.length) + '<div class="sec-g">';
       for (var i = 0; i < Math.min(per, arr.length); i++) html += cardHTML(arr[i], i);
       html += '</div></section>';
@@ -1264,7 +1282,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = 'dc7ced3f02';
+  var DATA_VER = 'bf86b62fe5';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -1454,6 +1472,15 @@
     // 巡检每天更新而 DATA_VER 不变：用日期当缓存键，否则 SW 的 stale-while-revalidate 总是先给旧值
     var hd0 = new Date();
     var hd = '' + hd0.getFullYear() + ('0' + (hd0.getMonth() + 1)).slice(-2) + ('0' + hd0.getDate()).slice(-2);
+    var _hg = 0, _hs = 0;
+    function afterHealth() {
+      if (!(_hg && _hs)) return;
+      if (state.view !== 'fav' && !state.q.trim()) {
+        if (HEALTH && HEALTH.r) renderTagBar();
+        // 巡检数据晚于首屏到达：默认视图补一次渲染（角标 + 排序加权）
+        if (state.view === 'all' && state.cat === 'all' && !state.tags.length && !state.okOnly) render(true);
+      }
+    }
     fetch('data/health-lite.json?d=' + hd, { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (h) {
@@ -1462,13 +1489,13 @@
         if (st && state.view === 'all' && !state.q.trim()) {
           st.textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
         }
-        if (HEALTH && HEALTH.r && state.view !== 'fav' && !state.q.trim()) {
-          renderTagBar();
-          // 巡检数据晚于首屏到达：默认视图补一次渲染，卡片上才会出现「境外被拦 / 环境不通」角标
-          if (state.view === 'all' && state.cat === 'all' && !state.tags.length && !state.okOnly) render(true);
-        }
+        _hg = 1; afterHealth();
       })
-      .catch(function () {});
+      .catch(function () { _hg = 1; afterHealth(); });
+    fetch('data/health-score.json?d=' + hd, { cache: 'default' })
+      .then(function (r) { return r.json(); })
+      .then(function (s) { HEALTHSC = s || null; _hs = 1; afterHealth(); })
+      .catch(function () { _hs = 1; afterHealth(); });
     fetch('data/topics.json?v=' + DATA_VER, { cache: 'default' })
       .then(function (r) { return r.json(); })
       .then(function (t) { TOPICS = (t && t.items) || []; })

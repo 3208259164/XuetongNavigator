@@ -236,8 +236,20 @@ def main():
             hist = {'note': '最近 14 天巡检历史：每天只记非 ok 的结果（id 不在 bad 里即视为 ok）；由 tools/linkcheck.py 每日追加',
                     'days': days[-14:]}
             json.dump(hist, open(hp, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+            # 按近 7 天历史算「硬故障」天数，写 data/health-score.json（前端/重建据此给条目排序加权）
+            win = days[-7:]
+            hard = {}
+            for dd in win:
+                for k, v in (dd.get('bad') or {}).items():
+                    if v in ('env', 'server_error', 'other', 'dead'):
+                        hard[k] = hard.get(k, 0) + 1
+            hs = {'at': lite['at'], 'window': len(win), 'dates': [x['at'] for x in win],
+                  'note': '近 N 天「硬故障」天数：env（环境不通）/ server_error / other / dead；blocked（被目标站拦截，多为反爬，国内通常可访问）不计。排序加权：0 天 → +4，1 天 → 0，≥2 天 → −10。',
+                  'hard': hard}
+            json.dump(hs, open(os.path.join(ROOT, 'data', 'health-score.json'), 'w', encoding='utf-8'),
+                      ensure_ascii=False, separators=(',', ':'))
         except Exception as e:
-            print('写巡检历史失败：', e)
+            print('写巡检历史 / 稳度分失败：', e)
 
         write_announcements(report, links)
 

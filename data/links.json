@@ -32592,7 +32592,7 @@
    "desc": "明报新闻网是香港明报的新闻网站，提供本地与两岸国际的时事报道，适合关注香港动态的读者每日查阅。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1675.webp",
    "src": [
     "ifanqiang"
    ],
@@ -32632,7 +32632,7 @@
    "desc": "自由时报是台湾的新闻网站，按政治、财经、社会等版块发布报道，适合习惯阅读台湾媒体视角的读者浏览。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1677.webp",
    "src": [
     "ifanqiang"
    ],
@@ -32732,7 +32732,7 @@
    "desc": "日本经济新闻的中文内容，偏财经、商业与亚洲。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1682.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33052,7 +33052,7 @@
    "desc": "香港独立媒体平台，提供本地社会议题、评论、社区报道和公共讨论入口。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1698.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33072,7 +33072,7 @@
    "desc": "CUP媒体是香港的华语媒体，发布文化、国际与思想类文章，适合想读到较有深度的评论与专题的读者。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1699.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33452,7 +33452,7 @@
    "desc": "BusinessFocus 的中文资讯入口，围绕 商业、香港、新闻 等主题提供报道、文章和资料更新。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1718.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33532,7 +33532,7 @@
    "desc": "香港经济日报 的中文资讯入口，围绕 香港、财经、新闻 等主题提供报道、文章和资料更新。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1722.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33792,7 +33792,7 @@
    "desc": "Cheers 快乐工作人 的中文资讯入口，围绕 职场、台湾、管理 等主题提供报道、文章和资料更新。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1735.webp",
    "src": [
     "ifanqiang"
    ],
@@ -33952,7 +33952,7 @@
    "desc": "上下游 News&Market 的中文资讯入口，围绕 农业、环境、台湾 等主题提供报道、文章和资料更新。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1743.webp",
    "src": [
     "ifanqiang"
    ],
@@ -34592,7 +34592,7 @@
    "desc": "明报加拿大 的中文资讯入口，围绕 加拿大、华文、新闻 等主题提供报道、文章和资料更新。",
    "cat": "社区资讯",
    "sub": "中文新闻",
-   "icon": "",
+   "icon": "icons/l1775.webp",
    "src": [
     "ifanqiang"
    ],
@@ -35293,7 +35293,7 @@
    "desc": "记者和媒体资料平台，提供作者主页、报道作品、媒体数据库和公关检索。",
    "cat": "社区资讯",
    "sub": "博客与出版",
-   "icon": "",
+   "icon": "icons/l1810.webp",
    "src": [
     "ifanqiang"
    ],
@@ -36453,7 +36453,7 @@
    "desc": "Politico 报道美国与欧洲的政治新闻，聚焦政策、选举与立法动态，适合想追踪政坛变化的人按栏目查阅。",
    "cat": "社区资讯",
    "sub": "国际新闻",
-   "icon": "",
+   "icon": "icons/l1868.webp",
    "src": [
     "ifanqiang"
    ],
@@ -37713,7 +37713,7 @@
    "desc": "东非新闻媒体，提供肯尼亚、非洲、商业、体育和国际新闻。",
    "cat": "社区资讯",
    "sub": "国际新闻",
-   "icon": "",
+   "icon": "icons/l1931.webp",
    "src": [
     "ifanqiang"
    ],
@@ -38413,7 +38413,7 @@
    "desc": "ChemRxiv 是化学预印本平台，作者可上传早期成果、读者可下载并留言，适合化学研究者了解同行近期工作。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l1966.webp",
    "src": [
     "ifanqiang"
    ],
@@ -38493,7 +38493,7 @@
    "desc": "科研数据和成果共享平台，提供数据集、图表、论文补充材料和 DOI。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l1970.webp",
    "src": [
     "ifanqiang"
    ],
@@ -38613,7 +38613,7 @@
    "desc": "PhilPapers 收录哲学文献索引，可按主题与作者查找论文与书籍条目，适合哲学专业学生和研究者查资料。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l1976.webp",
    "src": [
     "ifanqiang"
    ],
@@ -38713,7 +38713,7 @@
    "desc": "牛津大学出版社学术平台，提供期刊、图书和人文社科研究资料。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l1981.webp",
    "src": [
     "ifanqiang"
    ],
@@ -39253,7 +39253,7 @@
    "desc": "综述期刊出版平台，提供生物、医学、社会科学和物理科学年度综述。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l2008.webp",
    "src": [
     "ifanqiang"
    ],
@@ -39313,7 +39313,7 @@
    "desc": "医学期刊网络，提供 JAMA 系列期刊、临床研究、观点和医学教育内容。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l2011.webp",
    "src": [
     "ifanqiang"
    ],
@@ -39353,7 +39353,7 @@
    "desc": "医学期刊和临床知识平台，提供研究论文、新闻、教育和临床观点。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l2013.webp",
    "src": [
     "ifanqiang"
    ],
@@ -39493,7 +39493,7 @@
    "desc": "德国社会科学资料搜索平台，提供数据集、问卷、出版物和研究项目检索。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l2020.webp",
    "src": [
     "ifanqiang"
    ],
@@ -39593,7 +39593,7 @@
    "desc": "Cairn.info 的学术资源入口，面向 法语、学术、期刊 等研究资料、论文检索或科研工作流。",
    "cat": "学术科研",
    "sub": "学术研究",
-   "icon": "",
+   "icon": "icons/l2025.webp",
    "src": [
     "ifanqiang"
    ],
@@ -40215,7 +40215,7 @@
    "desc": "软件下载网站，提供 Windows 软件、版本更新、分类目录和下载入口。",
    "cat": "软件应用",
    "sub": "应用与下载",
-   "icon": "",
+   "icon": "icons/l2056.webp",
    "src": [
     "ifanqiang"
    ],
@@ -41456,7 +41456,7 @@
    "desc": "C++ 和 C 参考文档，提供标准库、语言特性、示例和版本差异资料。",
    "cat": "编程开发",
    "sub": "开发者资源",
-   "icon": "",
+   "icon": "icons/l2118.webp",
    "src": [
     "ifanqiang"
    ],
@@ -41796,7 +41796,7 @@
    "desc": "Apache Maven 指南，提供项目对象模型、依赖、插件、仓库和构建生命周期资料。",
    "cat": "编程开发",
    "sub": "开发者资源",
-   "icon": "",
+   "icon": "icons/l2135.webp",
    "src": [
     "ifanqiang"
    ],
@@ -43259,7 +43259,7 @@
    "desc": "开源的数据结构与算法教程，提供中文图解、多种编程语言示例、在线阅读及练习，适合算法入门与复习。",
    "cat": "编程开发",
    "sub": "开发者资源",
-   "icon": "",
+   "icon": "icons/l2208.webp",
    "src": [
     "ifanqiang"
    ],
@@ -43620,7 +43620,7 @@
    "desc": "去中心化搜索引擎项目，提供点对点网页索引、自托管搜索和开放搜索资料。",
    "cat": "资源搜索",
    "sub": "搜索与发现",
-   "icon": "",
+   "icon": "icons/l2226.webp",
    "src": [
     "ifanqiang"
    ],
@@ -43662,7 +43662,7 @@
    "desc": "GitHub 代码搜索工具，提供正则搜索、仓库过滤、语言过滤和代码定位。",
    "cat": "资源搜索",
    "sub": "搜索与发现",
-   "icon": "",
+   "icon": "icons/l2228.webp",
    "src": [
     "ifanqiang"
    ],
@@ -44122,7 +44122,7 @@
    "desc": "Siteinspire 的发现工具入口，可用于 网页设计、发现、灵感 等资源搜索、目录浏览和趋势发现。",
    "cat": "资源搜索",
    "sub": "搜索与发现",
-   "icon": "",
+   "icon": "icons/l2251.webp",
    "src": [
     "ifanqiang"
    ],
@@ -44863,7 +44863,7 @@
    "desc": "播客音视频托管与发布平台，提供听众统计、WordPress PowerPress 插件和节目变现工具。",
    "cat": "音乐音频",
    "sub": "播客与音频",
-   "icon": "",
+   "icon": "icons/l2288.webp",
    "src": [
     "ifanqiang"
    ],
@@ -45284,7 +45284,7 @@
    "desc": "故事FM 的音频入口，覆盖 中文播客、故事、人物 等播客、节目或音频发布场景。",
    "cat": "音乐音频",
    "sub": "播客与音频",
-   "icon": "",
+   "icon": "icons/l2309.webp",
    "src": [
     "ifanqiang"
    ],
@@ -45704,7 +45704,7 @@
    "desc": "Glassdoor 提供公司评价、薪资参考与职位信息，求职者可先了解再投递，适合需要比较机会的人。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2330.webp",
    "src": [
     "ifanqiang"
    ],
@@ -46284,7 +46284,7 @@
    "desc": "旅行规划工具，提供行程编辑、地图、协作、预算和景点收藏功能。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2359.webp",
    "src": [
     "ifanqiang"
    ],
@@ -46324,7 +46324,7 @@
    "desc": "航线地图工具，提供直飞航线、航空公司、机场连接和路线查询。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2361.webp",
    "src": [
     "ifanqiang"
    ],
@@ -46344,7 +46344,7 @@
    "desc": "机场和航班资料网站，提供机场信息、航班状态、航线和延误资料。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2362.webp",
    "src": [
     "ifanqiang"
    ],
@@ -46464,7 +46464,7 @@
    "desc": "瑞士铁路英文入口，提供火车时刻、票价、通票、站点和实时交通信息。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2368.webp",
    "src": [
     "ifanqiang"
    ],
@@ -46824,7 +46824,7 @@
    "desc": "户外路线分享平台，提供徒步、骑行、跑步、GPS 轨迹和离线地图。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2386.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47004,7 +47004,7 @@
    "desc": "Omio 的生活出行入口，面向 交通、欧洲、预订 等海外生活、旅行或日常服务场景。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2395.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47024,7 +47024,7 @@
    "desc": "GetYourGuide 的生活出行入口，面向 旅行、体验、预订 等海外生活、旅行或日常服务场景。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2396.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47164,7 +47164,7 @@
    "desc": "Monito 的生活出行入口，面向 汇款、比较、金融 等海外生活、旅行或日常服务场景。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2403.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47184,7 +47184,7 @@
    "desc": "Revolut 的生活出行入口，面向 金融、旅行、支付 等海外生活、旅行或日常服务场景。",
    "cat": "其他",
    "sub": "生活出行",
-   "icon": "",
+   "icon": "icons/l2404.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47564,7 +47564,7 @@
    "desc": "影视、游戏、动漫等粉丝百科社区。",
    "cat": "图书馆与文献",
    "sub": "百科与开放资料",
-   "icon": "",
+   "icon": "icons/l2423.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47744,7 +47744,7 @@
    "desc": "通俗知识解释网站，提供科学、技术、生活、历史和文化问题解答。",
    "cat": "图书馆与文献",
    "sub": "百科与开放资料",
-   "icon": "",
+   "icon": "icons/l2432.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47844,7 +47844,7 @@
    "desc": "汇集生命百科资料，可按物种查看形态、分布与分类信息，适合自然爱好者查阅。",
    "cat": "图书馆与文献",
    "sub": "百科与开放资料",
-   "icon": "",
+   "icon": "icons/l2437.webp",
    "src": [
     "ifanqiang"
    ],
@@ -47884,7 +47884,7 @@
    "desc": "新西兰数字文化资料平台，聚合图片、音频、视频、报纸和馆藏记录。",
    "cat": "图书馆与文献",
    "sub": "百科与开放资料",
-   "icon": "",
+   "icon": "icons/l2439.webp",
    "src": [
     "ifanqiang"
    ],
@@ -49884,7 +49884,7 @@
    "desc": "美国公共事务视频库，提供国会、听证会、政治活动和政策节目存档。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2539.webp",
    "src": [
     "ifanqiang"
    ],
@@ -49964,7 +49964,7 @@
    "desc": "图书馆和高校合作的流媒体平台，提供电影、纪录片、课程和经典影片。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2543.webp",
    "src": [
     "ifanqiang"
    ],
@@ -50184,7 +50184,7 @@
    "desc": "在线课程市场，提供技术、商业、设计、语言和职业技能视频课程。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2554.webp",
    "src": [
     "ifanqiang"
    ],
@@ -50344,7 +50344,7 @@
    "desc": "英国开放大学免费学习平台，提供开放课程、视频、文章和学习证书。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2562.webp",
    "src": [
     "ifanqiang"
    ],
@@ -50364,7 +50364,7 @@
    "desc": "斯坦福在线课程入口，提供专业课程、证书、免费公开课和学习项目。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2563.webp",
    "src": [
     "ifanqiang"
    ],
@@ -50384,7 +50384,7 @@
    "desc": "哈佛在线学习入口，提供开放课程、职业项目、证书和专题学习资源。",
    "cat": "影视",
    "sub": "视频与流媒体",
-   "icon": "",
+   "icon": "icons/l2564.webp",
    "src": [
     "ifanqiang"
    ],
@@ -51184,7 +51184,7 @@
    "desc": "老牌链接分享和讨论社区，提供互联网发现、问答和高质量评论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2604.webp",
    "src": [
     "ifanqiang"
    ],
@@ -51244,7 +51244,7 @@
    "desc": "指数投资社区论坛，提供长期投资、退休规划、资产配置和税务讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2607.webp",
    "src": [
     "ifanqiang"
    ],
@@ -51264,7 +51264,7 @@
    "desc": "航空和酒店常旅客社区，提供里程、信用卡、航司和酒店会员讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2608.webp",
    "src": [
     "ifanqiang"
    ],
@@ -51627,7 +51627,7 @@
    "desc": "树莓派官方论坛，提供硬件、Linux、编程、项目和教育应用讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2626.webp",
    "src": [
     "ifanqiang"
    ],
@@ -51707,7 +51707,7 @@
    "desc": "摄影社区论坛，提供拍摄技巧、器材、作品点评和摄影主题讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2630.webp",
    "src": [
     "ifanqiang"
    ],
@@ -52027,7 +52027,7 @@
    "desc": "Singapore Expats Forum 的公开社区入口，集中 新加坡、外籍社群、论坛 等话题讨论、问答和经验分享。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2646.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53248,7 +53248,7 @@
    "desc": "Physical Fitness 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2707.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53268,7 +53268,7 @@
    "desc": "Drupal Answers 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2708.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53448,7 +53448,7 @@
    "desc": "Gardening & Landscaping 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2717.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53528,7 +53528,7 @@
    "desc": "Linguistics 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2721.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53588,7 +53588,7 @@
    "desc": "Spanish Language 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2724.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53728,7 +53728,7 @@
    "desc": "Martial Arts 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2731.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53848,7 +53848,7 @@
    "desc": "Chess 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2737.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53888,7 +53888,7 @@
    "desc": "Russian Language 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2739.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53928,7 +53928,7 @@
    "desc": "Ask Patents 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2741.webp",
    "src": [
     "ifanqiang"
    ],
@@ -53948,7 +53948,7 @@
    "desc": "Genealogy & Family History 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2742.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54088,7 +54088,7 @@
    "desc": "Tridion 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2749.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54168,7 +54168,7 @@
    "desc": "Freelancing 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2753.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54248,7 +54248,7 @@
    "desc": "Pets 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2757.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54268,7 +54268,7 @@
    "desc": "Amateur Radio 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2758.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54368,7 +54368,7 @@
    "desc": "Beer, Wine & Spirits 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2763.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54428,7 +54428,7 @@
    "desc": "CS50 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2766.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54448,7 +54448,7 @@
    "desc": "Expatriates 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2767.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54508,7 +54508,7 @@
    "desc": "Joomla 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2770.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54548,7 +54548,7 @@
    "desc": "Craft CMS 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2772.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54568,7 +54568,7 @@
    "desc": "Community Building 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2773.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54608,7 +54608,7 @@
    "desc": "スタック・オーバーフロー 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2775.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54768,7 +54768,7 @@
    "desc": "Music Fans 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2783.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54788,7 +54788,7 @@
    "desc": "Woodworking 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2784.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54808,7 +54808,7 @@
    "desc": "CiviCRM 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2785.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54928,7 +54928,7 @@
    "desc": "elementary OS 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2791.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54948,7 +54948,7 @@
    "desc": "Portuguese Language 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2792.webp",
    "src": [
     "ifanqiang"
    ],
@@ -54988,7 +54988,7 @@
    "desc": "Hardware Recommendations 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2794.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55088,7 +55088,7 @@
    "desc": "Korean Language 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2799.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55148,7 +55148,7 @@
    "desc": "Internet of Things 是 Stack Exchange 网络中的公开问答社区，适合检索对应领域的讨论、问题解答和经验资料。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2802.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55489,7 +55489,7 @@
    "desc": "Iota 是 Stack Exchange 网络中的加密资产问答社区，集中 IOTA 协议、钱包、节点和开发问题讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2819.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55509,7 +55509,7 @@
    "desc": "Tezos 是 Stack Exchange 网络中的加密资产问答社区，集中 Tezos 协议、钱包、节点和智能合约开发讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2820.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55529,7 +55529,7 @@
    "desc": "Cardano 是 Stack Exchange 网络中的加密资产问答社区，集中 Cardano 协议、钱包、节点和开发问题讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2821.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55629,7 +55629,7 @@
    "desc": "Arts & Crafts 是 Stack Exchange 网络中的手工艺问答社区，集中材料、制作技巧和创作经验讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2826.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55649,7 +55649,7 @@
    "desc": "Esperanto Language 是 Stack Exchange 网络中的世界语问答社区，集中世界语学习、语法和使用经验讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2827.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55689,7 +55689,7 @@
    "desc": "Veganism & Vegetarianism 是 Stack Exchange 网络中的素食和纯素生活问答社区，集中饮食选择、营养和生活方式讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2829.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55729,7 +55729,7 @@
    "desc": "Constructed Languages 是 Stack Exchange 网络中的构造语言问答社区，集中语言设计、语法系统和创作经验讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2831.webp",
    "src": [
     "ifanqiang"
    ],
@@ -55769,7 +55769,7 @@
    "desc": "Bioacoustics 是 Stack Exchange 网络中的生物声学问答社区，集中声音采集、分析方法和生态研究讨论。",
    "cat": "社区资讯",
    "sub": "论坛社区",
-   "icon": "",
+   "icon": "icons/l2833.webp",
    "src": [
     "ifanqiang"
    ],
@@ -56609,7 +56609,7 @@
    "desc": "财经新闻和投资网站，提供市场评论、股票分析、退休和个人理财内容。",
    "cat": "学术科研",
    "sub": "财经与数据",
-   "icon": "",
+   "icon": "icons/l2875.webp",
    "src": [
     "ifanqiang"
    ],
@@ -56669,7 +56669,7 @@
    "desc": "ETF 资料和新闻平台，提供基金数据库、ETF 筛选、分析和市场评论。",
    "cat": "学术科研",
    "sub": "财经与数据",
-   "icon": "",
+   "icon": "icons/l2878.webp",
    "src": [
     "ifanqiang"
    ],
@@ -57069,7 +57069,7 @@
    "desc": "MarketScreener 的财经数据入口，提供 股票、市场、财经 相关的市场信息、图表或数据服务。",
    "cat": "学术科研",
    "sub": "财经与数据",
-   "icon": "",
+   "icon": "icons/l2898.webp",
    "src": [
     "ifanqiang"
    ],
@@ -57570,7 +57570,7 @@
    "desc": "互联网资产搜索引擎，提供暴露服务、设备指纹、端口和安全研究查询。",
    "cat": "安全与开源",
    "sub": "隐私安全",
-   "icon": "",
+   "icon": "icons/l2923.webp",
    "src": [
     "ifanqiang"
    ],
@@ -61150,7 +61150,7 @@
    "desc": "1337x 的纪录片分区，以种子形式列出各类纪录片资源，可按栏目浏览后用 BT 客户端下载，适合想找纪录片的人。",
    "cat": "学习资料",
    "sub": "综合学习",
-   "icon": "",
+   "icon": "icons/l3100.webp",
    "src": [
     "fmhy"
    ],
@@ -61370,7 +61370,7 @@
    "desc": "Physics Lectures",
    "cat": "学习资料",
    "sub": "综合学习",
-   "icon": "",
+   "icon": "icons/l3111.webp",
    "src": [
     "fmhy"
    ],
@@ -62671,7 +62671,7 @@
    "desc": "Official Toolset for 5E",
    "cat": "学习资料",
    "sub": "综合学习",
-   "icon": "",
+   "icon": "icons/l3177.webp",
    "src": [
     "fmhy"
    ],
@@ -62851,7 +62851,7 @@
    "desc": "英文西班牙语学习站，按语法、词汇、发音分单元给出讲解与练习，可循序自学，适合零基础上手的学习者。",
    "cat": "学习资料",
    "sub": "综合学习",
-   "icon": "",
+   "icon": "icons/l3186.webp",
    "src": [
     "fmhy"
    ],
@@ -66344,7 +66344,7 @@
    "desc": "在线头像生成器，用创作者提供的模板组合发型、服饰等部件拼出人物形象，可保存导出，适合做个性化头像。",
    "cat": "在线工具",
    "sub": "图片工具",
-   "icon": "",
+   "icon": "icons/l3359.webp",
    "src": [
     "fmhy"
    ],
@@ -66567,7 +66567,7 @@
    "desc": "Booru-Style Media Tagger / GitHub",
    "cat": "在线工具",
    "sub": "图片工具",
-   "icon": "",
+   "icon": "icons/l3370.webp",
    "src": [
     "fmhy"
    ],
@@ -66687,7 +66687,7 @@
    "desc": "西门子的 CAD 应用介绍页，含 Solid Edge 的下载与学习资源入口，可了解功能并获取资料，适合做机械设计的人。",
    "cat": "在线工具",
    "sub": "图片工具",
-   "icon": "",
+   "icon": "icons/l3376.webp",
    "src": [
     "fmhy"
    ],
@@ -67089,7 +67089,7 @@
    "desc": "Color Palette Generators",
    "cat": "在线工具",
    "sub": "图片工具",
-   "icon": "",
+   "icon": "icons/l3396.webp",
    "src": [
     "fmhy"
    ],
@@ -67149,7 +67149,7 @@
    "desc": "Document Managers",
    "cat": "在线工具",
    "sub": "实用工具",
-   "icon": "",
+   "icon": "icons/l3399.webp",
    "src": [
     "fmhy"
    ],
@@ -69745,7 +69745,7 @@
    "desc": "英文电子书项目，围绕已获授权的书籍提供获取与支持渠道，可按主题查找书目，适合想找合规电子书的读者。",
    "cat": "图书馆与文献",
    "sub": "阅读",
-   "icon": "",
+   "icon": "icons/l3530.webp",
    "src": [
     "fmhy"
    ],
@@ -70167,7 +70167,7 @@
    "desc": "May Require VPN / Telegram",
    "cat": "图书馆与文献",
    "sub": "阅读",
-   "icon": "",
+   "icon": "icons/l3551.webp",
    "src": [
     "fmhy"
    ],
@@ -70608,7 +70608,7 @@
    "desc": "FMHY 推荐的 Programming Books 站点",
    "cat": "图书馆与文献",
    "sub": "阅读",
-   "icon": "",
+   "icon": "icons/l3573.webp",
    "src": [
     "fmhy"
    ],
@@ -70688,7 +70688,7 @@
    "desc": "Repair Articles",
    "cat": "图书馆与文献",
    "sub": "阅读",
-   "icon": "",
+   "icon": "icons/l3577.webp",
    "src": [
     "fmhy"
    ],
@@ -70728,7 +70728,7 @@
    "desc": "英文文章与文献资料库，汇集期刊论文、新闻和经典著作文本，可按关键词检索全文，适合查资料并引用。",
    "cat": "图书馆与文献",
    "sub": "阅读",
-   "icon": "",
+   "icon": "icons/l3579.webp",
    "src": [
     "fmhy"
    ],
@@ -72396,7 +72396,7 @@
    "desc": "Free & Paid / 10GB Monthly / No Torrenting with Free Plan / Subreddit / GitHub",
    "cat": "安全与开源",
    "sub": "隐私实务",
-   "icon": "",
+   "icon": "icons/l3662.webp",
    "src": [
     "fmhy"
    ],
@@ -72456,7 +72456,7 @@
    "desc": "Paid / No-Log / No Port Forwarding / Subreddit / GitHub",
    "cat": "安全与开源",
    "sub": "隐私实务",
-   "icon": "",
+   "icon": "icons/l3665.webp",
    "src": [
     "fmhy"
    ],
@@ -73224,7 +73224,7 @@
    "desc": "网址缩短服务，可把长链接换成简短的 t.ly 地址，也支持自定义后半段生成短码，适合分享时保持整洁。",
    "cat": "在线工具",
    "sub": "实用工具",
-   "icon": "",
+   "icon": "icons/l3704.webp",
    "src": [
     "fmhy"
    ],
@@ -75174,7 +75174,7 @@
    "desc": "3D Creation Tools",
    "cat": "影视",
    "sub": "视频与音频",
-   "icon": "",
+   "icon": "icons/l3804.webp",
    "src": [
     "fmhy"
    ],
@@ -75335,7 +75335,7 @@
    "desc": "提供资源下载／原来的低端影视／twitter: @ddys_mov",
    "cat": "影视",
    "sub": "综合影视",
-   "icon": "",
+   "icon": "icons/l3813.webp",
    "src": [
     "axutongxue"
    ],
@@ -76835,7 +76835,7 @@
    "desc": "zlibrary 官方站点，提供线上书库检索，可在线阅读与获取电子书。",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3914.webp",
    "src": [
     "axutongxue"
    ],
@@ -76995,7 +76995,7 @@
    "desc": "站长邮箱：livus@qq.com",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3923.webp",
    "src": [
     "axutongxue"
    ],
@@ -77175,7 +77175,7 @@
    "desc": "官方邮箱：soushuba@gmail.com",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3932.webp",
    "src": [
     "axutongxue"
    ],
@@ -77275,7 +77275,7 @@
    "desc": "中港台日韩欧美PDF电子杂志／独家精译中文版／中文杂志精华矢量化",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3937.webp",
    "src": [
     "axutongxue"
    ],
@@ -77635,7 +77635,7 @@
    "desc": "Forgotten Books，旧版与绝版西文图书库，提供在线阅读与格式下载。",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3958.webp",
    "src": [
     "axutongxue"
    ],
@@ -77855,7 +77855,7 @@
    "desc": "Kobo台灣，繁体中文电子书商城，可在线试读后购买电子书。",
    "cat": "图书馆与文献",
    "sub": "电子书",
-   "icon": "",
+   "icon": "icons/l3969.webp",
    "src": [
     "axutongxue"
    ],
@@ -79315,7 +79315,7 @@
    "desc": "国外热门 BT 站的在线代理，可在页面里搜索资源并拿到磁力链接，适合打不开原站时借道访问。",
    "cat": "资源搜索",
    "sub": "国外BT磁力搜索",
-   "icon": "",
+   "icon": "icons/l4080.webp",
    "src": [
     "axutongxue"
    ],
@@ -79375,7 +79375,7 @@
    "desc": "The Pirate Bay，综合 BT 种子索引站，可按分类浏览影视与软件资源。",
    "cat": "资源搜索",
    "sub": "国外BT磁力搜索",
-   "icon": "",
+   "icon": "icons/l4083.webp",
    "src": [
     "axutongxue"
    ],
@@ -79455,7 +79455,7 @@
    "desc": "聚合搜索，几乎包含了国外所有热门的BT站",
    "cat": "资源搜索",
    "sub": "国外BT磁力搜索",
-   "icon": "",
+   "icon": "icons/l4088.webp",
    "src": [
     "axutongxue"
    ],
@@ -79715,7 +79715,7 @@
    "desc": "btcache.me，磁力链接缓存与转存服务，可在线播放和下载缓存内容。",
    "cat": "资源搜索",
    "sub": "磁力转种子",
-   "icon": "",
+   "icon": "icons/l4101.webp",
    "src": [
     "axutongxue"
    ],
@@ -79915,7 +79915,7 @@
    "desc": "懒得勤快，工具类软件与脚本分享页，提供下载链接与使用心得。",
    "cat": "资源搜索",
    "sub": "国内软件下载站",
-   "icon": "",
+   "icon": "icons/l4111.webp",
    "src": [
     "axutongxue"
    ],
@@ -80095,7 +80095,7 @@
    "desc": "国外收费网盘＋部分提供国内网盘／有VIP会员制",
    "cat": "资源搜索",
    "sub": "国外软件下载站",
-   "icon": "",
+   "icon": "icons/l4120.webp",
    "src": [
     "axutongxue"
    ],
@@ -81475,7 +81475,7 @@
    "desc": "Softonic，软件下载门户，可按分类检索应用并提供历史版本。",
    "cat": "资源搜索",
    "sub": "谷歌版APP下载",
-   "icon": "",
+   "icon": "icons/l4216.webp",
    "src": [
     "axutongxue"
    ],
@@ -81915,7 +81915,7 @@
    "desc": "VeImageX体验版，火山引擎的图片处理体验页，可在线压缩与裁剪图片。",
    "cat": "在线工具",
    "sub": "在线图片处理",
-   "icon": "",
+   "icon": "icons/l4246.webp",
    "src": [
     "axutongxue"
    ],
@@ -83435,7 +83435,7 @@
    "desc": "Ascii2d，面向插画与截图的以图搜图，可找相似图片出处。",
    "cat": "在线工具",
    "sub": "以图搜图",
-   "icon": "",
+   "icon": "icons/l4332.webp",
    "src": [
     "axutongxue"
    ],
@@ -85195,7 +85195,7 @@
    "desc": "Midjourney 学习导航，整理从入门到进阶的教程与资源链接。",
    "cat": "AI 工具",
    "sub": "AI 图片",
-   "icon": "",
+   "icon": "icons/l4459.webp",
    "src": [
     "axutongxue"
    ],
@@ -85755,7 +85755,7 @@
    "desc": "抖音 AI 分身，在抖音内创建个人 AI 形象并生成视频。",
    "cat": "AI 工具",
    "sub": "AI 视频",
-   "icon": "",
+   "icon": "icons/l4515.webp",
    "src": [
     "axutongxue"
    ],
@@ -86915,7 +86915,7 @@
    "desc": "Learning Prompt，提示词教程站，系统讲解提示词的写法、结构与常见技巧。",
    "cat": "AI 工具",
    "sub": "AI 提示词",
-   "icon": "",
+   "icon": "icons/l4592.webp",
    "src": [
     "axutongxue"
    ],
@@ -87155,7 +87155,7 @@
    "desc": "Opera 浏览器，电脑与手机端都支持把网页安装为 PWA 应用。",
    "cat": "软件应用",
    "sub": "浏览器相关",
-   "icon": "",
+   "icon": "icons/l4630.webp",
    "src": [
     "axutongxue"
    ],
@@ -87455,7 +87455,7 @@
    "desc": "Greasyfork 中文站，按分类浏览脚本并直接安装到浏览器。",
    "cat": "软件应用",
    "sub": "浏览器相关",
-   "icon": "",
+   "icon": "icons/l4663.webp",
    "src": [
     "axutongxue"
    ],
@@ -87595,7 +87595,7 @@
    "desc": "知乎功能增强脚本，为知乎页面加上屏蔽、排序等实用功能。",
    "cat": "软件应用",
    "sub": "浏览器相关",
-   "icon": "",
+   "icon": "icons/l4677.webp",
    "src": [
     "axutongxue"
    ],
@@ -90235,7 +90235,7 @@
    "desc": "91小键人打字练习平台，提供多款打字游戏与五笔课程。",
    "cat": "软件应用",
    "sub": "打字练习",
-   "icon": "",
+   "icon": "icons/l5139.webp",
    "src": [
     "axutongxue"
    ],
@@ -90855,7 +90855,7 @@
    "desc": "Fake Location，安卓虚拟定位软件，可指定坐标、速度与移动路线。",
    "cat": "软件应用",
    "sub": "虚拟定位／刷步",
-   "icon": "",
+   "icon": "icons/l5326.webp",
    "src": [
     "axutongxue"
    ],
@@ -91715,7 +91715,7 @@
    "desc": "IPA Ninja，面向iOS设备的IPA应用资源下载、安装引导与教程站点。",
    "cat": "软件应用",
    "sub": "IPA资源／iOS自签",
-   "icon": "",
+   "icon": "icons/l5384.webp",
    "src": [
     "axutongxue"
    ],
@@ -92135,7 +92135,7 @@
    "desc": "爱吾游戏宝盒，聚合安卓游戏下载与修改版资源。",
    "cat": "游戏",
    "sub": "安卓游戏",
-   "icon": "",
+   "icon": "icons/l5446.webp",
    "src": [
     "axutongxue"
    ],
@@ -92515,7 +92515,7 @@
    "desc": "咪咕快游，云游戏平台，手机端免下载玩网游。",
    "cat": "游戏",
    "sub": "在线云游戏",
-   "icon": "",
+   "icon": "icons/l5466.webp",
    "src": [
     "axutongxue"
    ],
@@ -92575,7 +92575,7 @@
    "desc": "Nodeseek社区拼车板块，节点与会员账号的合租信息。",
    "cat": "其他",
    "sub": "会员拼车合租",
-   "icon": "",
+   "icon": "icons/l5470.webp",
    "src": [
     "axutongxue"
    ],
@@ -92995,7 +92995,7 @@
    "desc": "PS家园的PS插件栏目，可用站内自有链接下载Photoshop扩展插件。",
    "cat": "其他",
    "sub": "设计／影视后期",
-   "icon": "",
+   "icon": "icons/l5493.webp",
    "src": [
     "axutongxue"
    ],
@@ -94115,7 +94115,7 @@
    "desc": "汇集独立创作者上传的高清视频素材站，可在线预览后下载取用。",
    "cat": "其他",
    "sub": "设计／影视后期",
-   "icon": "",
+   "icon": "icons/l5551.webp",
    "src": [
     "axutongxue"
    ],
@@ -95975,7 +95975,7 @@
    "desc": "电竞赛事数据与战队排名站，可查赛事结果、选手与战队榜单。",
    "cat": "其他",
    "sub": "榜单",
-   "icon": "",
+   "icon": "icons/l5667.webp",
    "src": [
     "axutongxue"
    ],
@@ -96835,7 +96835,7 @@
    "desc": "学习强国中亲子课堂栏目的入口，提供幼儿与少儿教育类视频课程。",
    "cat": "学习资料",
    "sub": "幼儿少儿教育",
-   "icon": "",
+   "icon": "icons/l5921.webp",
    "src": [
     "axutongxue"
    ],
@@ -97675,7 +97675,7 @@
    "desc": "法语写作辅助工具，提供拼写语法校验与例句翻译参考。",
    "cat": "学习资料",
    "sub": "写作校对",
-   "icon": "",
+   "icon": "icons/l5968.webp",
    "src": [
     "axutongxue"
    ],
@@ -97755,7 +97755,7 @@
    "desc": "网课测试答案查询站，按课程与章节检索测验题目及答案。",
    "cat": "学习资料",
    "sub": "免费搜题",
-   "icon": "",
+   "icon": "icons/l5972.webp",
    "src": [
     "axutongxue"
    ],
@@ -98475,7 +98475,7 @@
    "desc": "整理学习强国中的 Python 相关课程，可查看课程截图并找到入口。",
    "cat": "学习资料",
    "sub": "学编程",
-   "icon": "",
+   "icon": "icons/l6021.webp",
    "src": [
     "axutongxue"
    ],
@@ -98555,7 +98555,7 @@
    "desc": "慕课网的免费课程页面，可按方向挑选前端、后端与移动开发视频课。",
    "cat": "学习资料",
    "sub": "学编程",
-   "icon": "",
+   "icon": "icons/l6025.webp",
    "src": [
     "axutongxue"
    ],
@@ -98886,7 +98886,7 @@
    "desc": "国学文献与学术文章网站，收录经史子集、国学资讯与学者文集。",
    "cat": "古籍文史",
    "sub": "古籍",
-   "icon": "",
+   "icon": "icons/l6044.webp",
    "src": [
     "manual"
    ],

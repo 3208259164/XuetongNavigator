@@ -26,8 +26,19 @@ COMMON = ['免费', '中文', '开源', 'AI', '英文', '需登录', '需付费'
 def build():
     links = json.load(open(os.path.join(ROOT, 'data', 'links.json'), encoding='utf-8'))
     items = links.get('links') or []
+    # 与 rebuild_static.sort_key / app.js byRank 同一套排序：dead 沉底 → 有效权重降序（稳定排序）
+    try:
+        hard = json.load(open(os.path.join(ROOT, 'data', 'health-score.json'), encoding='utf-8')).get('hard') or {}
+    except Exception:
+        hard = {}
+
+    def _sk(it):
+        n = hard.get(it.get('id'), 0)
+        return (1 if it.get('status') == 'dead' else 0,
+                -(it.get('weight', 0) + (4 if n == 0 else (0 if n == 1 else -10))))
+
     preview = {}
-    for it in items:
+    for it in sorted(items, key=_sk):
         arr = preview.setdefault(it.get('cat', ''), [])
         if len(arr) < PER:
             arr.append(it)

@@ -49,9 +49,26 @@ def load():
     return links['links'], sorted(cats, key=lambda c: -c.get('weight', 0))
 
 
+_HARD = None
+
+
+def health_adj(it):
+    """近 7 天「硬故障」天数（env/server_error/other/dead，blocked 不计）决定排序加权：
+    0 天 → +4，1 天 → 0，≥2 天 → −10。与 assets/app.js 的 healthAdj() 保持一致。"""
+    global _HARD
+    if _HARD is None:
+        try:
+            _HARD = json.load(open(os.path.join(ROOT, 'data', 'health-score.json'),
+                                   encoding='utf-8')).get('hard') or {}
+        except Exception:
+            _HARD = {}
+    n = _HARD.get(it.get('id'), 0)
+    return 4 if n == 0 else (0 if n == 1 else -10)
+
+
 def sort_key(x):
-    """列表排序键：正常条目在前按 weight 倒序，巡检确认失效（status=dead）的沉底。"""
-    return (1 if x.get('status') == 'dead' else 0, -x.get('weight', 0))
+    """列表排序键：dead 沉底 → 有效权重（weight + 巡检加权）降序；同分保持 links.json 原顺序。"""
+    return (1 if x.get('status') == 'dead' else 0, -(x.get('weight', 0) + health_adj(x)))
 
 
 def cat_slug(name):
