@@ -26,6 +26,7 @@ CF = """<!-- Cloudflare Web Analytics --><script type='module' src='https://stat
 PROXY_NOTE = '该站需要代理才能访问，国内直连可能打不开。'
 LOGIN_NOTE = '需要注册或登录后才能使用。'
 PAID_NOTE = '部分功能需要付费。'
+IMG_NOTE = '该条目地址直接指向一张图片（原帖以截图形式呈现），点开只会打开图片文件，不是网站。'
 
 
 def esc(s):
@@ -274,6 +275,8 @@ def main():
             notes.append(LOGIN_NOTE)
         if '需付费' in tags:
             notes.append(PAID_NOTE)
+        if (x.get('flag') or '') == 'img':
+            notes.append(IMG_NOTE)
         long_ps = LONG.get(x['id']) or []
         long_html = ''
         if long_ps:

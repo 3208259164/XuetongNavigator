@@ -85,7 +85,13 @@ def build_index(text, v):
     return t
 
 
-TARGETS = [('README.md', build_readme), ('about.html', build_about), ('index.html', build_index)]
+def build_opensearch(text, v):
+    """opensearch.xml 里的收录条数。"""
+    return re.sub(r'站内共收录 \d+ 条', '站内共收录 %d 条' % v['n'], text, count=1)
+
+
+TARGETS = [('README.md', build_readme), ('about.html', build_about), ('index.html', build_index),
+           ('opensearch.xml', build_opensearch)]
 
 
 def main():

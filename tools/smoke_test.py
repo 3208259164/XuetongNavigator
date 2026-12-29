@@ -50,6 +50,11 @@ def main():
         # 首屏只取 data/home.json（每类前 8 条预览）；全量 links.json 留到搜索/分类时按需加载
         check('首屏不加载 links.json', not any('links.json' in u for u in reqs), str(reqs)[:200])
         check('首屏使用 home.json', any('home.json' in u for u in reqs))
+        # 卡片标题必须走省略号而不是溢出（.nm 是行内 span 时 text-overflow 不生效，会撑破卡片边框）
+        ov = page.evaluate("""(function(){var n=0;document.querySelectorAll('.card .nm').forEach(function(e){var m=e.closest('.meta');if(!m)return;if(e.getBoundingClientRect().right>m.getBoundingClientRect().right+1)n++;});return n;})()""")
+        check('卡片标题不溢出（省略号生效）', ov == 0, '溢出 %d 张' % ov)
+        labs = page.evaluate("""(function(){var s={},n=0;document.querySelectorAll('.card .star').forEach(function(e){var a=e.getAttribute('aria-label')||'';if(a && a!=='收藏')s[a]=1;n++;});return [Object.keys(s).length,n];})()""")
+        check('收藏按钮 aria-label 带站点名', labs[1] > 20 and labs[0] == labs[1], '带名 %d / 共 %d' % (labs[0], labs[1]))
 
         # 2. 搜索
         page.fill('#q', '密码')

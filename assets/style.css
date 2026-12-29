@@ -8,7 +8,7 @@
   --panel-2:#f0f2f5;
   --text:#1a1d23;
   --sub:#6b7280;
-  --faint:#9aa1ac;
+  --faint:#6b7280;
   --line:#e8eaee;
   --brand:#2f6bff;
   --brand-soft:#edf2ff;
@@ -26,7 +26,7 @@ html[data-theme="dark"]{
   --panel-2:#1f2530;
   --text:#f2f5f7;
   --sub:#8a94a6;
-  --faint:#6b7482;
+  --faint:#98a2b3;
   --line:#232a34;
   --brand:#4d86ff;
   --brand-soft:#1a2434;
@@ -179,8 +179,8 @@ html[data-theme="dark"] .chip.on{color:#0e1116}
 }
 .ico-box img{width:100%;height:100%;object-fit:cover;display:block}
 .meta{min-width:0;flex:1}
-.meta .nm{font-size:13.5px;font-weight:550;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.meta .ds{font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
+.meta .nm{display:block;font-size:13.5px;font-weight:550;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta .ds{display:block;font-size:12px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .meta .ds.none{color:var(--faint)}
 .meta .ds.hit{font-size:11.5px;color:var(--sub);margin-top:3px;white-space:normal;
  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
@@ -471,3 +471,7 @@ html[data-theme="dark"] .pill.warn{background:#3a2a12;color:#e0a23c}
 .fav-form{display:flex;flex-direction:column;gap:8px}
 .fav-form input{padding:9px 10px;border:1px solid var(--line);border-radius:9px;background:var(--panel-2);color:var(--text);font-size:14px}
 .fav-chk{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:13px;color:var(--text);cursor:pointer}
+
+/* ---------- 键盘焦点：全局可见焦点环（:focus-visible 不打扰鼠标点击） ---------- */
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-wrap :focus-visible{outline:none}

@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>学通资源导航 · 安全与开源</title>
+<link>https://3208259164.github.io/XuetongNavigator/</link>
+<atom:link href="https://3208259164.github.io/XuetongNavigator/feed/anquanyukaiyuan.xml" rel="self" type="application/rss+xml"/>
+<description>学通资源导航「安全与开源」分类收录的网站与工具，本 feed 是最近收录的 60 条（按收录编号倒序）；该分类共收录 250 条。</description>
+<language>zh-CN</language>
+<lastBuildDate>Fri, 25 Dec 2026 08:00:00 +0800</lastBuildDate>
+<item>
+<title>zapret</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3677.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3677.html</guid>
+<description>Network Packet Alter Tools（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>DNSveil</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3676.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3676.html</guid>
+<description>DNSCrypt, DoH &amp; DoT Client / Windows / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>ByeDPIAndroid</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3675.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3675.html</guid>
+<description>Network Packet Alter Tool / Android（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>⁠Net4people</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3674.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3674.html</guid>
+<description>Worldwide Censorship Circumvention Discussion（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>⁠Project Atlas</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3673.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3673.html</guid>
+<description>Censorship Bypass Guide（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>v2rayNG</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3672.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3672.html</guid>
+<description>Proxy Client / Android（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>v2rayN</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3671.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3671.html</guid>
+<description>Proxy Client / Windows, macOS, Linux（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Project X</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3670.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3670.html</guid>
+<description>Xray Proxy Core / Telegram, 2（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>3X-UI</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3669.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3669.html</guid>
+<description>Proxy Panel / Telegram / GitHub / Guide（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>VPN Binding Guide</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3668.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3668.html</guid>
+<description>Bind VPN to Torrent Client to Avoid ISP Letters（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Tailscale</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3667.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3667.html</guid>
+<description>基于 WireGuard 的组网工具，可把多台设备连成虚拟内网并分配访问权限，适合远程访问家中或办公设备。（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>WireGuard</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3666.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3666.html</guid>
+<description>VPN Tunnel / Guide / Web UI / Source Code（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>IVPN</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3665.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3665.html</guid>
+<description>Paid / No-Log / No Port Forwarding / Subreddit / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Mullvad VPN</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3664.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3664.html</guid>
+<description>Paid / No-Log / No Port Forwarding / .onion / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>AirVPN</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3663.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3663.html</guid>
+<description>Paid / .onion / GitHub / GitLab（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Windscribe</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3662.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3662.html</guid>
+<description>Free &amp; Paid / 10GB Monthly / No Torrenting with Free Plan / Subreddit / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Proton VPN</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3661.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3661.html</guid>
+<description>Free &amp; Paid / Unlimited / No Torrenting with Free Plan / Mobile (search) / Wireguard / Subreddit / Telegram / Discord / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>4get</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3660.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3660.html</guid>
+<description>Metasearch / Instances / Source Code（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>CreepJS</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3659.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3659.html</guid>
+<description>Tracking / Fingerprinting Tests（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Have I Been Pwned Passwords</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3658.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3658.html</guid>
+<description>Password Breach Check（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>JustDeleteMe</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3657.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3657.html</guid>
+<description>Find / Terminate Old Accounts（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Consumer Rights Wiki</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3656.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3656.html</guid>
+<description>Documents Practices That Impact Consumer Rights / Extension / Discord（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Awesome Privacy</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3655.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3655.html</guid>
+<description>Privacy Apps / Services（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>No Trace</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3654.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3654.html</guid>
+<description>Educational Guide / .onion（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>The New Oil</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3653.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3653.html</guid>
+<description>Educational Guide / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>The OPSEC Bible</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3652.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3652.html</guid>
+<description>Online Anonymity Guide（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>The Hitchhiker’s Guide</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3651.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3651.html</guid>
+<description>Online Anonymity Guide / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Triage</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3650.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3650.html</guid>
+<description>在线文件沙箱分析服务，可提交可疑文件并查看自动分析出的行为与结果，适合判断样本风险的安全从业者。（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>FMHY SafeGuard</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3649.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3649.html</guid>
+<description>Detects if Current Site is Trusted / Untrusted / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>AdwCleaner</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3648.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3648.html</guid>
+<description>Anti-Adware / X（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Is It Safe to Download?</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3647.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3647.html</guid>
+<description>Guide to Verifying Links &amp; Files Safely（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Cloudflare 1.1.1.1</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3646.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3646.html</guid>
+<description>FMHY 推荐的 DNS Providers 站点（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>AdGuard Home</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3645.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3645.html</guid>
+<description>Self-Hosted DNS Adblocking / X / Subreddit / Telegram / GitHub / Windows, macOS, Linux（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>DNS Resolver</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3644.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3644.html</guid>
+<description>DNS Resolver / Tray App / Android Server (root) / Windows, Android（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>OISD</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3643.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3643.html</guid>
+<description>Multi-Source Domain Blocklist / GitHub（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>HaGeZi Blocklists</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3642.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3642.html</guid>
+<description>Multi-Source Domain Blocklist / Use Full Edition for DNS Servers / Mini Edition for Browser Adblockers / Note（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>LegitimateURLShortener</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3641.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3641.html</guid>
+<description>Query Parameter Cleaning Rules / Use with AdGuard URL Tracking Protection（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>Bookmarklet</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3640.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3640.html</guid>
+<description>Bookmarklet / Script / Ports / Database / Chromecast（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>uAssets</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3639.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3639.html</guid>
+<description>uAssets / Hosts / AdGuard / EasyList（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>awesome-privacy</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l3034.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3034.html</guid>
+<description>隐私工具与服务清单，按用途分类整理开源替代品（安全与开源 · 隐私实务）</description>
+</item>
+<item>
+<title>GreyNoise</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2946.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2946.html</guid>
+<description>GreyNoise 的隐私安全入口，提供 威胁情报、扫描、安全 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>SecurityTrails</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2945.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2945.html</guid>
+<description>SecurityTrails 的隐私安全入口，提供 DNS、安全、情报 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Censys</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2944.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2944.html</guid>
+<description>Censys 的隐私安全入口，提供 互联网扫描、安全、搜索 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Dashlane</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2943.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2943.html</guid>
+<description>Dashlane 的隐私安全入口，提供 密码管理、安全、应用 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Enpass</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2942.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2942.html</guid>
+<description>Enpass 的隐私安全入口，提供 密码管理、安全、应用 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Authy</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2941.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2941.html</guid>
+<description>Authy 的隐私安全入口，提供 双因素认证、安全、应用 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Sync.com</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2940.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2940.html</guid>
+<description>Sync.com 的隐私安全入口，提供 云盘、加密、隐私 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Fastmail</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2939.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2939.html</guid>
+<description>Fastmail 的隐私安全入口，提供 邮箱、隐私、付费 相关的工具、资料或安全服务。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>OpenSSF</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2938.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2938.html</guid>
+<description>开源软件安全基金会，提供供应链安全、最佳实践、项目和安全工具资料。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>osquery</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2937.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2937.html</guid>
+<description>开源终端可观测工具，提供用 SQL 查询操作系统状态、资产和安全事件资料。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Wire</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2936.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2936.html</guid>
+<description>端到端加密通讯和协作平台，提供团队消息、语音视频、文件和企业安全功能。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Cover Your Tracks</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2935.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2935.html</guid>
+<description>EFF 的浏览器隐私检测工具，测试追踪保护、浏览器指纹和广告跟踪暴露情况。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>OpenPGP</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2934.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2934.html</guid>
+<description>OpenPGP 标准和生态入口，提供邮件加密、软件列表、规范和学习资料。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Dark Reading</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2933.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2933.html</guid>
+<description>企业安全新闻媒体，提供威胁情报、漏洞、云安全、应用安全和行业分析。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>The Hacker News</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2932.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2932.html</guid>
+<description>网络安全新闻网站，提供漏洞、攻击事件、恶意软件、云安全和行业动态。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Schneier on Security</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2931.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2931.html</guid>
+<description>安全专家博客，提供密码学、政策、隐私、安全工程和社会风险评论。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Krebs on Security</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2930.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2930.html</guid>
+<description>安全新闻博客，提供网络犯罪、数据泄露、欺诈、勒索软件和调查报道。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Reporters Without Borders</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2929.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2929.html</guid>
+<description>记者无国界官网，提供新闻自由指数、记者安全、审查和国家报告资料。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Access Now</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2928.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2928.html</guid>
+<description>数字权利组织，提供网络自由、隐私、审查、政策倡议和安全热线资料。（安全与开源 · 隐私安全）</description>
+</item>
+<item>
+<title>Privacy International</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l2927.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l2927.html</guid>
+<description>数字隐私倡议组织，提供监控、数据权利、政策研究和行动资源。（安全与开源 · 隐私安全）</description>
+</item>
+</channel>
+</rss>

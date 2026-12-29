@@ -49,26 +49,15 @@ def load():
     return links['links'], sorted(cats, key=lambda c: -c.get('weight', 0))
 
 
-_HARD = None
-
-
-def health_adj(it):
-    """近 7 天「硬故障」天数（env/server_error/other/dead，blocked 不计）决定排序加权：
-    0 天 → +4，1 天 → 0，≥2 天 → −10。与 assets/app.js 的 healthAdj() 保持一致。"""
-    global _HARD
-    if _HARD is None:
-        try:
-            _HARD = json.load(open(os.path.join(ROOT, 'data', 'health-score.json'),
-                                   encoding='utf-8')).get('hard') or {}
-        except Exception:
-            _HARD = {}
-    n = _HARD.get(it.get('id'), 0)
-    return 4 if n == 0 else (0 if n == 1 else -10)
-
-
 def sort_key(x):
-    """列表排序键：dead 沉底 → 有效权重（weight + 巡检加权）降序；同分保持 links.json 原顺序。"""
-    return (1 if x.get('status') == 'dead' else 0, -(x.get('weight', 0) + health_adj(x)))
+    """列表排序键：dead 沉底 → 权重降序；同分保持 links.json 原顺序。
+
+    这里刻意**不掺**「巡检稳度分」（data/health-score.json）：那个文件每天随 7 天窗口变化，
+    一旦参与静态页排序，每天都会有十几个 c/*.html 被判「与数据不一致」，CI 的 --check 报错、
+    当天巡检结果就提交不了（2026-12-29 实际踩到）。稳度加权只在运行时生效（assets/app.js 的 effW/byRank，
+    它拿到 health-score.json 后会重排一次）；静态页与 SEO 用纯权重顺序，副标题也写的「按权重排序」。
+    """
+    return (1 if x.get('status') == 'dead' else 0, -x.get('weight', 0))
 
 
 def cat_slug(name):
@@ -88,7 +77,9 @@ def card(it, prefix=''):
             hue = (hue * 31 + ord(ch)) % 360
         ico = '<span style="color:hsl(%d,62%%,52%%)">%s</span>' % (hue, esc(initial))
     dead = it.get('status') == 'dead'
-    nm = esc(it['name']) + ('<span class="tag-dead">已失效</span>' if dead else '')
+    badge = '<span class="tag-dead">已失效</span>' if dead else (
+        '<span class="tag-warn">图片直链</span>' if it.get('flag') == 'img' else '')
+    nm = esc(it['name']) + badge
     return ('<a class="card%s" href="%ss/%s.html" data-id="%s"><span class="ico-box">%s</span>'
             '<span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'
             % (' is-dead' if dead else '', prefix, it['id'], it['id'], ico, nm, esc(it['desc'])))
@@ -116,6 +107,7 @@ def build_cat_page(c, links, cats):
 <title>{name} - {n} 个站点 | 学通资源导航</title>
 <meta name="description" content="{descr}">
 <link rel="canonical" href="{site}/c/{slug}.html">
+<link rel="alternate" type="application/rss+xml" title="学通资源导航 · {name}" href="../feed/{slug}.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{name} - {n} 个站点 | 学通资源导航">
 <meta property="og:description" content="{descr}">
@@ -453,23 +445,25 @@ def main():
                 open(hp, 'w', encoding='utf-8').write(want_h)
                 print('已重建 data/home.json（%d 字节）' % len(want_h.encode('utf-8')))
 
-    # RSS：feed.xml（tools/gen_feed.py 生成，最新收录 60 条）
+    # RSS：feed.xml 与 feed/<分类>.xml（tools/gen_feed.py 生成，各取最新收录 60 条）
     try:
         sys.path.insert(0, os.path.join(ROOT, 'tools'))
         import gen_feed
-        want_f = gen_feed.build(links, json.load(open(os.path.join(ROOT, 'data', 'links.json'),
-                                                     encoding='utf-8')).get('updated', ''))
+        feeds = gen_feed.all_feeds(links, json.load(open(os.path.join(ROOT, 'data', 'links.json'),
+                                                         encoding='utf-8')).get('updated', ''))
     except Exception as e:
-        want_f = None
-        problems.append('生成 feed.xml 失败：%s' % e)
-    if want_f is not None:
-        fp = os.path.join(ROOT, 'feed.xml')
-        cur_f = open(fp, encoding='utf-8').read() if os.path.exists(fp) else ''
-        if cur_f != want_f:
-            problems.append('feed.xml 与 links.json 不一致')
-            if not check:
-                open(fp, 'w', encoding='utf-8', newline='').write(want_f)
-                print('已重建 feed.xml（%d 字节）' % len(want_f.encode('utf-8')))
+        feeds = None
+        problems.append('生成 RSS 失败：%s' % e)
+    if feeds is not None:
+        for rel, want_f in feeds.items():
+            fp = os.path.join(ROOT, rel)
+            cur_f = open(fp, encoding='utf-8').read() if os.path.exists(fp) else ''
+            if cur_f != want_f:
+                problems.append('%s 与 links.json 不一致' % rel)
+                if not check:
+                    os.makedirs(os.path.dirname(fp), exist_ok=True)
+                    open(fp, 'w', encoding='utf-8', newline='').write(want_f)
+                    print('已重建 %s（%d 字节）' % (rel, len(want_f.encode('utf-8'))))
 
     # README / about / 首页侧栏 的统计数字与日期（tools/gen_counts.py 注入）
     try:

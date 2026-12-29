@@ -1,139 +1,159 @@
 {
-  "updated": "2026-12-28",
-  "site": "https://3208259164.github.io/XuetongNavigator/",
-  "note": "学通资源导航对外提供的配置与数据订阅索引：App / 第三方可从这里拿最新地址，不用随包发版。路径相对仓库根，url 为线上地址。",
-  "items": [
-    {
-      "id": "video-sources",
-      "name": "影视聚合源清单",
-      "type": "config",
-      "path": "tools/video-sources.json",
-      "format": "json",
-      "version": 3,
-      "updated": "2026-12-28",
-      "desc": "MacCMS 采集接口清单（26 个：6 启用 / 20 备用），字段 name / api / on。",
-      "url": "https://3208259164.github.io/XuetongNavigator/tools/video-sources.json"
-    },
-    {
-      "id": "hot-platforms",
-      "name": "热榜平台解析配置",
-      "type": "config",
-      "path": "tools/hot-platforms.json",
-      "format": "json",
-      "version": 1,
-      "updated": "2026-12-26",
-      "desc": "微博 / 知乎 / B站 / 百度 / 头条 / 抖音 / 贴吧 的接口与字段映射（7 个平台）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/tools/hot-platforms.json"
-    },
-    {
-      "id": "announcements",
-      "name": "公告（含每日巡检结果）",
-      "type": "feed",
-      "path": "data/announcements.json",
-      "format": "json {success,data:{list:[...]}}",
-      "updated": "check-2026-12-28",
-      "desc": "公告信封格式，只保留最新一条巡检公告；App 直接拉取即可显示。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/announcements.json"
-    },
-    {
-      "id": "feed",
-      "name": "RSS · 最新收录",
-      "type": "feed",
-      "path": "feed.xml",
-      "format": "RSS 2.0",
-      "updated": "2026-12-25",
-      "desc": "最近收录的 60 条（按收录编号倒序），可用阅读器订阅。",
-      "url": "https://3208259164.github.io/XuetongNavigator/feed.xml"
-    },
-    {
-      "id": "links",
-      "name": "全量目录",
-      "type": "dataset",
-      "path": "data/links.json",
-      "format": "json",
-      "updated": "2026-12-25",
-      "desc": "全部 4847 条收录（id / name / url / desc / cat / sub / tags / icon / status ...）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/links.json"
-    },
-    {
-      "id": "home",
-      "name": "首页预览",
-      "type": "dataset",
-      "path": "data/home.json",
-      "format": "json",
-      "updated": "2026-12-25",
-      "desc": "每类前 8 条 + 标签计数（首屏用，约 60KB）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/home.json"
-    },
-    {
-      "id": "cats",
-      "name": "分类与子类",
-      "type": "dataset",
-      "path": "data/cats.json",
-      "format": "json",
-      "updated": "2026-12-25",
-      "desc": "23 个一级分类及其子类、计数。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/cats.json"
-    },
-    {
-      "id": "topics",
-      "name": "专栏文章索引",
-      "type": "dataset",
-      "path": "data/topics.json",
-      "format": "json",
-      "updated": "2026-12-23",
-      "desc": "189 篇专栏/教程索引（标题 / 一句简介 / 链接 / 分组），搜索用。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/topics.json"
-    },
-    {
-      "id": "books",
-      "name": "经典书库",
-      "type": "dataset",
-      "path": "data/books.json",
-      "format": "json",
-      "updated": "2026-12-24",
-      "desc": "389 条书目（作者 / 分类 / 简介 / 阅读链接）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/books.json"
-    },
-    {
-      "id": "security",
-      "name": "隐私与安全工具",
-      "type": "dataset",
-      "path": "data/security.json",
-      "format": "json",
-      "updated": "2026-11-27",
-      "desc": "545 款工具（含开源仓库信息）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/security.json"
-    },
-    {
-      "id": "health-lite",
-      "name": "最近一次巡检结果",
-      "type": "dataset",
-      "path": "data/health-lite.json",
-      "format": "json",
-      "updated": "2026-12-28",
-      "desc": "{at, r:{id: result}}，result ∈ ok / blocked / env / server_error / other / dead（每日更新，请求时带 ?d=YYYYMMDD 以免缓存）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/health-lite.json"
-    },
-    {
-      "id": "health-history",
-      "name": "巡检历史",
-      "type": "dataset",
-      "path": "data/health-history.json",
-      "format": "json",
-      "updated": "2026-12-28",
-      "desc": "最近 14 天巡检历史（每天只记非 ok 的 id）。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/health-history.json"
-    },
-    {
-      "id": "health-score",
-      "name": "巡检稳度分（排序用）",
-      "type": "dataset",
-      "path": "data/health-score.json",
-      "format": "json",
-      "updated": "2026-12-28",
-      "desc": "近 7 天硬故障天数 hard:{id: days}；排序加权 0→+4 / 1→0 / ≥2→−10。",
-      "url": "https://3208259164.github.io/XuetongNavigator/data/health-score.json"
-    }
-  ]
+ "updated": "2026-12-29",
+ "site": "https://3208259164.github.io/XuetongNavigator/",
+ "note": "学通资源导航对外提供的配置与数据订阅索引：App / 第三方可从这里拿最新地址，不用随包发版。路径相对仓库根，url 为线上地址。",
+ "items": [
+  {
+   "id": "video-sources",
+   "name": "影视聚合源清单",
+   "type": "config",
+   "path": "tools/video-sources.json",
+   "format": "json",
+   "version": 3,
+   "updated": "2026-12-28",
+   "desc": "MacCMS 采集接口清单（26 个：6 启用 / 20 备用），字段 name / api / on。",
+   "url": "https://3208259164.github.io/XuetongNavigator/tools/video-sources.json"
+  },
+  {
+   "id": "hot-platforms",
+   "name": "热榜平台解析配置",
+   "type": "config",
+   "path": "tools/hot-platforms.json",
+   "format": "json",
+   "version": 1,
+   "updated": "2026-12-26",
+   "desc": "微博 / 知乎 / B站 / 百度 / 头条 / 抖音 / 贴吧 的接口与字段映射（7 个平台）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/tools/hot-platforms.json"
+  },
+  {
+   "id": "announcements",
+   "name": "公告（含每日巡检结果）",
+   "type": "feed",
+   "path": "data/announcements.json",
+   "format": "json {success,data:{list:[...]}}",
+   "updated": "check-2026-12-28",
+   "desc": "公告信封格式，只保留最新一条巡检公告；App 直接拉取即可显示。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/announcements.json"
+  },
+  {
+   "id": "feed",
+   "name": "RSS · 最新收录",
+   "type": "feed",
+   "path": "feed.xml",
+   "format": "RSS 2.0",
+   "updated": "2026-12-25",
+   "desc": "最近收录的 60 条（按收录编号倒序），可用阅读器订阅。",
+   "url": "https://3208259164.github.io/XuetongNavigator/feed.xml"
+  },
+  {
+   "id": "feed-cats",
+   "name": "RSS · 各分类",
+   "type": "feed",
+   "path": "feed/<分类slug>.xml",
+   "format": "RSS 2.0 × 23",
+   "updated": "2026-12-25",
+   "desc": "每个一级分类一个 feed（各最新 60 条），文件名同 c/ 页的 slug（如 feed/yingshi.xml、feed/qita.xml）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/feed/qita.xml"
+  },
+  {
+   "id": "links",
+   "name": "全量目录",
+   "type": "dataset",
+   "path": "data/links.json",
+   "format": "json",
+   "updated": "2026-12-25",
+   "desc": "全部 4847 条收录（id / name / url / desc / cat / sub / tags / icon / status ...）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/links.json"
+  },
+  {
+   "id": "home",
+   "name": "首页预览",
+   "type": "dataset",
+   "path": "data/home.json",
+   "format": "json",
+   "updated": "2026-12-25",
+   "desc": "每类前 8 条 + 标签计数（首屏用，约 60KB）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/home.json"
+  },
+  {
+   "id": "cats",
+   "name": "分类与子类",
+   "type": "dataset",
+   "path": "data/cats.json",
+   "format": "json",
+   "updated": "2026-12-25",
+   "desc": "23 个一级分类及其子类、计数。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/cats.json"
+  },
+  {
+   "id": "topics",
+   "name": "专栏文章索引",
+   "type": "dataset",
+   "path": "data/topics.json",
+   "format": "json",
+   "updated": "2026-12-23",
+   "desc": "189 篇专栏/教程索引（标题 / 一句简介 / 链接 / 分组），搜索用。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/topics.json"
+  },
+  {
+   "id": "books",
+   "name": "经典书库",
+   "type": "dataset",
+   "path": "data/books.json",
+   "format": "json",
+   "updated": "2026-12-24",
+   "desc": "389 条书目（作者 / 分类 / 简介 / 阅读链接）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/books.json"
+  },
+  {
+   "id": "security",
+   "name": "隐私与安全工具",
+   "type": "dataset",
+   "path": "data/security.json",
+   "format": "json",
+   "updated": "2026-11-27",
+   "desc": "545 款工具（含开源仓库信息）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/security.json"
+  },
+  {
+   "id": "health-lite",
+   "name": "最近一次巡检结果",
+   "type": "dataset",
+   "path": "data/health-lite.json",
+   "format": "json",
+   "updated": "2026-12-28",
+   "desc": "{at, r:{id: result}}，result ∈ ok / blocked / env / server_error / other / dead（每日更新，请求时带 ?d=YYYYMMDD 以免缓存）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/health-lite.json"
+  },
+  {
+   "id": "health-history",
+   "name": "巡检历史",
+   "type": "dataset",
+   "path": "data/health-history.json",
+   "format": "json",
+   "updated": "2026-12-28",
+   "desc": "最近 14 天巡检历史（每天只记非 ok 的 id）。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/health-history.json"
+  },
+  {
+   "id": "health-score",
+   "name": "巡检稳度分（排序用）",
+   "type": "dataset",
+   "path": "data/health-score.json",
+   "format": "json",
+   "updated": "2026-12-28",
+   "desc": "近 7 天硬故障天数 hard:{id: days}；排序加权 0→+4 / 1→0 / ≥2→−10。",
+   "url": "https://3208259164.github.io/XuetongNavigator/data/health-score.json"
+  },
+  {
+   "id": "opensearch",
+   "name": "浏览器搜索引擎描述",
+   "type": "config",
+   "path": "opensearch.xml",
+   "format": "OpenSearch 1.1",
+   "updated": "2026-12-29",
+   "desc": "OpenSearchDescription：浏览器可把本站加为搜索引擎，搜索走 index.html?q={searchTerms}。",
+   "url": "https://3208259164.github.io/XuetongNavigator/opensearch.xml"
+  }
+ ]
 }

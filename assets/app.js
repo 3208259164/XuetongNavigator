@@ -879,7 +879,8 @@
     var isDead = it.status === 'dead' || hs === 'dead';
     // 境外巡检未通过的轻量角标（dead 另有「已失效」+ 沉底）；国内网络未必打不开，只做提示
     var warn = '';
-    if (!isDead && hs === 'blocked') warn = '<span class="tag-warn" title="境外节点访问被目标站拦截（反爬或需登录），国内网络可能可以正常访问">境外被拦</span>';
+    if (!isDead && it.flag === 'img') warn = '<span class="tag-warn" title="该条目地址直接指向一张图片（原帖以截图呈现），点开只会打开图片文件">图片直链</span>';
+    else if (!isDead && hs === 'blocked') warn = '<span class="tag-warn" title="境外节点访问被目标站拦截（反爬或需登录），国内网络可能可以正常访问">境外被拦</span>';
     else if (!isDead && hs === 'env') warn = '<span class="tag-warn" title="境外巡检环境连不通，不代表国内打不开">环境不通</span>';
     var initial = (it.name || '?').trim().charAt(0).toUpperCase();
     var hue = 0;
@@ -895,7 +896,7 @@
     }
     var href = esc(it.href ? it.href : ('s/' + it.id + '.html'));
     var star = it.noFav ? '' :
-      '<button class="star' + (favs.has(it.id) ? ' on' : '') + '" data-fav="' + it.id + '" type="button" aria-label="收藏">★</button>';
+      '<button class="star' + (favs.has(it.id) ? ' on' : '') + '" data-fav="' + it.id + '" type="button" aria-label="' + esc('收藏 ' + it.name) + '">★</button>';
     return '<a class="card' + (isDead ? ' is-dead' : '') + '" href="' + href + '" data-id="' + it.id + '"' +
       (it._ext ? ' target="_blank" rel="noopener"' : '') + ' ' +
       'style="animation-delay:' + Math.min(i * 8, 160) + 'ms" title="' + esc(it.name) + '">' +
@@ -1282,7 +1283,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = 'bf86b62fe5';
+  var DATA_VER = '4c6baf73b3';
 
   /* ---------- 搜索 ---------- */
   var timer = null;
@@ -1485,6 +1486,7 @@
       .then(function (r) { return r.json(); })
       .then(function (h) {
         HEALTH = h || null;
+        var hu = $('#hupd'); if (hu) hu.textContent = (HEALTH && HEALTH.at ? String(HEALTH.at).slice(0, 10) : '—');
         var st = $('#stat');
         if (st && state.view === 'all' && !state.q.trim()) {
           st.textContent = '收录 ' + (FULL ? DATA.length : TOTAL) + ' 个站点，按分类整理' + healthLine();
@@ -1549,6 +1551,15 @@
       try {
         var tgParam = new URLSearchParams(location.search).get('tag');
         if (tgParam) { state.tags = [tgParam]; state.cat = 'all'; state.view = 'all'; }
+      } catch (e) {}
+      // 浏览器地址栏搜索（opensearch.xml 的 ?q=）直接带入关键词
+      try {
+        var qParam = new URLSearchParams(location.search).get('q');
+        if (qParam) {
+          state.q = qParam; state.cat = 'all'; state.view = 'all';
+          var qi = $('#q'); if (qi) qi.value = qParam;
+          var qc = $('#clearBtn'); if (qc) qc.hidden = false;
+        }
       } catch (e) {}
       renderCats();
       render(true);

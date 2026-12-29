@@ -26,16 +26,11 @@ COMMON = ['免费', '中文', '开源', 'AI', '英文', '需登录', '需付费'
 def build():
     links = json.load(open(os.path.join(ROOT, 'data', 'links.json'), encoding='utf-8'))
     items = links.get('links') or []
-    # 与 rebuild_static.sort_key / app.js byRank 同一套排序：dead 沉底 → 有效权重降序（稳定排序）
-    try:
-        hard = json.load(open(os.path.join(ROOT, 'data', 'health-score.json'), encoding='utf-8')).get('hard') or {}
-    except Exception:
-        hard = {}
-
+    # 与 rebuild_static.sort_key 一致：dead 沉底 → 权重降序（稳定排序）。
+    # 巡检稳度分（health-score.json）只在运行时由 app.js 加权，这里不掺——它每天都变，
+    # 掺进来会让 home.json / 静态页每天「不一致」，CI 巡检后的 --check 必挂。
     def _sk(it):
-        n = hard.get(it.get('id'), 0)
-        return (1 if it.get('status') == 'dead' else 0,
-                -(it.get('weight', 0) + (4 if n == 0 else (0 if n == 1 else -10))))
+        return (1 if it.get('status') == 'dead' else 0, -it.get('weight', 0))
 
     preview = {}
     for it in sorted(items, key=_sk):

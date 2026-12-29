@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>学通资源导航 · 推荐</title>
+<link>https://3208259164.github.io/XuetongNavigator/</link>
+<atom:link href="https://3208259164.github.io/XuetongNavigator/feed/tuijian.xml" rel="self" type="application/rss+xml"/>
+<description>学通资源导航「推荐」分类收录的网站与工具，本 feed 是最近收录的 4 条（按收录编号倒序）；该分类共收录 4 条。</description>
+<language>zh-CN</language>
+<lastBuildDate>Fri, 25 Dec 2026 08:00:00 +0800</lastBuildDate>
+<item>
+<title>网盘资源大合集网站</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l0973.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l0973.html</guid>
+<description>电子书、影视、动漫、游戏、音乐网盘资源合集（推荐 · 综合导航）</description>
+</item>
+<item>
+<title>小众技术工具库</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l0972.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l0972.html</guid>
+<description>精品软件与在线工具的人工整理站（推荐 · 综合导航）</description>
+</item>
+<item>
+<title>元资源库</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l0971.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l0971.html</guid>
+<description>元学习举一反三，索引与聚合大量资源的导航页（推荐 · 自建站点）</description>
+</item>
+<item>
+<title>硬核指南</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l0004.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l0004.html</guid>
+<description>影视、动漫、音乐、电子书等资源整理与导航（推荐 · 综合导航）</description>
+</item>
+</channel>
+</rss>
