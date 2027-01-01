@@ -1,6 +1,6 @@
 {
  "count": 4847,
- "updated": "2026-12-25",
+ "updated": "2027-01-01",
  "cats": [
   "推荐",
   "马列经典",
@@ -9199,7 +9199,7 @@
     "xzjs"
    ],
    "risk": [],
-   "status": "ok",
+   "status": "dead",
    "weight": 72,
    "py": "daxueshengzixuewang",
    "pyi": "dxszxw",
@@ -34977,7 +34977,7 @@
     "ifanqiang"
    ],
    "risk": [],
-   "status": "ok",
+   "status": "dead",
    "weight": 55,
    "py": "listedto",
    "pyi": "l",
@@ -85521,7 +85521,7 @@
     "axutongxue"
    ],
    "risk": [],
-   "status": "ok",
+   "status": "dead",
    "weight": 55,
    "py": "qianwenaichuangzuopingtai",
    "pyi": "qwaczpt",
