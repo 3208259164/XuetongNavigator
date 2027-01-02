@@ -79,6 +79,9 @@ def card(it, prefix=''):
     dead = it.get('status') == 'dead'
     badge = '<span class="tag-dead">已失效</span>' if dead else (
         '<span class="tag-warn">图片直链</span>' if it.get('flag') == 'img' else '')
+    if it.get('alt'):
+        badge += '<span class="tag-mir" title="同一站点还有 %d 个镜像 / 备用入口，点开可看">＋%d 镜像</span>' % (
+            len(it['alt']), len(it['alt']))
     nm = esc(it['name']) + badge
     return ('<a class="card%s" href="%ss/%s.html" data-id="%s"><span class="ico-box">%s</span>'
             '<span class="meta"><span class="nm">%s</span><span class="ds">%s</span></span></a>'

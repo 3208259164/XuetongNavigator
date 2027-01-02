@@ -90,8 +90,17 @@ def build_opensearch(text, v):
     return re.sub(r'站内共收录 \d+ 条', '站内共收录 %d 条' % v['n'], text, count=1)
 
 
+def build_books_page(text, v):
+    """books.html 里写死的书库条数（meta description / JSON-LD 的 numberOfItems）。"""
+    if not v.get('books'):
+        return text
+    t = re.sub(r'共 \d+ 条', '共 %d 条' % v['books'], text)
+    t = re.sub(r'"numberOfItems":\s*\d+', '"numberOfItems": %d' % v['books'], t)
+    return t
+
+
 TARGETS = [('README.md', build_readme), ('about.html', build_about), ('index.html', build_index),
-           ('opensearch.xml', build_opensearch)]
+           ('opensearch.xml', build_opensearch), ('books.html', build_books_page)]
 
 
 def main():

@@ -615,6 +615,11 @@
       '<button class="sheet-x" type="button" aria-label="关闭">&#10005;</button>' +
       '</div>' +
       '<p class="sheet-desc">' + esc(it.desc || '暂无描述') + '</p>' +
+      (it.alt && it.alt.length ? '<div class="sheet-alt"><span class="alt-k">镜像 / 备用入口（' + it.alt.length + '）</span>' +
+        it.alt.map(function (a) {
+          return '<a href="' + esc(a.url) + '" target="_blank" rel="noopener nofollow" title="' + esc(a.note || a.name || a.url) + '">' +
+            esc(a.name || a.url) + '</a>' + (a.note ? '<span class="alt-n">' + esc(a.note) + '</span>' : '');
+        }).join('') + '</div>' : '') +
       '<div class="sheet-tags">' +
       '<span class="pill">' + esc(it.cat) + '</span>' +
       (it.sub ? '<span class="pill">' + esc(it.sub) + '</span>' : '') +
@@ -882,6 +887,9 @@
     if (!isDead && it.flag === 'img') warn = '<span class="tag-warn" title="该条目地址直接指向一张图片（原帖以截图呈现），点开只会打开图片文件">图片直链</span>';
     else if (!isDead && hs === 'blocked') warn = '<span class="tag-warn" title="境外节点访问被目标站拦截（反爬或需登录），国内网络可能可以正常访问">境外被拦</span>';
     else if (!isDead && hs === 'env') warn = '<span class="tag-warn" title="境外巡检环境连不通，不代表国内打不开">环境不通</span>';
+    if (it.alt && it.alt.length) {
+      warn += '<span class="tag-mir" title="同一站点还有 ' + it.alt.length + ' 个镜像 / 备用入口，点开可看">＋' + it.alt.length + ' 镜像</span>';
+    }
     var initial = (it.name || '?').trim().charAt(0).toUpperCase();
     var hue = 0;
     for (var k = 0; k < it.name.length; k++) hue = (hue * 31 + it.name.charCodeAt(k)) % 360;
@@ -1283,7 +1291,7 @@
   }
 
   /* ---------- 数据版本（用于绕过缓存，改数据时同步递增） ---------- */
-  var DATA_VER = '34a845917d';
+  var DATA_VER = '88ea26443b';
 
   /* ---------- 搜索 ---------- */
   var timer = null;

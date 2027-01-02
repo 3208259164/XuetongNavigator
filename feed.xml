@@ -4,7 +4,7 @@
 <title>学通资源导航 · 最新收录</title>
 <link>https://3208259164.github.io/XuetongNavigator/</link>
 <atom:link href="https://3208259164.github.io/XuetongNavigator/feed.xml" rel="self" type="application/rss+xml"/>
-<description>学通资源导航收录的网站与工具，本 feed 是最近收录的 60 条（按收录编号倒序，条目没有日期字段）；站内共收录 4848 条。</description>
+<description>学通资源导航收录的网站与工具，本 feed 是最近收录的 60 条（按收录编号倒序，条目没有日期字段）；站内共收录 4830 条。</description>
 <language>zh-CN</language>
 <lastBuildDate>Sat, 02 Jan 2027 08:00:00 +0800</lastBuildDate>
 <item>
@@ -132,18 +132,6 @@
 <link>https://3208259164.github.io/XuetongNavigator/s/l6039.html</link>
 <guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l6039.html</guid>
 <description>图书全文检索平台，可搜到期刊、报纸等资料（多需机构账号）（学术科研 · 论文库）</description>
-</item>
-<item>
-<title>中文马克思主义文库</title>
-<link>https://3208259164.github.io/XuetongNavigator/s/l6038.html</link>
-<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l6038.html</guid>
-<description>马克思主义文库的中文页，马恩列斯毛著作、书信与史料的中文分卷（马列经典 · 文库）</description>
-</item>
-<item>
-<title>Marxists Internet Archive</title>
-<link>https://3208259164.github.io/XuetongNavigator/s/l6037.html</link>
-<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l6037.html</guid>
-<description>马克思主义文库英文原站，收录马恩列斯毛与各国左翼文献的原文与多语译本（马列经典 · 文库）</description>
 </item>
 <item>
 <title>中文维基教科书</title>
@@ -366,6 +354,18 @@
 <link>https://3208259164.github.io/XuetongNavigator/s/l5985.html</link>
 <guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l5985.html</guid>
 <description>古典音乐资源站，提供乐谱、录音与演奏视频的浏览与下载。（学习资料 · 学唱歌／学音乐）</description>
+</item>
+<item>
+<title>环球钢琴网（可以在线播放钢琴曲+观看钢琴演奏视频）</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l5984.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l5984.html</guid>
+<description>钢琴曲试听与演奏视频站，可在线播放钢琴曲并观看演奏内容。（学习资料 · 学唱歌／学音乐）</description>
+</item>
+<item>
+<title>国际乐谱库（找古典音乐的谱子特别好用）</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/l5983.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l5983.html</guid>
+<description>国际乐谱库，提供古典音乐作品乐谱的检索与公共版权乐谱下载。（学习资料 · 学唱歌／学音乐）</description>
 </item>
 </channel>
 </rss>

@@ -94,6 +94,17 @@ def check(rec):
                 kind = 'other'
     else:
         kind = 'env'
+    # 主地址不通时试镜像 / 备用入口：任一镜像可达即算可用（记 ok，http 保留主地址状态）
+    if kind != 'ok' and rec.get('alt'):
+        for a in rec['alt']:
+            au = (a or {}).get('url')
+            if not au:
+                continue
+            ac = hit(au)
+            if isinstance(ac, int) and 200 <= ac < 400:
+                kind = 'ok'
+                code = '%s->mirror %s' % (code, ac)
+                break
     return {'id': rec['id'], 'name': rec['name'], 'url': url, 'result': kind, 'http': code}
 
 

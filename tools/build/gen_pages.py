@@ -289,9 +289,12 @@ def main():
         alt = x.get('alt') or []
         alt_html = ''
         if alt:
-            alt_html = ('<div class="alt"><span class="alt-k">备用入口</span>'
-                        + ''.join('<a href="%s" target="_blank" rel="noopener nofollow">%s</a>'
-                                  % (esc(a.get('url', '')), esc(a.get('name') or a.get('url', ''))) for a in alt)
+            alt_html = ('<div class="alt"><span class="alt-k">镜像 / 备用入口（%d）</span>' % len(alt)
+                        + ''.join('<a href="%s" target="_blank" rel="noopener nofollow" title="%s">%s</a>%s'
+                                  % (esc(a.get('url', '')), esc(a.get('note') or a.get('name') or ''),
+                                     esc(a.get('name') or a.get('url', '')),
+                                     ('<span class="alt-n">%s</span>' % esc(a['note'])) if a.get('note') else '')
+                                  for a in alt)
                         + '</div>')
         rel = [y for y in by_cat.get(cat, []) if y['id'] != x['id']][:12]
         rel_html = ''.join(

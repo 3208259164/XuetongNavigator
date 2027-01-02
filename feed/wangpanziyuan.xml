@@ -4,7 +4,7 @@
 <title>学通资源导航 · 网盘资源</title>
 <link>https://3208259164.github.io/XuetongNavigator/</link>
 <atom:link href="https://3208259164.github.io/XuetongNavigator/feed/wangpanziyuan.xml" rel="self" type="application/rss+xml"/>
-<description>学通资源导航「网盘资源」分类收录的网站与工具，本 feed 是最近收录的 60 条（按收录编号倒序）；该分类共收录 66 条。</description>
+<description>学通资源导航「网盘资源」分类收录的网站与工具，本 feed 是最近收录的 60 条（按收录编号倒序）；该分类共收录 65 条。</description>
 <language>zh-CN</language>
 <lastBuildDate>Sat, 02 Jan 2027 08:00:00 +0800</lastBuildDate>
 <item>
@@ -102,12 +102,6 @@
 <link>https://3208259164.github.io/XuetongNavigator/s/l3750.html</link>
 <guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3750.html</guid>
 <description>Text to Diagrams / CLI（网盘资源 · 云存储）</description>
-</item>
-<item>
-<title>draw.io</title>
-<link>https://3208259164.github.io/XuetongNavigator/s/l3749.html</link>
-<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/l3749.html</guid>
-<description>FMHY 推荐的 Data Visualization Tools 站点（网盘资源 · 云存储）</description>
 </item>
 <item>
 <title>RAWGraphs</title>
@@ -366,6 +360,12 @@
 <link>https://3208259164.github.io/XuetongNavigator/s/s-ap-seafile.html</link>
 <guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/s-ap-seafile.html</guid>
 <description>开源的云存储与同步方案。文件按资料库分组，每个库可以单独加密、共享或同步。有 Docker 镜像便于部署，Windows、Mac、Linux、安卓、iOS 都有原生客户端。（网盘资源 · 文件共享与同步）</description>
+</item>
+<item>
+<title>bewCloud</title>
+<link>https://3208259164.github.io/XuetongNavigator/s/s-ap-bewcloud.html</link>
+<guid isPermaLink="true">https://3208259164.github.io/XuetongNavigator/s/s-ap-bewcloud.html</guid>
+<description>用 TypeScript 写的、比 Nextcloud 和 ownCloud 更现代也更简单的替代品。把文件管理、同步、共享、笔记、订阅、开支、日历、联系人、照片统在一起，支持多因素认证、WebDAV、CalDAV、CardDAV、单点登录等。（网盘资源 · 文件共享与同步）</description>
 </item>
 </channel>
 </rss>
