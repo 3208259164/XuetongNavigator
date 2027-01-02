@@ -42,6 +42,8 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
   background:var(--panel);border:1px solid var(--line);border-radius:11px;
   transition:border-color .15s,transform .15s;
 }
+/* 屏外行跳过布局绘制（列表一次最多 80 行，长列表滚动更顺） */
+.bitem{content-visibility:auto;contain-intrinsic-size:auto 56px}
 .bitem:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line))}
 .bitem.open{border-bottom-color:transparent;border-radius:11px 11px 0 0}
 
@@ -75,6 +77,13 @@ html[data-theme="dark"] .bgroups button.on{color:#0e1116}
 .bfmt{font-size:10px;padding:1px 6px;border-radius:4px;background:var(--panel-2);color:var(--sub);text-transform:uppercase}
 .barrow{color:var(--faint);font-size:14px;flex:none}
 .bempty{padding:60px 0;text-align:center;color:var(--faint);font-size:13px}
+.bfmt.btxt{background:color-mix(in srgb,var(--brand) 15%,var(--panel-2));color:var(--brand)}
+.bgo + .bgo{margin-left:8px}
+/* 加载更多 */
+.bmore{display:block;width:100%;margin:10px 0 0;padding:12px 14px;border:1px dashed var(--line);border-radius:11px;
+  background:var(--panel);color:var(--sub);font-size:13px;cursor:pointer}
+.bmore[hidden]{display:none}
+.bmore:hover,.bmore:focus-visible{border-color:var(--brand);color:var(--brand)}
 .bpath{display:block;font-size:11px;color:var(--faint);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bhit{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11.5px;line-height:1.45;color:var(--faint);margin-top:4px}
 .bhit mark{background:none;color:var(--brand);font-weight:600}
@@ -121,11 +130,13 @@ html[data-theme="dark"] .bgo{color:#0e1116}
 
   <nav class="bgroups" id="groups"></nav>
   <main class="blist" id="list"></main>
+  <button class="bmore" id="bmore" type="button" hidden>加载更多</button>
 </div>
 
 <script>
 (function(){
-  var D=null, state={group:'all', q:'', open:{}};
+  var D=null, state={group:'all', q:'', open:{}}, PAGE=80;
+  var arr=[], shown=0, byId={}, raf=0;
   var $=function(s){return document.querySelector(s)};
 
   function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(m){
@@ -152,77 +163,104 @@ html[data-theme="dark"] .bgo{color:#0e1116}
     return out+esc(cut)+tail;
   }
 
-  function list(){
-    var q=state.q;
-    return D.books.filter(function(b){
-      // 有关键词时跨分组搜索，不受当前分组限制
-      if(q){
-        var hay=(b.title+' '+b.author+' '+b.tag+' '+(b.group||'')+' '+(b.fmt||'')+' '+(b.desc||'')+' '+
-          (b.items?b.items.map(function(x){return x.t+' '+x.a}).join(' '):'')).toLowerCase();
-        return hay.indexOf(q)>=0;
-      }
-      if(state.group!=='all' && b.group!==state.group) return false;
-      return true;
-    });
+  // 检索串只拼一次并缓存（2576 条拼一遍约 600KB 临时字符串，不能每敲一个字都重来）
+  function hay(b){
+    if(!b._h) b._h=(b.title+' '+b.author+' '+b.tag+' '+(b.group||'')+' '+(b.fmt||'')+' '+(b.desc||'')+' '+
+      (b.items?b.items.map(function(x){return x.t+' '+x.a}).join(' '):'')).toLowerCase();
+    return b._h;
   }
 
-  function render(){
-    var arr=list();
-    var MIR=String(D.mirror||'https://marxists.org.cn.incn.me');
-    arr.forEach(function(b){var u=String(b.url||'');if(u.charAt(0)==='/')b.url=MIR+u;});
+  function list(){
+    var q=state.q;
+    if(!q){
+      if(state.group==='all') return D.books;
+      return D.books.filter(function(b){return b.group===state.group});
+    }
+    // 有关键词时跨分组搜索，不受当前分组限制
+    return D.books.filter(function(b){return hay(b).indexOf(q)>=0});
+  }
+
+  // 展开的信息卡（只给当前这一条生成，不重建整张列表）
+  function cardHTML(b){
+    var isF=b.fmt==='folder';
+    if(isF){
+      return '<div class="bsub bdesc"><ol>'+(b.items||[]).map(function(it){
+        return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
+      }).join('')+'</ol><a class="bgo" href="'+esc(b._u)+'" target="_blank" rel="noopener">打开网盘，按路径逐层点进去</a></div>';
+    }
+    var rows='';
+    rows+='<div class="kv"><b>作者</b><span>'+esc(b.author||'—')+'</span></div>';
+    rows+='<div class="kv"><b>分类</b><span>'+esc(b.group||'—')+(b.tag?' · '+esc(b.tag):'')+'</span></div>';
+    rows+='<div class="kv"><b>格式</b><span>'+esc(String(b.fmt||'—').toUpperCase())+(b.read?' · 另有马库文字版（网页）':'')+'</span></div>';
+    rows+='<div class="kv"><b>简介</b><span'+(b.desc?'':' class="none"')+'>'+
+          (b.desc?esc(b.desc):'暂无简介')+'</span></div>';
+    var btns='';
+    if(b.read){
+      btns+='<a class="bgo" href="'+esc(b.read)+'" target="_blank" rel="noopener">&#128214; 马库文字版阅读</a>';
+      btns+='<a class="bgo" href="'+esc(b._u)+'" target="_blank" rel="noopener">PDF 下载（马库镜像）</a>';
+    }else{
+      btns+='<a class="bgo" href="'+esc(b._u)+'" target="_blank" rel="noopener">打开这本书</a>';
+    }
+    return '<div class="bsub bdesc">'+rows+btns+'</div>';
+  }
+
+  function rowHTML(b,i){
+    var op=!!state.open[b.id];
+    var n=String(i+1).padStart(2,'0');
+    var isF=b.fmt==='folder';
+
+    // ── 左：序号按钮（只展开信息卡） ──
+    var num='<button class="bnum" type="button" data-exp="'+esc(b.id)+'" '+
+            'aria-expanded="'+(op?'true':'false')+'" '+
+            'aria-label="'+(op?'收起':'展开')+'《'+esc(b.title)+'》的信息">'+n+'</button>';
+
+    // ── 右：整块跳转 ──
+    var meta = isF
+      ? '<span>'+esc(b.tag)+'</span><span class="bfmt">'+(b.count||1)+' 本 · 需下载</span>'
+      : '<span>'+esc(b.author)+'</span><span>'+esc(b.tag)+'</span><span class="bfmt">'+esc(b.fmt)+'</span>'+
+        (b.read?'<span class="bfmt btxt">文字版</span>':'');
+    var path = (isF && b.path && b.path.length)
+      ? '<span class="bpath">'+esc(b.path.join(' / '))+'</span>' : '';
+    var hit='';
+    if(state.q && b.desc && String(b.desc).toLowerCase().indexOf(state.q)>=0){
+      hit='<span class="bhit">'+snip(b.desc,state.q)+'</span>';
+    }
+    // 有马库文字版的条目：主链接走文字版（网页，秒开），PDF 直链留在展开卡里
+    var href=b.read||b._u;
+    var main='<a class="bmain" href="'+esc(href)+'" target="_blank" rel="noopener">'+
+      '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
+      '<span class="bm">'+meta+'</span>'+hit+path+'</span>'+
+      '<span class="barrow">&#8599;</span></a>';
+
+    return '<div class="bitem'+(op?' open':'')+'">'+num+main+'</div>'+(op?cardHTML(b):'');
+  }
+
+  // 分批渲染：一次只写 PAGE 条，剩下的滚动到底或点「加载更多」再追加
+  function render(reset){
+    var listEl=$('#list'), more=$('#bmore');
+    if(reset){ arr=list(); shown=0; listEl.innerHTML=''; }
     $('#cnt').textContent=arr.length+' 部';
-    if(!arr.length){$('#list').innerHTML='<div class="bempty">没有匹配的书目</div>';return}
-    $('#list').innerHTML=arr.map(function(b,i){
-      var n=String(i+1).padStart(2,'0');
-      var isF=b.fmt==='folder';
-      var op=!!state.open[b.id];
-
-      // ── 左：序号按钮（只展开信息卡） ──
-      var num='<button class="bnum" type="button" data-exp="'+esc(b.id)+'" '+
-              'aria-expanded="'+(op?'true':'false')+'" '+
-              'aria-label="'+(op?'收起':'展开')+'《'+esc(b.title)+'》的信息">'+n+'</button>';
-
-      // ── 右：整块跳转 ──
-      var meta = isF
-        ? '<span>'+esc(b.tag)+'</span><span class="bfmt">'+(b.count||1)+' 本 · 需下载</span>'
-        : '<span>'+esc(b.author)+'</span><span>'+esc(b.tag)+'</span><span class="bfmt">'+esc(b.fmt)+'</span>';
-      var path = (isF && b.path && b.path.length)
-        ? '<span class="bpath">'+esc(b.path.join(' / '))+'</span>' : '';
-      var hit='';
-      if(state.q && b.desc && String(b.desc).toLowerCase().indexOf(state.q)>=0){
-        hit='<span class="bhit">'+snip(b.desc,state.q)+'</span>';
-      }
-      var main='<a class="bmain" href="'+esc(b.url)+'" target="_blank" rel="noopener">'+
-        '<span class="binfo"><span class="bt">'+esc(b.title)+'</span>'+
-        '<span class="bm">'+meta+'</span>'+hit+path+'</span>'+
-        '<span class="barrow">&#8599;</span></a>';
-
-      // ── 卡片 ──
-      var card='';
-      if(op){
-        if(isF){
-          card='<div class="bsub bdesc"><ol>'+(b.items||[]).map(function(it){
-            return '<li>'+esc(it.t)+(it.a?'<span class="baut">'+esc(it.a)+'</span>':'')+'</li>';
-          }).join('')+'</ol><a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开网盘，按路径逐层点进去</a></div>';
-        }else{
-          var rows='';
-          rows+='<div class="kv"><b>作者</b><span>'+esc(b.author||'—')+'</span></div>';
-          rows+='<div class="kv"><b>分类</b><span>'+esc(b.group||'—')+(b.tag?' · '+esc(b.tag):'')+'</span></div>';
-          rows+='<div class="kv"><b>格式</b><span>'+esc(String(b.fmt||'—').toUpperCase())+'</span></div>';
-          rows+='<div class="kv"><b>简介</b><span'+(b.desc?'':' class="none"')+'>'+
-                (b.desc?esc(b.desc):'暂无简介')+'</span></div>';
-          card='<div class="bsub bdesc">'+rows+
-               '<a class="bgo" href="'+esc(b.url)+'" target="_blank" rel="noopener">打开这本书</a></div>';
-        }
-      }
-
-      return '<div class="bitem'+(op?' open':'')+'">'+num+main+'</div>'+card;
-    }).join('');
+    if(!arr.length){
+      listEl.innerHTML='<div class="bempty">没有匹配的书目</div>';
+      more.hidden=true;
+      return;
+    }
+    var end=Math.min(arr.length, shown+PAGE), html='';
+    for(var i=shown;i<end;i++) html+=rowHTML(arr[i], i);
+    if(html) listEl.insertAdjacentHTML('beforeend', html);
+    shown=end;
+    if(shown<arr.length){
+      more.hidden=false;
+      more.textContent='加载更多（还有 '+(arr.length-shown)+' 部）';
+    }else{
+      more.hidden=true;
+    }
   }
 
   function renderGroups(){
     var g=[{name:'全部',key:'all',count:D.count}].concat(D.groups.map(function(x){
-      return {name:x.name,key:x.name,count:x.count}}));
+      return {name:x.name,key:x.name,count:x.count};
+    }));
     $('#groups').innerHTML=g.map(function(x){
       return '<button data-g="'+esc(x.key)+'"'+(state.group===x.key?' class="on"':'')+'>'+
         esc(x.name)+' '+x.count+'</button>';
@@ -236,25 +274,53 @@ html[data-theme="dark"] .bgo{color:#0e1116}
       var num=e.target.closest('.bnum');
       if(num){
         e.preventDefault(); e.stopPropagation();
-        var id=num.getAttribute('data-exp');
-        state.open[id]=!state.open[id];
-        render();
+        var id=num.getAttribute('data-exp'), b=byId[id];
+        if(!b) return;
+        var item=num.closest('.bitem'), willOpen=!state.open[id];
+        state.open[id]=willOpen;
+        num.setAttribute('aria-expanded', willOpen?'true':'false');
+        num.setAttribute('aria-label', (willOpen?'收起':'展开')+'《'+b.title+'》的信息');
+        if(willOpen){
+          item.classList.add('open');
+          item.insertAdjacentHTML('afterend', cardHTML(b));
+        }else{
+          item.classList.remove('open');
+          var nx=item.nextElementSibling;
+          if(nx && nx.classList.contains('bsub')) nx.parentNode.removeChild(nx);
+        }
         return;
       }
-      var b=e.target.closest('#groups button');
-      if(b){state.group=b.getAttribute('data-g');renderGroups();render();}
+      if(e.target.closest('#bmore')){ render(false); return; }
+      var g=e.target.closest('#groups button');
+      if(g){state.group=g.getAttribute('data-g');renderGroups();render(true);}
     });
     var t=null;
     $('#q').addEventListener('input',function(e){
       clearTimeout(t);
-      t=setTimeout(function(){state.q=e.target.value.trim().toLowerCase();render()},120);
+      t=setTimeout(function(){state.q=e.target.value.trim().toLowerCase();render(true)},120);
     });
+    // 滚动接近底部时自动追加下一批
+    window.addEventListener('scroll',function(){
+      if(raf) return;
+      raf=requestAnimationFrame(function(){
+        raf=0;
+        var m=$('#bmore');
+        if(!m||m.hidden) return;
+        if(m.getBoundingClientRect().top < window.innerHeight+400) render(false);
+      });
+    },{passive:true});
   }
 
   applyTheme();
   fetch('data/books.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
     D=d; $('#total').textContent=d.count;
-    renderGroups(); render(); bind();
+    var MIR=String(d.mirror||'https://marxists.org.cn.incn.me');
+    d.books.forEach(function(b){
+      var u=String(b.url||''); if(u.charAt(0)==='/') u=MIR+u; b._u=u;
+      if(b.read && String(b.read).charAt(0)==='/') b.read=MIR+b.read;
+      byId[b.id]=b;
+    });
+    renderGroups(); render(true); bind();
   }).catch(function(){
     $('#list').innerHTML='<div class="bempty">书目加载失败，请刷新重试</div>';
   });

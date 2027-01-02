@@ -121,7 +121,14 @@ def main():
             want = json.load(urllib.request.urlopen(BASE + '/data/books.json'))['count']
         except Exception:
             want = nb
-        check('书库渲染 %d 条' % want, nb == want, '实际 %d' % nb)
+        check('书库首屏分批渲染 80 条', nb == 80, '实际 %d' % nb)
+        # 一张页面一次渲染 2576 行会卡：现在是先渲染 80 行，点「加载更多」或滚到底追加下一批
+        guard = 0
+        while page.locator('#bmore').is_visible() and guard < 100:
+            page.evaluate("document.querySelector('#bmore').click()")
+            guard += 1
+        nb2 = page.locator('.bitem').count()
+        check('书库加载全部 %d 条' % want, nb2 == want, '实际 %d（加载更多点了 %d 次）' % (nb2, guard))
         page.fill('#q', '白洋淀')
         time.sleep(0.5)
         check('书库搜简介独有词命中 1 条', page.locator('.bitem').count() == 1,
