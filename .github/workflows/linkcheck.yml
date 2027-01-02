@@ -28,6 +28,10 @@ jobs:
       - name: 安装依赖
         run: pip install -r requirements.txt
 
+      - name: 本站图标引用检查
+        # 每天顺手确认没有 html 指向不存在的图标文件（不打网络，毫秒级）
+        run: python3 tools/check_icons.py
+
       - name: 巡检链接
         env:
           LIMIT: ${{ github.event.inputs.limit }}

@@ -20,6 +20,10 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: 本站图标引用检查
+        # 图标转 WebP 改名后，老页面里写死的 .png 引用会全 404 变破图（2026-12-22 踩过），这里守住
+        run: python3 tools/check_icons.py
+
       - name: 安装 Playwright
         run: |
           pip install playwright
