@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
   <ShortName>学通资源导航</ShortName>
-  <Description>学通资源导航：精选网站与工具收录，站内共收录 4847 条资源，按分类整理。</Description>
+  <Description>学通资源导航：精选网站与工具收录，站内共收录 4848 条资源，按分类整理。</Description>
   <InputEncoding>UTF-8</InputEncoding>
   <Image width="16" height="16" type="image/png">https://3208259164.github.io/XuetongNavigator/icons/app-192.png</Image>
   <Url type="text/html" method="get" template="https://3208259164.github.io/XuetongNavigator/index.html?q={searchTerms}"/>
